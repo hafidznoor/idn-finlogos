@@ -4,6 +4,23 @@ All notable changes to this project will be documented in this file. Format foll
 
 ## [Unreleased]
 
+### Changed
+
+- Updated nine approved brands. Previous artwork is available under `-old` and `-old-alt` slugs.
+- `bank-maspion`, `mandiri-inhealth`, `xl-satu`, and `brins` continue to resolve through aliases. The former `bank-maspion-alt` slug resolves to the historical alternate artwork.
+
+| Logo | Trademark holder | Official artwork source |
+| --- | --- | --- |
+| `bank-bpd-banten` | PT Bank Pembangunan Daerah Banten (Perseroda) Tbk | [Official artwork](https://www.bankbanten.co.id/assets/uploads/2026/08/1_LOGO-Baru-Bank-Banten_2026.png) |
+| `bri-finance` | PT BRI Multifinance Indonesia | [Official artwork](https://www.brifinance.co.id/images/bri_finance_logo.png) |
+| `bri-insurance` | PT BRI Asuransi Indonesia | [Official artwork](https://www.brins.co.id/assets/logos/sakina/logo_brins_primary.svg) |
+| `bri-life` | PT Asuransi BRI Life | [Official artwork](https://www.brilife.co.id/) |
+| `inhealth` | PT Asuransi Jiwa Inhealth Indonesia | [Official artwork](https://www.inhealth.co.id/inhealth.png) |
+| `kbank-indonesia` | PT Bank Kasikorn Indonesia Tbk | [Official artwork](https://www.kasikornbank.co.id/cdn/f/293514417727424/0x0/4b1172d3ac/logo2.svg) |
+| `nobu` | PT Bank Nationalnobu Tbk | [Official artwork](https://storage.googleapis.com/web-nobu-prod/images/Logo_color.height-60.png) |
+| `sun-life` | Sun Life Financial Inc. (PT Sun Life Financial Indonesia) | [Official artwork](https://www.sunlife.co.id/content/dam/sunlife/global/logos/sunlife/sunlife-logo-horizontal-rgb-primary-public.svg) |
+| `xl-home` | PT XLSMART Telecom Sejahtera Tbk | [Official artwork](https://static-cms-xlsmart.xlaxiata.my.id/production/uploads/media-kits/2026/10/14/caa3bdd6-223c-404a-8ccd-406bee76743f.zip) |
+
 ## [2.5.2]
 
 ### Fixed — CLI telemetry

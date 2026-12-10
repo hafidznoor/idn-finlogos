@@ -205,6 +205,9 @@
   name: Bank BPD Banten
   category: bank-logo
   aliases: ['137', bank-banten, pdbbidj1, bpd-banten, bank-pembangunan-daerah-banten]
+- slug: bank-bpd-banten-old
+  name: Bank BPD Banten (Old)
+  category: bank-logo
 - slug: bank-bpd-diy
   name: Bank BPD DIY
   category: bank-logo
@@ -348,13 +351,6 @@
   name: Bank Mas
   category: bank-logo
   aliases: [bmseidja, '548', bank-multiarta-sentosa]
-- slug: bank-maspion
-  name: Bank Maspion
-  category: bank-logo
-  aliases: ['157', masdidj1]
-- slug: bank-maspion-alt
-  name: Bank Maspion (Alt)
-  category: bank-logo
 - slug: bank-mayapada
   name: Bank Mayapada
   category: bank-logo
@@ -559,11 +555,24 @@
 - slug: bri-finance
   name: BRI Finance
   category: financing
+- slug: bri-finance-old
+  name: BRI Finance (Old)
+  category: financing
 - slug: bri-insurance
   name: BRI Insurance
   category: insurance
+  aliases: [brins]
+- slug: bri-insurance-old
+  name: BRI Insurance (Old)
+  category: insurance
+- slug: bri-insurance-old-alt
+  name: BRINS (Old)
+  category: insurance
 - slug: bri-life
   name: BRI Life
+  category: insurance
+- slug: bri-life-old
+  name: BRI Life (Old)
   category: insurance
 - slug: bri-old
   name: BRI (Old)
@@ -578,9 +587,6 @@
   name: BRImo
   category: bank-app
   aliases: [bri-mobile]
-- slug: brins
-  name: BRINS
-  category: insurance
 - slug: bsi
   name: BSI
   category: bank-logo
@@ -988,6 +994,13 @@
 - slug: ing-bank
   name: ING Bank
   category: bank-logo
+- slug: inhealth
+  name: Inhealth
+  category: insurance
+  aliases: [mandiri-inhealth]
+- slug: inhealth-old
+  name: Mandiri Inhealth (Old)
+  category: insurance
 - slug: inklusi-keuangan
   name: Inklusi Keuangan
   category: regulatory
@@ -1102,6 +1115,17 @@
   name: KB Bukopin Syariah
   category: bank-logo
   aliases: ['521', sdobidj1, kbbs, bank-kb-bukopin-syariah]
+- slug: kbank-indonesia
+  name: KBank Indonesia
+  category: bank-logo
+  aliases: ['157', masdidj1, bank-maspion, kbank, bank-kasikorn-indonesia]
+- slug: kbank-indonesia-old
+  name: Bank Maspion (Old)
+  category: bank-logo
+- slug: kbank-indonesia-old-alt
+  name: Bank Maspion (Old Alt)
+  category: bank-logo
+  aliases: [bank-maspion-alt]
 - slug: keb-hana-bank
   name: KEB Hana Bank
   category: bank-logo
@@ -1236,9 +1260,6 @@
   name: Mandiri e-money
   category: prepaid-card
   aliases: [mandiri-emoney, emoney]
-- slug: mandiri-inhealth
-  name: Mandiri Inhealth
-  category: insurance
 - slug: mandiri-livin
   name: Livin' by Mandiri
   category: bank-app
@@ -1406,9 +1427,12 @@
   name: Nintendo Online
   category: game
 - slug: nobu
-  name: NOBU
+  name: Nobu
   category: bank-logo
-  aliases: ['503', lfibidj1, bank-nationalnobu]
+  aliases: ['503', lfibidj1, bank-nationalnobu, nobu-bank]
+- slug: nobu-old
+  name: NOBU (Old)
+  category: bank-logo
 - slug: ocbc-nisp
   name: OCBC NISP
   category: bank-logo
@@ -1696,7 +1720,11 @@
   name: Stripe
   category: payment-gateway
 - slug: sun-life
-  name: Sun Life
+  name: Sunlife
+  category: insurance
+  aliases: [sunlife]
+- slug: sun-life-old
+  name: Sun Life (Old)
   category: insurance
 - slug: super-indo
   name: Super Indo
@@ -1941,12 +1969,16 @@
 - slug: xl
   name: XL
   category: mobile-telco
+- slug: xl-home
+  name: XL HOME
+  category: isp
+  aliases: [xl-satu]
+- slug: xl-home-old
+  name: XL Satu (Old)
+  category: isp
 - slug: xl-prioritas
   name: XL Prioritas
   category: mobile-telco
-- slug: xl-satu
-  name: XL Satu
-  category: isp
 - slug: xl-smart
   name: XL Smart
   category: mobile-telco

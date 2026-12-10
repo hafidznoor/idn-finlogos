@@ -86,6 +86,7 @@ flutter:
     - assets/idn-finlogos/bank-bpd-aceh.svg
     - assets/idn-finlogos/bank-bpd-bali.svg
     - assets/idn-finlogos/bank-bpd-banten.svg
+    - assets/idn-finlogos/bank-bpd-banten-old.svg
     - assets/idn-finlogos/bank-bpd-diy.svg
     - assets/idn-finlogos/bank-bpd-jambi.svg
     - assets/idn-finlogos/bank-bpd-jateng.svg
@@ -124,8 +125,6 @@ flutter:
     - assets/idn-finlogos/bank-jasa-jakarta.svg
     - assets/idn-finlogos/bank-lampung.svg
     - assets/idn-finlogos/bank-mas.svg
-    - assets/idn-finlogos/bank-maspion.svg
-    - assets/idn-finlogos/bank-maspion-alt.svg
     - assets/idn-finlogos/bank-mayapada.svg
     - assets/idn-finlogos/bank-mayapada-alt.svg
     - assets/idn-finlogos/bank-mayora.svg
@@ -183,13 +182,16 @@ flutter:
     - assets/idn-finlogos/bri-brizzi-alt.svg
     - assets/idn-finlogos/bri-direct-debit.svg
     - assets/idn-finlogos/bri-finance.svg
+    - assets/idn-finlogos/bri-finance-old.svg
     - assets/idn-finlogos/bri-insurance.svg
+    - assets/idn-finlogos/bri-insurance-old.svg
+    - assets/idn-finlogos/bri-insurance-old-alt.svg
     - assets/idn-finlogos/bri-life.svg
+    - assets/idn-finlogos/bri-life-old.svg
     - assets/idn-finlogos/bri-old.svg
     - assets/idn-finlogos/bri-vertical.svg
     - assets/idn-finlogos/bright.svg
     - assets/idn-finlogos/brimo.svg
-    - assets/idn-finlogos/brins.svg
     - assets/idn-finlogos/bsi.svg
     - assets/idn-finlogos/bsi-mobile.svg
     - assets/idn-finlogos/bsn.svg
@@ -311,6 +313,8 @@ flutter:
     - assets/idn-finlogos/indosat-hifi.svg
     - assets/idn-finlogos/indosat-m2.svg
     - assets/idn-finlogos/ing-bank.svg
+    - assets/idn-finlogos/inhealth.svg
+    - assets/idn-finlogos/inhealth-old.svg
     - assets/idn-finlogos/inklusi-keuangan.svg
     - assets/idn-finlogos/interlink.svg
     - assets/idn-finlogos/ipay88.svg
@@ -343,6 +347,9 @@ flutter:
     - assets/idn-finlogos/kb-bukopin.svg
     - assets/idn-finlogos/kb-bukopin-alt.svg
     - assets/idn-finlogos/kb-bukopin-syariah.svg
+    - assets/idn-finlogos/kbank-indonesia.svg
+    - assets/idn-finlogos/kbank-indonesia-old.svg
+    - assets/idn-finlogos/kbank-indonesia-old-alt.svg
     - assets/idn-finlogos/keb-hana-bank.svg
     - assets/idn-finlogos/keb-hana-bank-alt.svg
     - assets/idn-finlogos/kemenkeu.svg
@@ -382,7 +389,6 @@ flutter:
     - assets/idn-finlogos/mandiri.svg
     - assets/idn-finlogos/mandiri-e-cash.svg
     - assets/idn-finlogos/mandiri-e-money.svg
-    - assets/idn-finlogos/mandiri-inhealth.svg
     - assets/idn-finlogos/mandiri-livin.svg
     - assets/idn-finlogos/mandiri-livin-old.svg
     - assets/idn-finlogos/mandiri-taspen.svg
@@ -434,6 +440,7 @@ flutter:
     - assets/idn-finlogos/ninja-xpress.svg
     - assets/idn-finlogos/nintendo-online.svg
     - assets/idn-finlogos/nobu.svg
+    - assets/idn-finlogos/nobu-old.svg
     - assets/idn-finlogos/ocbc-nisp.svg
     - assets/idn-finlogos/ocbc-pay-anyone.svg
     - assets/idn-finlogos/octo-clicks.svg
@@ -518,6 +525,7 @@ flutter:
     - assets/idn-finlogos/steam.svg
     - assets/idn-finlogos/stripe.svg
     - assets/idn-finlogos/sun-life.svg
+    - assets/idn-finlogos/sun-life-old.svg
     - assets/idn-finlogos/super-indo.svg
     - assets/idn-finlogos/superbank.svg
     - assets/idn-finlogos/superbank-alt.svg
@@ -589,8 +597,9 @@ flutter:
     - assets/idn-finlogos/xbox-game-pass.svg
     - assets/idn-finlogos/xendit.svg
     - assets/idn-finlogos/xl.svg
+    - assets/idn-finlogos/xl-home.svg
+    - assets/idn-finlogos/xl-home-old.svg
     - assets/idn-finlogos/xl-prioritas.svg
-    - assets/idn-finlogos/xl-satu.svg
     - assets/idn-finlogos/xl-smart.svg
     - assets/idn-finlogos/xl-smart-alt.svg
     - assets/idn-finlogos/xxi-21.svg
