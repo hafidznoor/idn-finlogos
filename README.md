@@ -420,6 +420,15 @@ struct BcaLogo: View {
 
 **Catalog API:** `IdnFinLogos.all`, `byCategory(_:)`, `get(_:)`, `search(_:)`.
 
+Read optional history through `LogoMeta.brandInfo`. A missing value means the catalogue has no recorded history. A successor is a canonical slug. Merged and discontinued brands keep their original artwork.
+
+```swift
+let logo = IdnFinLogos.get("bri-old")
+let status = logo?.brandInfo?.status
+let changedOn = logo?.brandInfo?.changedOn
+let successor = logo?.brandInfo?.successor.flatMap { IdnFinLogos.get($0) }
+```
+
 **Minimum platforms:** iOS 13, macOS 11, tvOS 13, watchOS 6.
 
 ---

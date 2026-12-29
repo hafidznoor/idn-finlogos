@@ -12,6 +12,11 @@ public struct LogoMeta: Sendable, Equatable, Hashable {
     public let aliases: [String]
     public let tags: [String]
 
+    /// Recorded brand history for this slug, or nil when no history is available.
+    public var brandInfo: BrandInfo? {
+        Catalog.brandInfo[slug]
+    }
+
     public init(
         slug: String,
         name: String,
@@ -36,4 +41,22 @@ public struct LogoMeta: Sendable, Equatable, Hashable {
         guard let url else { return nil }
         return try? String(contentsOf: url, encoding: .utf8)
     }
+}
+
+/// Optional brand information from the catalogue. Dates use YYYY-MM-DD.
+public struct BrandInfo: Sendable, Equatable, Hashable {
+    public let brandId: String?
+    /// One of current, replaced, merged or discontinued when known.
+    public let status: String?
+    public let event: String?
+    public let changedOn: String?
+    /// Canonical slug of the previous logo.
+    public let predecessor: String?
+    /// Canonical slug of the next logo. The original slug still selects its own artwork.
+    public let successor: String?
+    public let source: String?
+    public let verifiedOn: String?
+    public let firstRelease: String?
+    public let previousName: String?
+    public let previousSlug: String?
 }

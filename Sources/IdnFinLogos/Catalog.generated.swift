@@ -641,6 +641,8 @@ internal enum Catalog {
         LogoMeta(slug: "zurich-syariah", name: "Zurich Syariah", category: "insurance", aliases: [], tags: []),
     ]
 
+    static let brandInfo: [String: BrandInfo] = [:]
+
     static let categories: [Category] = [
         Category(slug: "bank-app", displayName: "Bank App", count: 18),
         Category(slug: "bank-logo", displayName: "Bank Logo", count: 167),
