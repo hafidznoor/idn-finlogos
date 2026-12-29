@@ -28,7 +28,9 @@ android {
 
 mavenPublishing {
     publishToMavenCentral(SonatypeHost.CENTRAL_PORTAL)
-    signAllPublications()
+    if (!project.hasProperty("jitpackBuild")) {
+        signAllPublications()
+    }
 
     coordinates(
         groupId = project.property("GROUP") as String,

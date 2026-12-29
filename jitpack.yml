@@ -10,4 +10,4 @@ before_install:
   - cd platforms/android
 
 install:
-  - ./gradlew :library:publishToMavenLocal -x signing -PVERSION_NAME=${VERSION:-0.0.0}
+  - ./gradlew :library:publishToMavenLocal -PjitpackBuild -PVERSION_NAME=${VERSION:-0.0.0}
