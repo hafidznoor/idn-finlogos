@@ -641,6 +641,8 @@ internal object Catalog {
         LogoMeta(slug="zurich-syariah", name="Zurich Syariah", category="insurance", aliases=emptyList(), tags=emptyList(), assetPath="idn-finlogos/zurich-syariah.svg"),
     )
 
+    val BRAND_INFO: Map<String, BrandInfo> = emptyMap()
+
     val CATEGORIES: List<Category> = listOf(
         Category(slug="bank-app", displayName="Bank App", count=18),
         Category(slug="bank-logo", displayName="Bank Logo", count=167),

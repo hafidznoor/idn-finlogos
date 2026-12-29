@@ -81,6 +81,18 @@ IdnFinLogos.get("gopay")                 // single lookup
 IdnFinLogos.search("syariah")            // fuzzy match: name / slug / aliases
 ```
 
+Read optional brand history from `LogoMeta.brandInfo`. A missing value means
+the catalogue has no recorded history. The successor is a canonical slug.
+The original lookup still returns its own asset, including for merged and
+discontinued brands.
+
+```kotlin
+val logo = IdnFinLogos.get("bri-old")
+val status = logo?.brandInfo?.status
+val changedOn = logo?.brandInfo?.changedOn
+val successor = logo?.brandInfo?.successor?.let { IdnFinLogos.get(it) }
+```
+
 ## Categories
 
 629 logos across 25 categories.
