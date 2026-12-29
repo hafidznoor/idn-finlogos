@@ -72,7 +72,7 @@ CI (`ci.yml`) runs `npm run build:all` on every PR and fails if the committed `p
 - For every new or updated logo, keep `xmlns="http://www.w3.org/2000/svg"` on the root `<svg>`. Standalone SVGs need it for `<img src>` and CSS `background-image`. Omit `removeXMLNS` from the SVGO plugins because SVGO 3 ignores `active: false`.
 - Run `npm run validate` and `npm run build:all`. The checks enforce the namespace in the source and optimized SVG. Preview the changed `dist/icons/<slug>.svg` in a browser using both `<img>` and CSS `background-image`.
 
-- Keep `viewBox` on the root `<svg>`. Don't strip `width`/`height`.
+- Keep the original `viewBox` on the root `<svg>`. Set numeric `width` and `height` so the longer side is 80 px and the shorter side preserves the aspect ratio. Use 80 × 80 for square logos. Round fractional dimensions to six decimal places. `npm run validate` checks these values.
 - Don't mangle clip-path IDs (SVGO is configured to leave IDs alone).
 - Don't inline raster `<image>` tags — this is a vector-only library.
 - Preserve the brand's official colors. Don't recolor for "monochrome" variants.

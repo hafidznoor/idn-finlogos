@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { sizeLogo } from './svg-size.mjs';
 import { optimize } from 'svgo';
 import { hasSvgNamespace, loadCatalog, validateCatalog } from './load-catalog.mjs';
 
@@ -71,7 +72,7 @@ async function main() {
       console.error(`SVGO failed for ${logo.slug}: ${result.error}`);
       process.exit(1);
     }
-    const optimized = result.data;
+    const optimized = sizeLogo(result.data, logo.slug);
     if (!hasSvgNamespace(optimized)) {
       throw new Error(`${logo.slug}: SVGO output lost the root SVG namespace. Check .svgo.config.mjs.`);
     }

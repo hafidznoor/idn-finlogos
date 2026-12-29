@@ -232,6 +232,8 @@ getLogoUrl('bca');
 
 Pin a major (`@2`), minor (`@2.5`), or exact version (`@2.5.2`). jsDelivr and unpkg both work.
 
+SVGs have an intrinsic size based on their `viewBox`. Landscape logos are 80 px wide, portrait logos are 80 px tall, and square logos are 80 × 80 px. The shorter side keeps the original aspect ratio. For example, BCA defaults to 80 × 26 px. To resize an image, set one CSS dimension and leave the other on `auto`. The web components' `size` prop fits the SVG inside a square of that size.
+
 #### 5. PNG fallbacks (for environments that can't render SVG)
 
 Every logo also ships as pre-rendered PNGs at four pixel densities — `@1x` (80×80), `@2x` (160×160), `@3x` (240×240), and `@4x` (320×320). Each PNG is a square with the logo centered on transparent padding, so mixed aspect ratios line up in grids. Useful for emails, OG images, native apps without an SVG renderer, or legacy webviews.

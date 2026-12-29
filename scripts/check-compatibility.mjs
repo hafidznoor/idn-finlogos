@@ -7,6 +7,7 @@ import { createRequire } from 'node:module';
 import yaml from 'js-yaml';
 import { getLogo, getLogoUrl, listLogos } from 'idn-finlogos';
 import { getLogoSvg } from 'idn-finlogos/vanilla';
+import { BASE_SIZE, sizeLogo, svgRoot } from './svg-size.mjs';
 
 const require = createRequire(import.meta.url);
 // Brand name lookup must not switch to the app icon when capitalization changes.
@@ -75,12 +76,18 @@ for (const slug of publicSlugs) {
     const name = `${slug}@${scale}x.png`;
     pngFiles.add(name);
     assert(packaged.has(`dist/png/${name}`), `Missing PNG in npm package: ${name}`);
+    // The PNG IHDR stores the canvas width and height as big-endian integers.
+    const png = read(`dist/png/${name}`);
+    assert.equal(png.readUInt32BE(16), BASE_SIZE * scale, `Incorrect width: ${name}`);
+    assert.equal(png.readUInt32BE(20), BASE_SIZE * scale, `Incorrect height: ${name}`);
   }
 }
 for (const dir of platforms) assert.deepEqual(files(dir, '.svg'), mobileFiles, dir);
 assert.deepEqual(files('dist/png', '.png'), pngFiles, 'PNG paths must match published slugs');
 
 for (const slug of [...canonical, ...aliases.keys()]) {
+  const svg = read(`dist/icons/${slug}.svg`).toString();
+  assert.equal(svgRoot(svg), svgRoot(sizeLogo(svg, slug)), `Incorrect SVG size: ${slug}`);
   for (const ext of ['svg', 'mjs', 'js', 'd.ts']) {
     const file = `dist/icons/${slug}.${ext}`;
     assert(packaged.has(file), `Missing npm file: ${file}`);

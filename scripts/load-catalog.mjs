@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
+import { svgRoot, logoDimensions } from './svg-size.mjs';
 import { slugify } from './slugify.mjs';
 
 export function loadCatalog(repoRoot) {
@@ -29,8 +30,8 @@ export function loadCatalog(repoRoot) {
 }
 
 export function hasSvgNamespace(svg) {
-  const root = svg.match(/<svg\b(?:[^>"']|"[^"]*"|'[^']*')*>/);
-  return Boolean(root && /\sxmlns\s*=\s*(["'])http:\/\/www\.w3\.org\/2000\/svg\1/.test(root[0]));
+  const root = svgRoot(svg);
+  return Boolean(root && /\sxmlns\s*=\s*(["'])http:\/\/www\.w3\.org\/2000\/svg\1/.test(root));
 }
 
 export function validateCatalog({ logos, categories, iconsDir, retiredSlugs }) {
@@ -74,8 +75,24 @@ export function validateCatalog({ logos, categories, iconsDir, retiredSlugs }) {
     const iconPath = path.join(iconsDir, `${logo.slug}.svg`);
     if (!fs.existsSync(iconPath)) {
       errors.push(`${where}: icons/${logo.slug}.svg does not exist`);
-    } else if (!hasSvgNamespace(fs.readFileSync(iconPath, 'utf8'))) {
-      errors.push(`${where}: icons/${logo.slug}.svg requires xmlns="http://www.w3.org/2000/svg" on the root <svg>`);
+    } else {
+      const svg = fs.readFileSync(iconPath, 'utf8');
+      if (!hasSvgNamespace(svg)) {
+        errors.push(`${where}: icons/${logo.slug}.svg requires xmlns="http://www.w3.org/2000/svg" on the root <svg>`);
+      }
+      try {
+        const root = svgRoot(svg);
+        const expected = logoDimensions(svg, logo.slug);
+        for (const name of ['width', 'height']) {
+          const attribute = new RegExp(`\\s${name}\\s*=\\s*(["'])(.*?)\\1`);
+          const size = expected[name];
+          if (Number(root.match(attribute)?.[2]) !== size) {
+            errors.push(`${where}: root ${name} must be ${size} for this viewBox`);
+          }
+        }
+      } catch (error) {
+        errors.push(`${where}: ${error.message}`);
+      }
     }
 
     if (logo.aliases !== undefined && !Array.isArray(logo.aliases)) {
