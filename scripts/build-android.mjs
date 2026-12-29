@@ -20,6 +20,20 @@ const ASSETS_DIR = path.join(LIB_ROOT, 'src', 'main', 'assets', 'idn-finlogos');
 const KOTLIN_DIR = path.join(LIB_ROOT, 'src', 'main', 'kotlin', 'com', 'hafidznoor', 'idnfinlogos');
 const GRADLE_PROPS = path.join(ANDROID_ROOT, 'gradle.properties');
 
+function updateJitPackExamples(version) {
+  // The original 2.6.0 tag predates the signing fix. Only this version needs a commit.
+  const coordinate = version === '2.6.0' ? '845825f' : version;
+  for (const root of [REPO, ANDROID_ROOT]) {
+    const file = path.join(root, 'README.md');
+    const readme = fs.readFileSync(file, 'utf8');
+    const updated = readme.replace(
+      /com\.github\.hafidznoor:idn-finlogos:[^"]+/g,
+      `com.github.hafidznoor:idn-finlogos:${coordinate}`
+    );
+    if (updated !== readme) fs.writeFileSync(file, updated);
+  }
+}
+
 // Kotlin/Java string escape. Strings in source: backslash, double-quote, dollar (template), control chars.
 function kt(s) {
   return '"' + String(s)
@@ -127,6 +141,7 @@ function main() {
     gradleProps = (gradleProps.trim() + '\n' + versionLine + '\n').replace(/^\n+/, '');
   }
   fs.writeFileSync(GRADLE_PROPS, gradleProps);
+  updateJitPackExamples(manifest.version);
 
   console.log(`Built Android library`);
   console.log(`  logos copied:    ${manifest.logos.length}`);

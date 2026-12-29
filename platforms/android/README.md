@@ -18,7 +18,7 @@ dependencies {
 
 ### JitPack
 
-The original 2.6.0 tag fails to build on JitPack because Gradle cannot resolve the signing exclusion. Use the commit below for the 2.6.0 catalog and Android API. For the signed release with the exact version number, use Maven Central above.
+Use the release number without the leading `v`. For 2.6.0 only, use commit `845825f` because the original tag predates the Gradle signing fix.
 
 ```kotlin
 // settings.gradle.kts

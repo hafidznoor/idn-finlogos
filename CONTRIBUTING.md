@@ -150,7 +150,7 @@ The `release.yml` workflow waits for a reviewer in the `publish` environment bef
 | `publish-flutter` | pub.dev | Trusted publishing via OIDC |
 | `github-release` | GitHub Releases | (uses `GITHUB_TOKEN`) |
 
-**JitPack** requires zero CI action — it lazily builds the Android AAR on first consumer request, using the [`jitpack.yml`](./jitpack.yml) at the repo root.
+**JitPack** builds the Android AAR from the tag using [`jitpack.yml`](./jitpack.yml). After approval, the release workflow requests the public POM and AAR using the version without the leading `v` and checks the version and bundled files. The Android generator updates the JitPack examples in both READMEs.
 
 ### One-time setup before the first release
 

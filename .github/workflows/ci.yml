@@ -21,7 +21,7 @@ jobs:
         working-directory: platforms/android
         run: |
           version=$(sed -n 's/^VERSION_NAME=//p' gradle.properties)
-          ./gradlew :library:publishToMavenLocal -PjitpackBuild -PVERSION_NAME="$version"
+          VERSION="v$version" sh publish-jitpack.sh
           artifact="$HOME/.m2/repository/io/github/hafidznoor/idn-finlogos/$version/idn-finlogos-$version"
           test -s "$artifact.pom"
           unzip -p "$artifact.aar" assets/idn-finlogos/bca.svg > /dev/null
