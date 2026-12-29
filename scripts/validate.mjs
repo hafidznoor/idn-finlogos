@@ -3,13 +3,27 @@
 // dangling category reference is found.
 
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import yaml from 'js-yaml';
 import process from 'node:process';
 import { loadCatalog, validateCatalog } from './load-catalog.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 
 const catalog = loadCatalog(REPO);
-const errors = validateCatalog(catalog);
+const base = process.argv[2];
+let previous;
+if (base) {
+  const git = args => execFileSync('git', args, { cwd: REPO, encoding: 'utf8' });
+  const revision = git(['rev-parse', '--verify', '--end-of-options', `${base}^{commit}`]).trim();
+  const logos = yaml.load(git(['show', `${revision}:data/logos.yml`]));
+  const files = git(['diff', '--name-only', '--no-renames', '-z', revision, '--', 'icons/']);
+  previous = {
+    logos: new Map(logos.map(logo => [logo.slug, logo])),
+    changedIcons: new Set(files.split('\0')),
+  };
+}
+const errors = validateCatalog(catalog, previous);
 
 if (errors.length > 0) {
   console.error(`${errors.length} catalog error(s):\n`);

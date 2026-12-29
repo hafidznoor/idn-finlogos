@@ -1,0 +1,71 @@
+# FINDEV-4. Synthetic examples for catalogue and client tests.
+# The .example URLs, dates and versions are illustrative.
+- slug: sample-pay-old
+  name: Sample Pay (Old)
+  category: e-wallet
+  brandInfo:
+    brandId: brand-001
+    status: replaced
+    event: logo_refresh
+    changedOn: "2026-03-15"
+    successor: sample-pay
+    source: https://sample-pay.example/refresh
+    firstRelease: "2.0.0"
+
+- slug: sample-pay
+  name: Sample Pay
+  category: e-wallet
+  brandInfo:
+    brandId: brand-001
+    status: current
+    predecessor: sample-pay-old
+    source: https://sample-pay.example/refresh
+    verifiedOn: "2026-03-20"
+    firstRelease: "2.1.0"
+
+- slug: sample-cash
+  name: Sample Cash
+  category: e-wallet
+  aliases: [sample-wallet]
+  brandInfo:
+    brandId: brand-002
+    status: current
+    event: name_change
+    previousName: Sample Wallet
+    previousSlug: sample-wallet
+    changedOn: "2026-04-10"
+    source: https://sample-cash.example/rename
+    firstRelease: "2.0.0"
+
+- slug: sample-bank
+  name: Sample Bank
+  category: bank-logo
+  brandInfo:
+    brandId: brand-003
+    status: merged
+    event: merger
+    successor: sample-union
+    changedOn: "2026-05-01"
+    source: https://sample-union.example/merger
+
+- slug: sample-union
+  name: Sample Union
+  category: bank-logo
+  brandInfo:
+    brandId: brand-004
+    status: current
+    predecessor: sample-bank
+    source: https://sample-union.example/merger
+
+- slug: sample-credit
+  name: Sample Credit
+  category: financing
+  brandInfo:
+    brandId: brand-005
+    status: discontinued
+    event: closure
+    source: https://sample-credit.example/closure
+
+- slug: sample-legacy
+  name: Sample Legacy
+  category: financing

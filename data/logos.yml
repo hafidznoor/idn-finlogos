@@ -7,6 +7,10 @@
   name: 2c2p
   category: payment-gateway
   aliases: [2c2p-new]
+  brandInfo:
+    status: current
+    predecessor: 2c2p-old
+    source: https://2c2p.com/news/2c2p-unveils-new-priorities-branding/
 - slug: 2c2p-alt
   name: 2c2p (Alt)
   category: payment-gateway
@@ -14,6 +18,12 @@
 - slug: 2c2p-old
   name: 2c2p (Old)
   category: payment-gateway
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2025-10-29"
+    successor: 2c2p
+    source: https://2c2p.com/news/2c2p-unveils-new-priorities-branding/
 - slug: acc
   name: ACC
   category: financing
@@ -43,9 +53,19 @@
   name: AFPI
   category: regulatory
   aliases: [asosiasi-fintech-pendanaan-bersama-indonesia]
+  brandInfo:
+    status: current
+    predecessor: afpi-old
+    source: https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Ekonomi-Digital-Tumbuh-Hingga-Rp-4.500-Triliun-di-2030%2C-Pemerintah-dan-Asosiasi-Sepakat-Jaga-Inklusi-dan-Dorong-Literasi-Ke.aspx
 - slug: afpi-old
   name: AFPI (Old)
   category: regulatory
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2021-12-10"
+    successor: afpi
+    source: https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Ekonomi-Digital-Tumbuh-Hingga-Rp-4.500-Triliun-di-2030%2C-Pemerintah-dan-Asosiasi-Sepakat-Jaga-Inklusi-dan-Dorong-Literasi-Ke.aspx
 - slug: aia
   name: AIA
   category: insurance
@@ -83,9 +103,18 @@
   name: Alipay+
   category: miscellaneous
   aliases: [alipayplus]
+  brandInfo:
+    status: current
+    predecessor: alipay-plus-old
+    source: https://docs.alipayplus.com/alipayplus/alipayplus/release_acq/release_note_acq
 - slug: alipay-plus-old
   name: Alipay+ (Old)
   category: miscellaneous
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: alipay-plus
+    source: https://docs.alipayplus.com/alipayplus/alipayplus/release_acq/release_note_acq
 - slug: alipay-plus-old-alt
   name: Alipay+ (Old Alt)
   category: miscellaneous
@@ -233,9 +262,19 @@
   name: Bank Banten
   category: bank-logo
   aliases: ['137', bank-banten, pdbbidj1, bpd-banten, bank-pembangunan-daerah-banten]
+  brandInfo:
+    status: current
+    predecessor: bank-bpd-banten-old
+    source: https://www.bankbanten.co.id/en/pengumuman-perubahan-logo-pt-bank-pembangunan-daerah-banten-perseroda-tbk/
 - slug: bank-bpd-banten-old
   name: Bank BPD Banten (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2026-08-01"
+    successor: bank-bpd-banten
+    source: https://www.bankbanten.co.id/en/pengumuman-perubahan-logo-pt-bank-pembangunan-daerah-banten-perseroda-tbk/
 - slug: bank-bpd-diy
   name: Bank BPD DIY
   category: bank-logo
@@ -317,9 +356,18 @@
   name: Bank SulutGo (BSG)
   category: bank-logo
   aliases: [bsg, '127', bank-sulutgo, pdwuidj1, bpd-sulut, bpd-sulut-gorontalo]
+  brandInfo:
+    status: current
+    predecessor: bank-bpd-sulutgo-old
+    source: https://www.banksulutgo.co.id/profil/read/7/logo-bank-sulutgo.html
 - slug: bank-bpd-sulutgo-old
   name: Bank BPD Sulutgo (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: bank-bpd-sulutgo
+    source: https://www.banksulutgo.co.id/profil/read/7/logo-bank-sulutgo.html
 - slug: bank-bpd-sumsel-babel
   name: Bank BPD Sumsel Babel
   category: bank-logo
@@ -349,6 +397,12 @@
 - slug: bank-dki-old
   name: Bank DKI (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2025-06-22"
+    successor: bank-jakarta
+    source: https://www.bankjakarta.co.id/tentang-kami/media/siaran-pers/31779111-32d3-43f8-9dcb-a11e2a3f6630
 - slug: bank-ganesha
   name: Bank Ganesha
   category: bank-logo
@@ -372,6 +426,10 @@
   name: Bank Jakarta
   category: bank-logo
   aliases: ['111', bank-dki-jakarta, bdkiidj1, bank-dki-1, bank-dki, bank-dki-alt]
+  brandInfo:
+    status: current
+    predecessor: bank-dki-old
+    source: https://www.bankjakarta.co.id/tentang-kami/media/siaran-pers/31779111-32d3-43f8-9dcb-a11e2a3f6630
 - slug: bank-jasa-jakarta
   name: Bank Jasa Jakarta
   category: bank-logo
@@ -484,12 +542,21 @@
   name: BCA Flazz
   category: prepaid-card
   aliases: [bca-flazz-new, flazz]
+  brandInfo:
+    status: current
+    predecessor: bca-flazz-old
+    source: https://www.bca.co.id/id/tentang-bca/media-riset/pressroom/siaran-pers/2021/04/03/06/01/berburu-flazz-bca-dengan-logo-baru-di-bca-expoversary-online-2021
 - slug: bca-flazz-alt
   name: BCA Flazz (Alt)
   category: prepaid-card
 - slug: bca-flazz-old
   name: BCA Flazz (Old)
   category: prepaid-card
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: bca-flazz
+    source: https://www.bca.co.id/id/tentang-bca/media-riset/pressroom/siaran-pers/2021/04/03/06/01/berburu-flazz-bca-dengan-logo-baru-di-bca-expoversary-online-2021
 - slug: bca-klikpay
   name: BCA KlikPay
   category: direct-debit
@@ -573,6 +640,10 @@
   name: BRI
   category: bank-logo
   aliases: [bri-new, bank-rakyat-indonesia, brinidja, '002']
+  brandInfo:
+    status: current
+    predecessor: bri-old
+    source: https://bri.co.id/web/guest/id/promo-news-detail/1289
 - slug: bri-alt
   name: BRI (Alt)
   category: bank-logo
@@ -598,6 +669,12 @@
 - slug: bri-old
   name: BRI (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2025-12-16"
+    successor: bri
+    source: https://bri.co.id/web/guest/id/promo-news-detail/1289
 - slug: bri-vertical
   name: BRI (Vertical)
   category: bank-logo
@@ -629,19 +706,39 @@
   name: BTN
   category: bank-logo
   aliases: [btn-new, bank-tabungan-negara, btanidja, '200']
+  brandInfo:
+    status: current
+    predecessor: btn-old
+    source: https://www.btn.co.id/id/about/gallery/news/news/listing/2024/03/24/ubah-logo-baru-btn-makin-percaya-diri
 - slug: btn-alt
   name: BTN (Alt)
   category: bank-logo
 - slug: btn-old
   name: BTN (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2024-03-03"
+    successor: btn
+    source: https://www.btn.co.id/id/about/gallery/news/news/listing/2024/03/24/ubah-logo-baru-btn-makin-percaya-diri
 - slug: btn-syariah
   name: BTN Syariah
   category: bank-logo
   aliases: [btn-syariah-new]
+  brandInfo:
+    status: current
+    predecessor: btn-syariah-old
+    source: https://www.btn.co.id/-/media/Files/info-publik/Pengumuman-Perubahan-Logo-Unit-Usaha-Syariah-UUS-PT-Bank-Tabungan-Negara-Persero-Tbk.pdf#page=1
 - slug: btn-syariah-old
   name: BTN Syariah (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2024-03-21"
+    successor: btn-syariah
+    source: https://www.btn.co.id/-/media/Files/info-publik/Pengumuman-Perubahan-Logo-Unit-Usaha-Syariah-UUS-PT-Bank-Tabungan-Negara-Persero-Tbk.pdf#page=1
 - slug: btpn
   name: BTPN
   category: bank-logo
@@ -832,12 +929,21 @@
   name: DOKU by Antom
   category: e-wallet
   aliases: [doku-by-antom]
+  brandInfo:
+    status: current
+    predecessor: doku-old
+    source: https://www.doku.com/blog/doku-names-himelda-renuat-ceo-as-ant-internationals-antom-deepens-strategic-investment-in-indonesias-payments-leader
 - slug: doku-alt
   name: DOKU by Antom (Alt)
   category: e-wallet
 - slug: doku-old
   name: DOKU (Old)
   category: e-wallet
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: doku
+    source: https://www.doku.com/blog/doku-names-himelda-renuat-ceo-as-ant-internationals-antom-deepens-strategic-investment-in-indonesias-payments-leader
 - slug: doku-wallet
   name: DOKU e-Wallet
   category: e-wallet
@@ -1036,9 +1142,18 @@
   name: IndiHome
   category: isp
   aliases: [indihome-new, indi-home]
+  brandInfo:
+    status: current
+    predecessor: indihome-old
+    source: https://assets.telkomsel.com/public/2025-03/Telkomsel-Sustainability-Report-2023-webver--EN.pdf?VersionId=FKF8am0DjuIIQ5gKaW2ALY29IRtEDMW5#page=32
 - slug: indihome-old
   name: IndiHome (Old)
   category: isp
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: indihome
+    source: https://assets.telkomsel.com/public/2025-03/Telkomsel-Sustainability-Report-2023-webver--EN.pdf?VersionId=FKF8am0DjuIIQ5gKaW2ALY29IRtEDMW5#page=32
 - slug: indodana
   name: Indodana
   category: financing
@@ -1061,9 +1176,19 @@
   name: Inhealth
   category: insurance
   aliases: [mandiri-inhealth]
+  brandInfo:
+    status: current
+    predecessor: inhealth-old
+    source: https://www.inhealth.co.id/id/news/7d107032-9bed-4506-8957-95d77f758fdb/rebranding-inhealth-hadir-dengan-logo-baru
 - slug: inhealth-old
   name: Mandiri Inhealth (Old)
   category: insurance
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2026-06-02"
+    successor: inhealth
+    source: https://www.inhealth.co.id/id/news/7d107032-9bed-4506-8957-95d77f758fdb/rebranding-inhealth-hadir-dengan-logo-baru
 - slug: inklusi-keuangan
   name: Inklusi Keuangan
   category: regulatory
@@ -1096,6 +1221,10 @@
   name: Bank Jago
   category: bank-logo
   aliases: [jagbidja, '542', bank-jago]
+  brandInfo:
+    status: current
+    predecessor: jago-old
+    source: https://www.jago.com/id/media-center/events/say-yellow-to-the-next-chapter-of-jago
 - slug: jago-app
   name: Jago App
   category: bank-app
@@ -1105,6 +1234,12 @@
 - slug: jago-old
   name: Jago (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2026-06-11"
+    successor: jago
+    source: https://www.jago.com/id/media-center/events/say-yellow-to-the-next-chapter-of-jago
 - slug: jakcard
   name: Jakcard
   category: prepaid-card
@@ -1172,9 +1307,18 @@
   name: KAI Commuter
   category: transportation
   aliases: [kai-commuter-new, krl, commuterline]
+  brandInfo:
+    status: current
+    predecessor: kai-commuter-old
+    source: https://www.commuterline.id/files/download/annual_report/Annual-Report-2020.pdf#page=29
 - slug: kai-commuter-old
   name: KAI Commuter (Old)
   category: transportation
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: kai-commuter
+    source: https://www.commuterline.id/files/download/annual_report/Annual-Report-2020.pdf#page=29
 - slug: kai-logistik
   name: KAI Logistik
   category: logistic
@@ -1193,16 +1337,36 @@
   name: KB Bank
   category: bank-logo
   aliases: [bbukidja, '441', kb-indonesia, bank-kb-indonesia, kb-bukopin]
+  brandInfo:
+    status: current
+    predecessor: kb-bank-old
+    source: https://www.kbbank.co.id/article-detail2/lengkapi-perjalanan-transformasi-kb-bank-resmi-jadi-nama-dan-logo-baru-perusahaan
 - slug: kb-bank-old
   name: KB Bukopin (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2024-03-03"
+    successor: kb-bank
+    source: https://www.kbbank.co.id/article-detail2/lengkapi-perjalanan-transformasi-kb-bank-resmi-jadi-nama-dan-logo-baru-perusahaan
 - slug: kb-bank-syariah
   name: KB Bank Syariah
   category: bank-logo
   aliases: ['521', sdobidj1, kbbs, bank-kb-bukopin-syariah, kb-bukopin-syariah]
+  brandInfo:
+    status: current
+    predecessor: kb-bank-syariah-old
+    source: https://www.kbbanksyariah.co.id/kb-bukopin-syariah-ubah-merek-dan-logo-perusahaan-jadi-kb-bank-syariah
 - slug: kb-bank-syariah-old
   name: KB Bukopin Syariah (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2024-03-19"
+    successor: kb-bank-syariah
+    source: https://www.kbbanksyariah.co.id/kb-bukopin-syariah-ubah-merek-dan-logo-perusahaan-jadi-kb-bank-syariah
 - slug: kb-bukopin-alt
   name: KB Bukopin (Alt)
   category: bank-logo
@@ -1210,9 +1374,18 @@
   name: KBank Indonesia
   category: bank-logo
   aliases: [bank-kasikorn-indonesia, '157', masdidj1, bank-maspion]
+  brandInfo:
+    status: current
+    predecessor: kbank-indonesia-old
+    source: https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2e3bee2e18_d55a1fb663.pdf#page=189
 - slug: kbank-indonesia-old
   name: Bank Maspion (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: kbank-indonesia
+    source: https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/2e3bee2e18_d55a1fb663.pdf#page=189
 - slug: keb-hana-bank
   name: KEB Hana Bank
   category: bank-logo
@@ -1237,9 +1410,19 @@
   name: Komdigi
   category: regulatory
   aliases: [kementerian-komunikasi-dan-informatika, kominfo]
+  brandInfo:
+    status: current
+    predecessor: komdigi-old
+    source: https://tubankab.go.id/entry/kementerian-komunikasi-dan-digital-ri-resmi-luncurkan-logo-baru
 - slug: komdigi-old
   name: KOMINFO (Old)
   category: regulatory
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2024-12-23"
+    successor: komdigi
+    source: https://tubankab.go.id/entry/kementerian-komunikasi-dan-digital-ri-resmi-luncurkan-logo-baru
 - slug: korlantas-polri
   name: Korlantas Polri
   category: government
@@ -1357,9 +1540,18 @@
   name: Livin' by Mandiri
   category: bank-app
   aliases: [mandiri-livin-new, livin, livin-by-mandiri]
+  brandInfo:
+    status: current
+    predecessor: mandiri-livin-old
+    source: https://www.bankmandiri.co.id/livin/edukasi/blog/update-livin-by-mandiri
 - slug: mandiri-livin-old
   name: Livin' by Mandiri (Old)
   category: bank-app
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: mandiri-livin
+    source: https://www.bankmandiri.co.id/livin/edukasi/blog/update-livin-by-mandiri
 - slug: mandiri-taspen
   name: Mandiri Taspen
   category: bank-logo
@@ -1542,9 +1734,18 @@
   name: Nobu Bank
   category: bank-logo
   aliases: ['503', lfibidj1, bank-nationalnobu]
+  brandInfo:
+    status: current
+    predecessor: nobu-old
+    source: https://www.nobubank.com/id/blog-posts/nobu-bank-level-up/
 - slug: nobu-old
   name: NOBU (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: nobu
+    source: https://www.nobubank.com/id/blog-posts/nobu-bank-level-up/
 - slug: ocbc-nisp
   name: OCBC NISP
   category: bank-logo
@@ -1653,6 +1854,10 @@
   name: Permata Bank
   category: bank-logo
   aliases: [permata-bank-new, bank-permata, bbbaidja, '013']
+  brandInfo:
+    status: current
+    predecessor: permata-old
+    source: https://www.permatabank.com/sites/default/files/documents/pdf/071%20BNLI%20Keterbukaan%20Informasi%20Perubahan%20Logo%20BNLI.pdf
 - slug: permata-alt
   name: Permata Bank (Alt)
   category: bank-logo
@@ -1660,6 +1865,11 @@
 - slug: permata-old
   name: Permata Bank (Old)
   category: bank-logo
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: permata
+    source: https://www.permatabank.com/sites/default/files/documents/pdf/071%20BNLI%20Keterbukaan%20Informasi%20Perubahan%20Logo%20BNLI.pdf
 - slug: pgn
   name: PGN
   category: utilities
@@ -1680,9 +1890,18 @@
   name: Pos Indonesia
   category: logistic
   aliases: [pos-indonesia-new, posindo]
+  brandInfo:
+    status: current
+    predecessor: pos-indonesia-old
+    source: https://admin-piol.posindonesia.co.id/media/Annual%20Report%20PosIND%202024.pdf#page=41
 - slug: pos-indonesia-old
   name: Pos Indonesia (Old)
   category: logistic
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: pos-indonesia
+    source: https://admin-piol.posindonesia.co.id/media/Annual%20Report%20PosIND%202024.pdf#page=41
 - slug: pospay
   name: Pospay
   category: e-wallet
@@ -1803,9 +2022,19 @@
   name: simPATI
   category: mobile-telco
   aliases: [simpati-new]
+  brandInfo:
+    status: current
+    predecessor: simpati-old
+    source: https://www.telkomsel.com/about-us/news/evolusi-brand-legendaris-simpati-di-momen-30-tahun-telkomsel-untuk-majukan-indonesia
 - slug: simpati-old
   name: simPATI (Old)
   category: mobile-telco
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2025-05-26"
+    successor: simpati
+    source: https://www.telkomsel.com/about-us/news/evolusi-brand-legendaris-simpati-di-momen-30-tahun-telkomsel-untuk-majukan-indonesia
 - slug: sinarmas
   name: Sinarmas
   category: bank-logo
@@ -1849,9 +2078,19 @@
 - slug: sun-life
   name: Sun Life
   category: insurance
+  brandInfo:
+    status: current
+    predecessor: sun-life-old
+    source: https://www.sunlife.co.id/id/about-us/newsroom/press-releases/2026/sunlife-unveils-new-global-brand/
 - slug: sun-life-old
   name: Sun Life (Old)
   category: insurance
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2026-10-16"
+    successor: sun-life
+    source: https://www.sunlife.co.id/id/about-us/newsroom/press-releases/2026/sunlife-unveils-new-global-brand/
 - slug: sunday-insurance
   name: Sunday Insurance
   category: insurance
@@ -2008,9 +2247,19 @@
   name: Verifone
   category: miscellaneous
   aliases: [verifone-new]
+  brandInfo:
+    status: current
+    predecessor: verifone-old
+    source: https://www.verifone.com/resources/press-room-article-verifone-launches-new-brand
 - slug: verifone-old
   name: Verifone (Old)
   category: miscellaneous
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    changedOn: "2023-06-30"
+    successor: verifone
+    source: https://www.verifone.com/resources/press-room-article-verifone-launches-new-brand
 - slug: vidio
   name: Vidio
   category: entertainment
@@ -2115,9 +2364,18 @@
   name: XL HOME
   category: isp
   aliases: [xl-satu]
+  brandInfo:
+    status: current
+    predecessor: xl-home-old
+    source: https://home.xl.co.id/bantuan
 - slug: xl-home-old
   name: XL Satu (Old)
   category: isp
+  brandInfo:
+    status: replaced
+    event: logo_refresh
+    successor: xl-home
+    source: https://home.xl.co.id/bantuan
 - slug: xl-prioritas
   name: XL Prioritas
   category: mobile-telco

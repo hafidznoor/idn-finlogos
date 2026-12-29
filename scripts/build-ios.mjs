@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import { copyPlatformAssets } from './platform-assets.mjs';
+import { loadCatalog } from './load-catalog.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
@@ -29,6 +30,25 @@ function sw(s) {
 function swArr(items) {
   if (items.length === 0) return '[]';
   return '[' + items.map(sw).join(', ') + ']';
+}
+
+function brandInfoEntries(manifest) {
+  // Older web builds omit brandInfo. Use the source catalogue for those builds.
+  const fallback = manifest.logos.some(logo => logo.brandInfo)
+    ? null
+    : new Map(loadCatalog(REPO).logos.map(logo => [logo.slug, logo.brandInfo]));
+  const fields = [
+    'brandId', 'status', 'event', 'changedOn', 'predecessor', 'successor',
+    'source', 'verifiedOn', 'firstRelease', 'previousName', 'previousSlug'
+  ];
+  const entries = [];
+  for (const { slug, brandInfo: metadata } of manifest.logos) {
+    const info = metadata ?? fallback?.get(slug);
+    if (!info) continue;
+    const args = fields.map(field => `${field}: ${info[field] == null ? 'nil' : sw(info[field])}`);
+    entries.push(`        ${sw(slug)}: BrandInfo(${args.join(', ')}),`);
+  }
+  return entries;
 }
 
 function main() {
@@ -68,6 +88,15 @@ function main() {
     );
   }
   lines.push('    ]');
+  lines.push('');
+  const history = brandInfoEntries(manifest);
+  if (history.length) {
+    lines.push('    static let brandInfo: [String: BrandInfo] = [');
+    lines.push(...history);
+    lines.push('    ]');
+  } else {
+    lines.push('    static let brandInfo: [String: BrandInfo] = [:]');
+  }
   lines.push('');
   lines.push('    static let categories: [Category] = [');
   for (const c of categoriesSorted) {

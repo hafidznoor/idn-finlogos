@@ -349,7 +349,9 @@ import { listLogos, type LogoMeta } from 'idn-finlogos';
 const banks: LogoMeta[] = listLogos({ category: 'bank-logo' });
 ```
 
-Each `LogoMeta` carries: `slug`, `name`, `category`, `aliases`, `tags`, plus accessors for SVG content and URLs.
+The manifest, `listLogos()` and `getLogo()` include optional `brandInfo` when the catalogue has brand history. Use `logo.brandInfo?.status` to read `current`, `replaced`, `merged` or `discontinued`. A missing status means the catalogue makes no status claim. The `successor` field is a canonical slug. A lookup still returns the artwork for the requested slug, including merged and discontinued brands.
+
+The CLI's `info` command shows the available fields and the successor's name. Use `info --json` to read the same `brandInfo` object as in the manifest.
 
 ---
 
@@ -419,6 +421,15 @@ struct BcaLogo: View {
 ```
 
 **Catalog API:** `IdnFinLogos.all`, `byCategory(_:)`, `get(_:)`, `search(_:)`.
+
+Read optional history through `LogoMeta.brandInfo`. A missing value means the catalogue has no recorded history. A successor is a canonical slug. Merged and discontinued brands keep their original artwork.
+
+```swift
+let logo = IdnFinLogos.get("bri-old")
+let status = logo?.brandInfo?.status
+let changedOn = logo?.brandInfo?.changedOn
+let successor = logo?.brandInfo?.successor.flatMap { IdnFinLogos.get($0) }
+```
 
 **Minimum platforms:** iOS 13, macOS 11, tvOS 13, watchOS 6.
 

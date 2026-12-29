@@ -415,6 +415,21 @@ async function cmdInfo(query, opts) {
   if (meta.tags && meta.tags.length) {
     process.stdout.write(`  tags:      ${meta.tags.join(', ')}\n`);
   }
+  if (meta.brandInfo) {
+    const info = meta.brandInfo;
+    for (const field of [
+      'status', 'changedOn', 'successor', 'predecessor', 'event', 'brandId',
+      'previousName', 'previousSlug', 'source', 'verifiedOn', 'firstRelease'
+    ]) {
+      const value = info[field];
+      if (!value) continue;
+      const related = field === 'successor' || field === 'predecessor'
+        ? manifest.logos.find(logo => logo.slug === value)
+        : undefined;
+      const display = related ? `${related.name} (${value})` : value;
+      process.stdout.write(`  ${(field + ':').padEnd(11)}${display}\n`);
+    }
+  }
   process.stdout.write(`  svg:       ${urls.svg.jsdelivr}\n`);
   process.stdout.write(`  png @2x:   ${urls.png.jsdelivr}\n`);
   process.stdout.write(`\nDownload it:\n  idn-finlogos download ${meta.slug}\n`);

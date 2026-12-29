@@ -122,6 +122,7 @@ async function main() {
       category: logo.category,
       aliases: logo.aliases ?? [],
       tags: logo.tags ?? [],
+      brandInfo: logo.brandInfo,
       formats: ['svg'],
       path: `icons/${logo.slug}.svg`
     });
@@ -328,12 +329,27 @@ module.exports = { VERSION, PACKAGE_NAME, listLogos, getCategories, getLogo, get
   // dist/index.d.ts — types.
   fs.writeFileSync(
     path.join(DIST, 'index.d.ts'),
-    `export type LogoMeta = {
+    `export type BrandInfo = {
+  brandId?: string;
+  status?: 'current' | 'replaced' | 'merged' | 'discontinued';
+  event?: 'logo_refresh' | 'name_change' | 'merger' | 'closure';
+  changedOn?: string;
+  predecessor?: string;
+  successor?: string;
+  source?: string;
+  verifiedOn?: string;
+  firstRelease?: string;
+  previousName?: string;
+  previousSlug?: string;
+};
+
+export type LogoMeta = {
   slug: string;
   name: string;
   category: string;
   aliases: string[];
   tags: string[];
+  brandInfo?: BrandInfo;
   formats: Array<'svg'>;
   path: string;
 };

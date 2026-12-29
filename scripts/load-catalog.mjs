@@ -3,6 +3,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { isDeepStrictEqual } from 'node:util';
 import yaml from 'js-yaml';
 import { svgRoot, logoDimensions } from './svg-size.mjs';
 import { slugify } from './slugify.mjs';
@@ -34,7 +35,95 @@ export function hasSvgNamespace(svg) {
   return Boolean(root && /\sxmlns\s*=\s*(["'])http:\/\/www\.w3\.org\/2000\/svg\1/.test(root));
 }
 
-export function validateCatalog({ logos, categories, iconsDir, retiredSlugs }) {
+function isHttpsUrl(value) {
+  if (typeof value !== 'string' || !/^https:\/\/[^\s]+$/i.test(value)) return false;
+  try {
+    return Boolean(new URL(value).hostname);
+  } catch {
+    return false;
+  }
+}
+
+function validateBrandInfo(logos, seenSlugs, previous, errors) {
+  const successors = new Map();
+  const labels = new Map();
+  const events = {
+    replaced: 'logo_refresh',
+    current: 'name_change',
+    merged: 'merger',
+    discontinued: 'closure',
+  };
+  for (const logo of logos) {
+    if (!seenSlugs.has(logo?.slug)) continue;
+    const { slug, brandInfo: info } = logo;
+    const label = `data/logos.yml: ${logo.name} (${slug}) brandInfo`;
+    labels.set(slug, label);
+    const changed = previous && (!isDeepStrictEqual(previous.logos.get(slug), logo)
+      || previous.changedIcons.has(`icons/${slug}.svg`));
+    if (info === undefined && !changed) continue;
+    if (!info || typeof info !== 'object' || Array.isArray(info) || info instanceof Date) {
+      errors.push(`${label}: add an object with status and source`);
+      continue;
+    }
+    const validStatus = typeof info.status === 'string' && Object.hasOwn(events, info.status);
+    if (!validStatus) {
+      errors.push(`${label}.status: use current, replaced, merged or discontinued`);
+    }
+    if (!isHttpsUrl(info.source)) {
+      errors.push(`${label}.source: provide an official HTTPS URL`);
+    }
+    if (validStatus && info.event !== undefined && info.event !== events[info.status]) {
+      errors.push(`${label}.event: use ${events[info.status]} for status ${info.status}`);
+    }
+    for (const field of ['brandId', 'previousName', 'previousSlug', 'firstRelease']) {
+      if (info[field] !== undefined && (typeof info[field] !== 'string' || !info[field].trim())) {
+        errors.push(`${label}.${field}: use a non-empty string or omit it`);
+      }
+    }
+    for (const field of ['changedOn', 'verifiedOn']) {
+      const date = info[field];
+      if (date === undefined) continue;
+      if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)
+          || !Number.isFinite(Date.parse(date)) || new Date(date).toISOString().slice(0, 10) !== date) {
+        errors.push(`${label}.${field}: use a real calendar date quoted as "YYYY-MM-DD" or omit it`);
+      }
+    }
+    for (const field of ['predecessor', 'successor']) {
+      const target = info[field];
+      if (target === undefined) continue;
+      if (!seenSlugs.has(target) || (field === 'predecessor' && target === slug)) {
+        errors.push(`${label}.${field}: replace ${JSON.stringify(target)} with another canonical logo slug`);
+      } else if (field === 'successor') {
+        successors.set(slug, target);
+      }
+    }
+    if (['merged', 'replaced'].includes(info.status) && info.successor === undefined) {
+      errors.push(`${label}.successor: add the replacement logo's canonical slug`);
+    }
+    if (['current', 'discontinued'].includes(info.status) && info.successor !== undefined) {
+      errors.push(`${label}.successor: remove it for status ${info.status}`);
+    }
+  }
+
+  // Each logo has at most one outgoing edge. Visit each chain only once.
+  const visited = new Set();
+  for (const start of successors.keys()) {
+    const chain = new Set();
+    let slug = start;
+    while (successors.has(slug) && !visited.has(slug)) {
+      visited.add(slug);
+      chain.add(slug);
+      slug = successors.get(slug);
+    }
+    if (chain.has(slug)) {
+      const path = [...chain];
+      const cycle = path.slice(path.indexOf(slug));
+      errors.push(`${labels.get(slug)}.successor: break the cycle ${[...cycle, slug].join(' -> ')}`);
+    }
+  }
+}
+
+export function validateCatalog({ logos, categories, iconsDir, retiredSlugs }, previous) {
   const errors = [];
 
   const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -102,6 +191,8 @@ export function validateCatalog({ logos, categories, iconsDir, retiredSlugs }) {
       errors.push(`${where}: 'tags' must be an array of strings`);
     }
   }
+
+  validateBrandInfo(logos, seenSlugs, previous, errors);
 
   // Aliases are alternate lookup keys (e.g. retired slugs), so they share the
   // slug namespace: an alias must not collide with any slug or another alias.
