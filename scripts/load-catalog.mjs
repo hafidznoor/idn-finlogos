@@ -24,6 +24,11 @@ export function loadCatalog(repoRoot) {
   return { logos, categories, iconsDir, logosPath, categoriesPath };
 }
 
+export function hasSvgNamespace(svg) {
+  const root = svg.match(/<svg\b(?:[^>"']|"[^"]*"|'[^']*')*>/);
+  return Boolean(root && /\sxmlns\s*=\s*(["'])http:\/\/www\.w3\.org\/2000\/svg\1/.test(root[0]));
+}
+
 export function validateCatalog({ logos, categories, iconsDir }) {
   const errors = [];
 
@@ -65,6 +70,8 @@ export function validateCatalog({ logos, categories, iconsDir }) {
     const iconPath = path.join(iconsDir, `${logo.slug}.svg`);
     if (!fs.existsSync(iconPath)) {
       errors.push(`${where}: icons/${logo.slug}.svg does not exist`);
+    } else if (!hasSvgNamespace(fs.readFileSync(iconPath, 'utf8'))) {
+      errors.push(`${where}: icons/${logo.slug}.svg requires xmlns="http://www.w3.org/2000/svg" on the root <svg>`);
     }
 
     if (logo.aliases !== undefined && !Array.isArray(logo.aliases)) {

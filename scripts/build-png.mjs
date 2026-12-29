@@ -33,8 +33,7 @@ function squareViewBox(svg, slug) {
   const side = Math.max(w, h);
   const vb = `${x - (side - w) / 2} ${y - (side - h) / 2} ${side} ${side}`;
   let out = svg.replace(m[0], `viewBox="${vb}"`);
-  // dist SVGs are written without xmlns (browsers inline them fine), but
-  // resvg's XML parser requires the namespace on the root element.
+  // Support older dist SVGs that lack the namespace required by resvg.
   if (!/<svg[^>]*\sxmlns=/.test(out)) {
     out = out.replace(/<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
   }

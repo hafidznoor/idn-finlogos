@@ -14,8 +14,8 @@ export default {
         }
       }
     },
-    { name: 'removeXMLNS', active: false },
-    { name: 'removeDimensions', active: false },
+    // Keep xmlns for <img> and CSS backgrounds. SVGO 3 ignores active: false.
+    'removeDimensions',
     'removeXMLProcInst',
     'removeComments',
     'removeMetadata',
