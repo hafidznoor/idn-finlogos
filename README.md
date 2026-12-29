@@ -797,7 +797,7 @@ Mobile packages bundle 629 catalog SVGs and six compatibility files. The optimiz
 Yes — this package ships only the SVG files plus a catalog. Pair with **Coil** + `coil-svg` on Android, **SVGKit** on iOS, **flutter_svg** on Flutter (or any equivalent).
 
 **Q: What's the difference between Maven Central and JitPack for Android?**
-Use Maven Central for the signed 2.6.0 release. JitPack builds the original tag with a Gradle signing command that fails. Pin the [fix commit](https://github.com/hafidznoor/idn-finlogos/commit/845825ff12f46f9b1db500ec60523627d8d97f61) on JitPack to get the same 2.6.0 catalog and Android API.
+Maven Central serves the signed Android release. JitPack builds from the Git tag. Use the version number without the leading `v`. For 2.6.0 only, use the [fix commit](https://github.com/hafidznoor/idn-finlogos/commit/845825ff12f46f9b1db500ec60523627d8d97f61) because the original tag predates the Gradle signing fix.
 
 **Q: Is there a GitHub Packages mirror?**
 Yes, for npm (`@hafidznoor/idn-finlogos`) and Android Maven (`io.github.hafidznoor:idn-finlogos`). See [GitHub Packages (mirror)](#from-github-packages-mirror). The canonical channels remain recommended.

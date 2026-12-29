@@ -25,6 +25,34 @@ jobs:
     steps:
       - run: echo "Release ${GITHUB_REF_NAME} approved."
 
+  verify-jitpack:
+    needs: gate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Verify the public JitPack version
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          test "$version" = "$(node -p 'require("./package.json").version')"
+          artifact="https://jitpack.io/com/github/hafidznoor/idn-finlogos/$version/idn-finlogos-$version"
+          # The first request starts the build. JitPack may return 404 while it runs.
+          curl --fail --silent --show-error --location --retry 10 --retry-all-errors \
+            --retry-delay 20 --max-time 120 --output library.pom "$artifact.pom"
+          curl --fail --silent --show-error --location --retry 3 --retry-all-errors \
+            --retry-delay 10 --max-time 120 --output library.aar "$artifact.aar"
+          python3 - "$version" <<'PY'
+          import sys
+          import xml.etree.ElementTree as ET
+          from zipfile import ZipFile
+
+          pom = ET.parse("library.pom")
+          if pom.findtext("{*}version") != sys.argv[1]:
+              raise SystemExit("Unexpected JitPack version")
+          with ZipFile("library.aar") as aar:
+              if not aar.read("classes.jar") or not aar.read("assets/idn-finlogos/bca.svg"):
+                  raise SystemExit("Incomplete JitPack AAR")
+          PY
+
   publish-npm:
     needs: gate
     runs-on: ubuntu-latest
