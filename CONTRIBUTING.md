@@ -144,7 +144,7 @@ The `release.yml` workflow waits for a reviewer in the `publish` environment bef
 
 | Job | Registry | Required secrets |
 |---|---|---|
-| `publish-npm` | npm | `NPM_TOKEN` (granular token scoped to `idn-finlogos`) |
+| `publish-npm` | npm | Trusted publishing via OIDC |
 | `publish-npm-ghp` | GitHub Packages (npm) | `GITHUB_TOKEN` |
 | `publish-android` | Maven Central and GitHub Packages (Maven) | `GITHUB_TOKEN`, `MAVEN_CENTRAL_USERNAME`, `MAVEN_CENTRAL_PASSWORD`, `SIGNING_KEY`, `SIGNING_PASSWORD` |
 | `publish-flutter` | pub.dev | Trusted publishing via OIDC |
@@ -157,7 +157,7 @@ The `release.yml` workflow waits for a reviewer in the `publish` environment bef
 1. **Sonatype Central Portal** ([central.sonatype.com](https://central.sonatype.com)) — register, verify the `io.github.hafidznoor` namespace by adding the assigned TXT record to your domain or via the GitHub-handle proof.
 2. **GPG signing key** — generate (`gpg --gen-key`), publish to `keys.openpgp.org`, then export the private key as ASCII-armored (`gpg --armor --export-secret-keys <KEY_ID>`) and store its contents in the `SIGNING_KEY` secret. Store the key's passphrase in `SIGNING_PASSWORD`.
 3. **pub.dev** — configure trusted publishing for this repository and `release.yml`.
-4. **npm** — verify that `NPM_TOKEN` can publish `idn-finlogos` and has access to the package.
+4. **npm** — in the [package settings](https://www.npmjs.com/package/idn-finlogos/access), configure GitHub Actions as a trusted publisher for owner `hafidznoor`, repository `idn-finlogos` and workflow `release.yml`. Leave the environment blank because only the approval job uses `publish`. Allow direct `npm publish`. The npm job uses Node 24 and npm 11.5.1 or later. It publishes through OIDC after the GitHub approval, without an npm token or per-release npm verification.
 
 Check each publishing job after approval. The GitHub release depends on npm success and can be created even if a mobile publication failed.
 

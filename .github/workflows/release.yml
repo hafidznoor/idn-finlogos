@@ -6,7 +6,6 @@ on:
 
 permissions:
   contents: write   # for gh release create
-  id-token: write   # for npm provenance via OIDC
   packages: write   # for GitHub Packages (npm + Maven) publish
 
 # Each job is independent: the generated platform sources (Catalog.kt,
@@ -56,23 +55,20 @@ jobs:
   publish-npm:
     needs: gate
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v6
-
       - uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '24'
           registry-url: 'https://registry.npmjs.org'
-          cache: npm
+          package-manager-cache: false
 
       - run: npm ci
-      - run: npm run validate
-      - run: npm run build
-
-      - name: Publish to npm with provenance
-        run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      - name: Publish to npm with trusted publishing
+        run: npm publish --access public
 
   # Mirror npm publish to GitHub Packages. The canonical npmjs.org package
   # `idn-finlogos` is unscoped, but GHP only accepts scoped names that match
@@ -179,8 +175,9 @@ jobs:
   publish-flutter:
     needs: gate
     runs-on: ubuntu-latest
-    # id-token: write is inherited from the workflow-level permissions
-    # block and is required for pub.dev OIDC trusted publishing.
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v6
 
