@@ -327,7 +327,7 @@ const List<LogoMeta> catalogLogos = <LogoMeta>[
   LogoMeta(slug: 'j-trust-bank', name: 'J Trust Bank', category: 'bank-logo', aliases: const <String>['095', 'cictidja', 'bank-jtrust', 'bank-jtrust-indonesia'], tags: const <String>[]),
   LogoMeta(slug: 'jagadiri', name: 'JAGADIRI', category: 'insurance', aliases: const <String>[], tags: const <String>[]),
   LogoMeta(slug: 'jago', name: 'Bank Jago', category: 'bank-logo', aliases: const <String>['jagbidja', '542', 'bank-jago'], tags: const <String>[]),
-  LogoMeta(slug: 'jago-app', name: 'Jago', category: 'bank-app', aliases: const <String>[], tags: const <String>[]),
+  LogoMeta(slug: 'jago-app', name: 'Jago App', category: 'bank-app', aliases: const <String>[], tags: const <String>[]),
   LogoMeta(slug: 'jago-app-old', name: 'Jago App (Old)', category: 'bank-app', aliases: const <String>[], tags: const <String>[]),
   LogoMeta(slug: 'jago-old', name: 'Jago (Old)', category: 'bank-logo', aliases: const <String>[], tags: const <String>[]),
   LogoMeta(slug: 'jakcard', name: 'Jakcard', category: 'prepaid-card', aliases: const <String>['jak-card'], tags: const <String>[]),
