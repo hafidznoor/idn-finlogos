@@ -43,6 +43,18 @@ IdnFinLogos.get('gopay')                 // single lookup
 IdnFinLogos.search('syariah')            // fuzzy match: name / slug / aliases
 ```
 
+Read optional history through `LogoMeta.brandInfo`. A missing value means the
+catalogue has no recorded history. The successor is a canonical slug. Merged
+and discontinued brands retain their original asset paths.
+
+```dart
+final logo = IdnFinLogos.get('bri-old');
+final status = logo?.brandInfo?.status;
+final changedOn = logo?.brandInfo?.changedOn;
+final successor = logo?.brandInfo?.successor;
+final replacement = successor == null ? null : IdnFinLogos.get(successor);
+```
+
 ## Categories
 
 629 logos across 25 categories.
