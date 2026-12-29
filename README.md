@@ -535,7 +535,7 @@ npm run stats -- --zero          # logos nobody fetched
 npm run stats -- --period year --json
 ```
 
-A [weekly workflow](.github/workflows/stats.yml) snapshots the result to [`data/stats.json`](./data/stats.json), building the long-run history jsDelivr's rolling window doesn't keep.
+The [weekly workflow](.github/workflows/stats.yml) saves [`data/stats.json` on the usage-stats branch](https://github.com/hafidznoor/idn-finlogos/blob/usage-stats/data/stats.json). Each snapshot includes per-logo hits and package-wide monthly CDN hits and npm downloads. The two providers report separate rolling date ranges under `monthly`. A collection failure leaves the last successful snapshot available.
 
 ---
 

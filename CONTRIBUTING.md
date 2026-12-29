@@ -32,7 +32,7 @@ CDN, so a cold entry is a weak signal of "unused", not proof. The report also
 flags **retired slugs still receiving traffic** — each of those is a missing
 `aliases` entry worth adding.
 
-`.github/workflows/stats.yml` snapshots this weekly to `data/stats.json`, so the
+`.github/workflows/stats.yml` snapshots this weekly to `data/stats.json` on `usage-stats`, so the
 trend survives jsDelivr's rolling retention window.
 
 **What people look for and don't find.** The CLI reports search terms that

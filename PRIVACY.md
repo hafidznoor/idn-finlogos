@@ -107,7 +107,7 @@ personal data from it — only the public, aggregate per-file hit counts that
 [jsDelivr publishes for every package](https://data.jsdelivr.com/v1/stats/packages/npm/idn-finlogos).
 
 `scripts/stats.mjs` in this repo reads exactly that public API to produce
-`data/stats.json`. You can run it yourself:
+`data/stats.json` on `usage-stats`. Monthly JSON reports also include the public npm download total. You can run it yourself:
 
 ```bash
 npm run stats
