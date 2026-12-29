@@ -113,7 +113,7 @@ The recommended install paths. Same artifact, same coordinates, no auth required
 | **Web (npm)** | `npm install idn-finlogos` |
 | **React / React Native / Vue / Svelte** | `npm install idn-finlogos` — components import from `idn-finlogos/{react,react-native,vue,svelte}`; React Native also needs `react-native-svg` |
 | **Android (Maven Central)** | `implementation("io.github.hafidznoor:idn-finlogos:2.6.0")` |
-| **Android (JitPack, no wait)** | Add `maven { url = uri("https://jitpack.io") }`, then `implementation("com.github.hafidznoor:idn-finlogos:2.6.0")` |
+| **Android (JitPack)** | Add `maven { url = uri("https://jitpack.io") }`, then `implementation("com.github.hafidznoor:idn-finlogos:845825f")` |
 | **iOS (Swift Package Manager)** | `.package(url: "https://github.com/hafidznoor/idn-finlogos", from: "2.6.0")` |
 | **Flutter (pub.dev)** | `flutter pub add idn_finlogos` |
 | **Web (jsDelivr CDN)** | `https://cdn.jsdelivr.net/npm/idn-finlogos@2/dist/icons/<slug>.svg` |
@@ -797,7 +797,7 @@ Mobile packages bundle 629 catalog SVGs and six compatibility files. The optimiz
 Yes — this package ships only the SVG files plus a catalog. Pair with **Coil** + `coil-svg` on Android, **SVGKit** on iOS, **flutter_svg** on Flutter (or any equivalent).
 
 **Q: What's the difference between Maven Central and JitPack for Android?**
-Same artifact, different repositories. Maven Central is canonical and recommended. JitPack is a fallback for when a new version hasn't propagated to Maven Central yet — useful for early adopters.
+Use Maven Central for the signed 2.6.0 release. JitPack builds the original tag with a Gradle signing command that fails. Pin the [fix commit](https://github.com/hafidznoor/idn-finlogos/commit/845825ff12f46f9b1db500ec60523627d8d97f61) on JitPack to get the same 2.6.0 catalog and Android API.
 
 **Q: Is there a GitHub Packages mirror?**
 Yes, for npm (`@hafidznoor/idn-finlogos`) and Android Maven (`io.github.hafidznoor:idn-finlogos`). See [GitHub Packages (mirror)](#from-github-packages-mirror). The canonical channels remain recommended.

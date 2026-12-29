@@ -16,7 +16,9 @@ dependencies {
 }
 ```
 
-### JitPack (no Maven Central wait)
+### JitPack
+
+The original 2.6.0 tag fails to build on JitPack because Gradle cannot resolve the signing exclusion. Use the commit below for the 2.6.0 catalog and Android API. For the signed release with the exact version number, use Maven Central above.
 
 ```kotlin
 // settings.gradle.kts
@@ -28,7 +30,7 @@ dependencyResolutionManagement {
 
 // app/build.gradle.kts
 dependencies {
-    implementation("com.github.hafidznoor:idn-finlogos:2.6.0")
+    implementation("com.github.hafidznoor:idn-finlogos:845825f")
 }
 ```
 
