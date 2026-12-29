@@ -12,27 +12,24 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { BASE_SIZE, readViewBox, withoutDimensions } from './svg-size.mjs';
 import { Resvg } from '@resvg/resvg-js';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
 const OUT = path.join(DIST, 'png');
 
-const BASE_SIZE = 80;
 const SCALES = [1, 2, 3, 4];
 
 // Re-root the SVG on a square viewBox centered over the original one, so
 // every render comes out 1:1 with the artwork letterboxed in transparency.
 function squareViewBox(svg, slug) {
-  const m = svg.match(/viewBox="([^"]+)"/);
-  if (!m) throw new Error(`${slug}: missing viewBox`);
-  const [x, y, w, h] = m[1].trim().split(/[\s,]+/).map(Number);
-  if (![x, y, w, h].every(Number.isFinite) || w <= 0 || h <= 0) {
-    throw new Error(`${slug}: unparseable viewBox "${m[1]}"`);
-  }
+  const [x, y, w, h] = readViewBox(svg, slug);
   const side = Math.max(w, h);
   const vb = `${x - (side - w) / 2} ${y - (side - h) / 2} ${side} ${side}`;
-  let out = svg.replace(m[0], `viewBox="${vb}"`);
+  // Let resvg infer the square canvas from the viewBox before applying fitTo.
+  const square = withoutDimensions(svg);
+  let out = square.replace(/viewBox="[^"]+"/, `viewBox="${vb}"`);
   // Support older dist SVGs that lack the namespace required by resvg.
   if (!/<svg[^>]*\sxmlns=/.test(out)) {
     out = out.replace(/<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');

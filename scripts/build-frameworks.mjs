@@ -68,6 +68,15 @@ module.exports.default = iconsMap;
 
 // ──────────────────────────────── React ────────────────────────────────
 
+// Keep the caller's CSS length on the wrapper and let the SVG fill it.
+const fitSvg = String.raw`function fitSvg(html, size) {
+  if (size == null) return html;
+  return html.replace(/<svg\b(?:[^>"']|"[^"]*"|'[^']*')*>/, root => {
+    const attributes = root.replace(/\s(?:width|height)\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/g, '');
+    return attributes.replace('<svg', '<svg width="100%" height="100%"');
+  });
+}`;
+
 function buildReact() {
   const dir = path.join(DIST, 'react');
   ensureDir(dir);
@@ -76,6 +85,8 @@ function buildReact() {
     path.join(dir, 'index.mjs'),
     `import { createElement } from 'react';
 import iconsMap from '../icons-map.mjs';
+
+${fitSvg}
 
 export function Logo({ slug, svg, size, title, style, ...rest }) {
   const __html = svg !== undefined ? svg : (slug ? iconsMap[slug] : '');
@@ -89,7 +100,7 @@ export function Logo({ slug, svg, size, title, style, ...rest }) {
     'aria-label': title,
     ...rest,
     style: mergedStyle,
-    dangerouslySetInnerHTML: { __html }
+    dangerouslySetInnerHTML: { __html: fitSvg(__html, size) }
   });
 }
 
@@ -102,6 +113,8 @@ export default Logo;
     `'use strict';
 const { createElement } = require('react');
 const iconsMap = require('../icons-map.js');
+
+${fitSvg}
 
 function Logo(props) {
   const { slug, svg, size, title, style } = props;
@@ -118,7 +131,7 @@ function Logo(props) {
     'aria-label': title
   }, rest, {
     style: mergedStyle,
-    dangerouslySetInnerHTML: { __html: __html }
+    dangerouslySetInnerHTML: { __html: fitSvg(__html, size) }
   }));
 }
 
@@ -161,6 +174,8 @@ function buildVue() {
     `import { defineComponent, h, computed } from 'vue';
 import iconsMap from '../icons-map.mjs';
 
+${fitSvg}
+
 export const Logo = defineComponent({
   name: 'IdnLogo',
   props: {
@@ -184,7 +199,7 @@ export const Logo = defineComponent({
         'aria-label': props.title,
         ...attrs,
         style,
-        innerHTML: html.value
+        innerHTML: fitSvg(html.value, props.size)
       });
     };
   }
@@ -199,6 +214,8 @@ export default Logo;
     `'use strict';
 const { defineComponent, h, computed } = require('vue');
 const iconsMap = require('../icons-map.js');
+
+${fitSvg}
 
 const Logo = defineComponent({
   name: 'IdnLogo',
@@ -223,7 +240,7 @@ const Logo = defineComponent({
         'aria-label': props.title
       }, ctx.attrs, {
         style: style,
-        innerHTML: html.value
+        innerHTML: fitSvg(html.value, props.size)
       }));
     };
   }
@@ -268,6 +285,7 @@ function buildSvelte() {
     path.join(dir, 'Logo.svelte'),
     `<script>
   import iconsMap from '../icons-map.mjs';
+  ${fitSvg}
   export let slug = undefined;
   export let svg = undefined;
   export let size = undefined;
@@ -284,7 +302,7 @@ function buildSvelte() {
     style:width={px}
     style:height={px}
     {...$$restProps}
-  >{@html html}</span>
+  >{@html fitSvg(html, size)}</span>
 {/if}
 `
   );
@@ -407,8 +425,8 @@ function buildSpan(html, { size, title, className } = {}) {
     span.style.height = px;
     const inner = span.querySelector('svg');
     if (inner) {
-      inner.setAttribute('width', String(size));
-      inner.setAttribute('height', String(size));
+      inner.setAttribute('width', '100%');
+      inner.setAttribute('height', '100%');
     }
   }
   return span;
@@ -461,8 +479,8 @@ function buildSpan(html, opts) {
     span.style.height = px;
     const inner = span.querySelector('svg');
     if (inner) {
-      inner.setAttribute('width', String(opts.size));
-      inner.setAttribute('height', String(opts.size));
+      inner.setAttribute('width', '100%');
+      inner.setAttribute('height', '100%');
     }
   }
   return span;
