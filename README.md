@@ -349,7 +349,9 @@ import { listLogos, type LogoMeta } from 'idn-finlogos';
 const banks: LogoMeta[] = listLogos({ category: 'bank-logo' });
 ```
 
-Each `LogoMeta` carries: `slug`, `name`, `category`, `aliases`, `tags`, plus accessors for SVG content and URLs.
+The manifest, `listLogos()` and `getLogo()` include optional `brandInfo` when the catalogue has brand history. Use `logo.brandInfo?.status` to read `current`, `replaced`, `merged` or `discontinued`. A missing status means the catalogue makes no status claim. The `successor` field is a canonical slug. A lookup still returns the artwork for the requested slug, including merged and discontinued brands.
+
+The CLI's `info` command shows the available fields and the successor's name. Use `info --json` to read the same `brandInfo` object as in the manifest.
 
 ---
 
