@@ -1,0 +1,7303 @@
+{
+  "package": "idn-finlogos",
+  "period": "month",
+  "generatedAt": "2026-12-29T15:11:52.580Z",
+  "versionsScanned": 12,
+  "catalogSize": 629,
+  "logosWithTraffic": 774,
+  "coldLogos": 82,
+  "totalHits": 600973,
+  "logos": [
+    {
+      "slug": "bca",
+      "svg": 3331,
+      "png": 50719,
+      "esm": 0,
+      "total": 54050,
+      "name": "BCA",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri",
+      "svg": 2471,
+      "png": 50163,
+      "esm": 0,
+      "total": 52634,
+      "name": "Mandiri",
+      "inCatalog": true
+    },
+    {
+      "slug": "bni",
+      "svg": 2343,
+      "png": 50141,
+      "esm": 0,
+      "total": 52484,
+      "name": "BNI",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri",
+      "svg": 2357,
+      "png": 50117,
+      "esm": 0,
+      "total": 52474,
+      "name": "BRI",
+      "inCatalog": true
+    },
+    {
+      "slug": "gopay",
+      "svg": 2406,
+      "png": 22969,
+      "esm": 0,
+      "total": 25375,
+      "name": "GoPay",
+      "inCatalog": true
+    },
+    {
+      "slug": "qris",
+      "svg": 948,
+      "png": 22345,
+      "esm": 6,
+      "total": 23299,
+      "name": "QRIS",
+      "inCatalog": true
+    },
+    {
+      "slug": "dana",
+      "svg": 2784,
+      "png": 12971,
+      "esm": 0,
+      "total": 15755,
+      "name": "DANA",
+      "inCatalog": true
+    },
+    {
+      "slug": "ovo-alt",
+      "svg": 892,
+      "png": 13208,
+      "esm": 0,
+      "total": 14100,
+      "name": "OVO (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "permata",
+      "svg": 1737,
+      "png": 11885,
+      "esm": 0,
+      "total": 13622,
+      "name": "Permata Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bsi",
+      "svg": 1472,
+      "png": 11917,
+      "esm": 2,
+      "total": 13391,
+      "name": "BSI",
+      "inCatalog": true
+    },
+    {
+      "slug": "cimb-niaga",
+      "svg": 1713,
+      "png": 11479,
+      "esm": 0,
+      "total": 13192,
+      "name": "CIMB Niaga",
+      "inCatalog": true
+    },
+    {
+      "slug": "danamon",
+      "svg": 1593,
+      "png": 11540,
+      "esm": 0,
+      "total": 13133,
+      "name": "Danamon",
+      "inCatalog": true
+    },
+    {
+      "slug": "shopee-pay",
+      "svg": 2289,
+      "png": 9828,
+      "esm": 0,
+      "total": 12117,
+      "name": "Shopee Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "ovo",
+      "svg": 1857,
+      "png": 5708,
+      "esm": 3,
+      "total": 7568,
+      "name": "OVO",
+      "inCatalog": true
+    },
+    {
+      "slug": "linkaja",
+      "svg": 1810,
+      "png": 2765,
+      "esm": 0,
+      "total": 4575,
+      "name": "LinkAja",
+      "inCatalog": true
+    },
+    {
+      "slug": "seabank",
+      "svg": 1994,
+      "png": 1675,
+      "esm": 0,
+      "total": 3669,
+      "name": "SeaBank",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn",
+      "svg": 1511,
+      "png": 1467,
+      "esm": 0,
+      "total": 2978,
+      "name": "BTN",
+      "inCatalog": true
+    },
+    {
+      "slug": "blu-bca",
+      "svg": 1260,
+      "png": 1441,
+      "esm": 0,
+      "total": 2701,
+      "name": "blu by BCA Digital",
+      "inCatalog": true
+    },
+    {
+      "slug": "maybank",
+      "svg": 1116,
+      "png": 1031,
+      "esm": 3,
+      "total": 2150,
+      "name": "Maybank",
+      "inCatalog": true
+    },
+    {
+      "slug": "muamalat",
+      "svg": 1202,
+      "png": 691,
+      "esm": 0,
+      "total": 1893,
+      "name": "Bank Muamalat",
+      "inCatalog": true
+    },
+    {
+      "slug": "jago",
+      "svg": 1590,
+      "png": 249,
+      "esm": 0,
+      "total": 1839,
+      "name": "Bank Jago",
+      "inCatalog": true
+    },
+    {
+      "slug": "allo",
+      "svg": 1452,
+      "png": 217,
+      "esm": 0,
+      "total": 1669,
+      "name": "Allo",
+      "inCatalog": true
+    },
+    {
+      "slug": "alfamart",
+      "svg": 165,
+      "png": 1403,
+      "esm": 4,
+      "total": 1572,
+      "name": "Alfamart",
+      "inCatalog": true
+    },
+    {
+      "slug": "indomaret",
+      "svg": 170,
+      "png": 1379,
+      "esm": 3,
+      "total": 1552,
+      "name": "Indomaret",
+      "inCatalog": true
+    },
+    {
+      "slug": "dbs",
+      "svg": 1439,
+      "png": 81,
+      "esm": 0,
+      "total": 1520,
+      "name": "DBS",
+      "inCatalog": true
+    },
+    {
+      "slug": "ocbc-nisp",
+      "svg": 1230,
+      "png": 271,
+      "esm": 0,
+      "total": 1501,
+      "name": "OCBC NISP",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-woori-saudara",
+      "svg": 1398,
+      "png": 84,
+      "esm": 0,
+      "total": 1482,
+      "name": "Bank Woori Saudara",
+      "inCatalog": true
+    },
+    {
+      "slug": "superbank",
+      "svg": 1364,
+      "png": 99,
+      "esm": 3,
+      "total": 1466,
+      "name": "Superbank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bjb",
+      "svg": 1340,
+      "png": 124,
+      "esm": 0,
+      "total": 1464,
+      "name": "Bank BJB",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-bali",
+      "svg": 1334,
+      "png": 90,
+      "esm": 0,
+      "total": 1424,
+      "name": "Bank BPD Bali",
+      "inCatalog": true
+    },
+    {
+      "slug": "ctbc-bank",
+      "svg": 1349,
+      "png": 71,
+      "esm": 0,
+      "total": 1420,
+      "name": "CTBC Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bnc",
+      "svg": 1230,
+      "png": 174,
+      "esm": 0,
+      "total": 1404,
+      "name": "BNC",
+      "inCatalog": true
+    },
+    {
+      "slug": "motion-pay",
+      "svg": 1371,
+      "png": 31,
+      "esm": 0,
+      "total": 1402,
+      "name": "Motion Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "gopay-alt",
+      "svg": 1358,
+      "png": 11,
+      "esm": 3,
+      "total": 1372,
+      "name": "GoPay (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "paninbank",
+      "svg": 1149,
+      "png": 200,
+      "esm": 0,
+      "total": 1349,
+      "name": "PaninBank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sulselbar",
+      "svg": 1258,
+      "png": 86,
+      "esm": 0,
+      "total": 1344,
+      "name": "Bank BPD Sulselbar",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-of-india-indonesia",
+      "svg": 1319,
+      "png": 19,
+      "esm": 0,
+      "total": 1338,
+      "name": "Bank of India Indonesia",
+      "inCatalog": true
+    },
+    {
+      "slug": "aladin",
+      "svg": 1248,
+      "png": 85,
+      "esm": 0,
+      "total": 1333,
+      "name": "Aladin",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sulteng",
+      "svg": 1248,
+      "png": 85,
+      "esm": 0,
+      "total": 1333,
+      "name": "Bank BPD Sulteng",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-kalteng",
+      "svg": 1243,
+      "png": 84,
+      "esm": 0,
+      "total": 1327,
+      "name": "Bank BPD Kalteng",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-of-china",
+      "svg": 1299,
+      "png": 22,
+      "esm": 0,
+      "total": 1321,
+      "name": "Bank of China",
+      "inCatalog": true
+    },
+    {
+      "slug": "jenius",
+      "svg": 1126,
+      "png": 182,
+      "esm": 0,
+      "total": 1308,
+      "name": "Jenius",
+      "inCatalog": true
+    },
+    {
+      "slug": "amar-bank",
+      "svg": 1218,
+      "png": 81,
+      "esm": 0,
+      "total": 1299,
+      "name": "Amar Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-ganesha",
+      "svg": 1229,
+      "png": 69,
+      "esm": 0,
+      "total": 1298,
+      "name": "Bank Ganesha",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-capital",
+      "svg": 1227,
+      "png": 69,
+      "esm": 0,
+      "total": 1296,
+      "name": "Bank Capital",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-artha-graha-internasional",
+      "svg": 1193,
+      "png": 77,
+      "esm": 0,
+      "total": 1270,
+      "name": "Bank Artha Graha Internasional",
+      "inCatalog": true
+    },
+    {
+      "slug": "astra-pay",
+      "svg": 1218,
+      "png": 36,
+      "esm": 0,
+      "total": 1254,
+      "name": "Astra Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-livin",
+      "svg": 32,
+      "png": 1222,
+      "esm": 0,
+      "total": 1254,
+      "name": "Livin' by Mandiri",
+      "inCatalog": true
+    },
+    {
+      "slug": "digibank",
+      "svg": 1246,
+      "png": 6,
+      "esm": 0,
+      "total": 1252,
+      "name": "Digibank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-aceh",
+      "svg": 1152,
+      "png": 96,
+      "esm": 3,
+      "total": 1251,
+      "name": "Bank BPD Aceh",
+      "inCatalog": true
+    },
+    {
+      "slug": "ing-bank",
+      "svg": 1228,
+      "png": 16,
+      "esm": 3,
+      "total": 1247,
+      "name": "ING Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "mega",
+      "svg": 1033,
+      "png": 214,
+      "esm": 0,
+      "total": 1247,
+      "name": "Mega",
+      "inCatalog": true
+    },
+    {
+      "slug": "krom",
+      "svg": 1165,
+      "png": 81,
+      "esm": 0,
+      "total": 1246,
+      "name": "Krom",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-of-india",
+      "svg": 1226,
+      "png": 16,
+      "esm": 0,
+      "total": 1242,
+      "name": "Bank of India",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-banten",
+      "svg": 1142,
+      "png": 91,
+      "esm": 0,
+      "total": 1233,
+      "name": "Bank Banten",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-diy",
+      "svg": 1137,
+      "png": 89,
+      "esm": 0,
+      "total": 1226,
+      "name": "Bank BPD DIY",
+      "inCatalog": true
+    },
+    {
+      "slug": "digibank-alt",
+      "svg": 1224,
+      "png": 0,
+      "esm": 0,
+      "total": 1224,
+      "name": "Digibank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-ntb-syariah",
+      "svg": 1138,
+      "png": 82,
+      "esm": 0,
+      "total": 1220,
+      "name": "Bank BPD NTB Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bengkulu",
+      "svg": 1133,
+      "png": 86,
+      "esm": 0,
+      "total": 1219,
+      "name": "Bank Bengkulu",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-sahabat-sampoerna",
+      "svg": 1098,
+      "png": 120,
+      "esm": 0,
+      "total": 1218,
+      "name": "Bank Sahabat Sampoerna",
+      "inCatalog": true
+    },
+    {
+      "slug": "sinarmas",
+      "svg": 1120,
+      "png": 92,
+      "esm": 0,
+      "total": 1212,
+      "name": "Sinarmas",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-jateng",
+      "svg": 1125,
+      "png": 84,
+      "esm": 0,
+      "total": 1209,
+      "name": "Bank BPD Jateng",
+      "inCatalog": true
+    },
+    {
+      "slug": "kb-bukopin",
+      "svg": 1115,
+      "png": 84,
+      "esm": 6,
+      "total": 1205,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-mayapada",
+      "svg": 1165,
+      "png": 38,
+      "esm": 0,
+      "total": 1203,
+      "name": "Bank Mayapada",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-syariah",
+      "svg": 1099,
+      "png": 91,
+      "esm": 0,
+      "total": 1190,
+      "name": "BCA Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-jatim",
+      "svg": 1110,
+      "png": 79,
+      "esm": 0,
+      "total": 1189,
+      "name": "Bank BPD Jatim",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-maspion",
+      "svg": 1148,
+      "png": 41,
+      "esm": 0,
+      "total": 1189,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bca-mobile",
+      "svg": 1181,
+      "png": 3,
+      "esm": 0,
+      "total": 1184,
+      "name": "BCA Mobile",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-kalsel",
+      "svg": 1100,
+      "png": 83,
+      "esm": 0,
+      "total": 1183,
+      "name": "Bank BPD Kalsel",
+      "inCatalog": true
+    },
+    {
+      "slug": "anz",
+      "svg": 1154,
+      "png": 26,
+      "esm": 0,
+      "total": 1180,
+      "name": "ANZ",
+      "inCatalog": true
+    },
+    {
+      "slug": "jago-app",
+      "svg": 1165,
+      "png": 8,
+      "esm": 0,
+      "total": 1173,
+      "name": "Jago App",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-maluku-malut",
+      "svg": 1093,
+      "png": 79,
+      "esm": 0,
+      "total": 1172,
+      "name": "Bank BPD Maluku Malut",
+      "inCatalog": true
+    },
+    {
+      "slug": "nobu",
+      "svg": 1104,
+      "png": 66,
+      "esm": 0,
+      "total": 1170,
+      "name": "Nobu Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bjb-syariah",
+      "svg": 1135,
+      "png": 24,
+      "esm": 0,
+      "total": 1159,
+      "name": "Bank BJB Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-ntt",
+      "svg": 1074,
+      "png": 85,
+      "esm": 0,
+      "total": 1159,
+      "name": "Bank BPD NTT",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-ina",
+      "svg": 1088,
+      "png": 71,
+      "esm": 0,
+      "total": 1159,
+      "name": "Bank INA",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-victoria",
+      "svg": 1077,
+      "png": 81,
+      "esm": 0,
+      "total": 1158,
+      "name": "Bank Victoria",
+      "inCatalog": true
+    },
+    {
+      "slug": "bangkok-bank",
+      "svg": 1139,
+      "png": 16,
+      "esm": 0,
+      "total": 1155,
+      "name": "Bangkok Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-papua",
+      "svg": 1066,
+      "png": 87,
+      "esm": 0,
+      "total": 1153,
+      "name": "Bank BPD Papua",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sulutgo",
+      "svg": 1068,
+      "png": 83,
+      "esm": 0,
+      "total": 1151,
+      "name": "Bank SulutGo (BSG)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-index-selindo",
+      "svg": 1080,
+      "png": 65,
+      "esm": 0,
+      "total": 1145,
+      "name": "Bank Index Selindo",
+      "inCatalog": true
+    },
+    {
+      "slug": "btpn-syariah",
+      "svg": 1060,
+      "png": 83,
+      "esm": 0,
+      "total": 1143,
+      "name": "BTPN Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-saqu",
+      "svg": 1085,
+      "png": 48,
+      "esm": 0,
+      "total": 1133,
+      "name": "Bank Saqu",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-jambi",
+      "svg": 1091,
+      "png": 39,
+      "esm": 0,
+      "total": 1130,
+      "name": "Bank BPD Jambi",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-kalbar",
+      "svg": 1086,
+      "png": 39,
+      "esm": 0,
+      "total": 1125,
+      "name": "Bank BPD Kalbar",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-riau-kepri",
+      "svg": 1092,
+      "png": 33,
+      "esm": 0,
+      "total": 1125,
+      "name": "Bank BPD Riau Kepri",
+      "inCatalog": true
+    },
+    {
+      "slug": "standard-chartered",
+      "svg": 1090,
+      "png": 34,
+      "esm": 0,
+      "total": 1124,
+      "name": "Standard Chartered",
+      "inCatalog": true
+    },
+    {
+      "slug": "commonwealth",
+      "svg": 1099,
+      "png": 23,
+      "esm": 0,
+      "total": 1122,
+      "name": "Commonwealth",
+      "inCatalog": true
+    },
+    {
+      "slug": "doku",
+      "svg": 1082,
+      "png": 36,
+      "esm": 0,
+      "total": 1118,
+      "name": "DOKU by Antom",
+      "inCatalog": true
+    },
+    {
+      "slug": "hibank",
+      "svg": 1042,
+      "png": 73,
+      "esm": 0,
+      "total": 1115,
+      "name": "hibank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-kalimantan-timur",
+      "svg": 1022,
+      "png": 83,
+      "esm": 0,
+      "total": 1105,
+      "name": "Bank BPD Kalimantan Timur",
+      "inCatalog": true
+    },
+    {
+      "slug": "i-saku",
+      "svg": 1052,
+      "png": 49,
+      "esm": 3,
+      "total": 1104,
+      "name": "i.saku",
+      "inCatalog": true
+    },
+    {
+      "slug": "mnc-bank",
+      "svg": 1035,
+      "png": 61,
+      "esm": 6,
+      "total": 1102,
+      "name": "MNC Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-lampung",
+      "svg": 1035,
+      "png": 66,
+      "esm": 0,
+      "total": 1101,
+      "name": "Bank Lampung",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-nagari",
+      "svg": 1015,
+      "png": 86,
+      "esm": 0,
+      "total": 1101,
+      "name": "Bank Nagari",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bumi-artha",
+      "svg": 1067,
+      "png": 30,
+      "esm": 0,
+      "total": 1097,
+      "name": "Bank Bumi Artha",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-mestika-dharma",
+      "svg": 1021,
+      "png": 68,
+      "esm": 0,
+      "total": 1089,
+      "name": "Bank Mestika Dharma",
+      "inCatalog": true
+    },
+    {
+      "slug": "line-bank",
+      "svg": 1057,
+      "png": 29,
+      "esm": 0,
+      "total": 1086,
+      "name": "LINE Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sultra",
+      "svg": 1004,
+      "png": 79,
+      "esm": 0,
+      "total": 1083,
+      "name": "Bank BPD Sultra",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sumsel-babel",
+      "svg": 996,
+      "png": 86,
+      "esm": 0,
+      "total": 1082,
+      "name": "Bank BPD Sumsel Babel",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-mayora",
+      "svg": 1015,
+      "png": 61,
+      "esm": 0,
+      "total": 1076,
+      "name": "Bank Mayora",
+      "inCatalog": true
+    },
+    {
+      "slug": "jenius-app",
+      "svg": 1073,
+      "png": 3,
+      "esm": 0,
+      "total": 1076,
+      "name": "Jenius",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sumut",
+      "svg": 992,
+      "png": 82,
+      "esm": 0,
+      "total": 1074,
+      "name": "Bank BPD Sumut",
+      "inCatalog": true
+    },
+    {
+      "slug": "hsbc",
+      "svg": 1033,
+      "png": 36,
+      "esm": 5,
+      "total": 1074,
+      "name": "HSBC",
+      "inCatalog": true
+    },
+    {
+      "slug": "citibank",
+      "svg": 1036,
+      "png": 36,
+      "esm": 0,
+      "total": 1072,
+      "name": "Citibank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-jakarta",
+      "svg": 989,
+      "png": 82,
+      "esm": 0,
+      "total": 1071,
+      "name": "Bank Jakarta",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-raya",
+      "svg": 971,
+      "png": 92,
+      "esm": 3,
+      "total": 1066,
+      "name": "Bank Raya",
+      "inCatalog": true
+    },
+    {
+      "slug": "bsi-mobile",
+      "svg": 1052,
+      "png": 6,
+      "esm": 6,
+      "total": 1064,
+      "name": "BSI Mobile",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-riau-kepri-syariah",
+      "svg": 997,
+      "png": 64,
+      "esm": 2,
+      "total": 1063,
+      "name": "Bank BPD Riau Kepri Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-alt",
+      "svg": 1051,
+      "png": 10,
+      "esm": 0,
+      "total": 1061,
+      "name": "BRI (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "kaspro",
+      "svg": 1035,
+      "png": 18,
+      "esm": 0,
+      "total": 1053,
+      "name": "Kaspro",
+      "inCatalog": true
+    },
+    {
+      "slug": "uob",
+      "svg": 968,
+      "png": 84,
+      "esm": 0,
+      "total": 1052,
+      "name": "UOB",
+      "inCatalog": true
+    },
+    {
+      "slug": "bluepay",
+      "svg": 1033,
+      "png": 18,
+      "esm": 0,
+      "total": 1051,
+      "name": "Bluepay",
+      "inCatalog": true
+    },
+    {
+      "slug": "jakone-pay",
+      "svg": 1015,
+      "png": 29,
+      "esm": 3,
+      "total": 1047,
+      "name": "JakOne Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-smbc-indonesia",
+      "svg": 1019,
+      "png": 22,
+      "esm": 0,
+      "total": 1041,
+      "name": "Bank SMBC Indonesia",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-lampung",
+      "svg": 1000,
+      "png": 36,
+      "esm": 0,
+      "total": 1036,
+      "name": "Bank BPD Lampung",
+      "inCatalog": true
+    },
+    {
+      "slug": "bnp-paribas",
+      "svg": 1013,
+      "png": 23,
+      "esm": 0,
+      "total": 1036,
+      "name": "BNP Paribas",
+      "inCatalog": true
+    },
+    {
+      "slug": "paydia",
+      "svg": 1017,
+      "png": 18,
+      "esm": 0,
+      "total": 1035,
+      "name": "Paydia",
+      "inCatalog": true
+    },
+    {
+      "slug": "truemoney",
+      "svg": 1005,
+      "png": 27,
+      "esm": 3,
+      "total": 1035,
+      "name": "TrueMoney",
+      "inCatalog": true
+    },
+    {
+      "slug": "qnb",
+      "svg": 963,
+      "png": 68,
+      "esm": 0,
+      "total": 1031,
+      "name": "QNB",
+      "inCatalog": true
+    },
+    {
+      "slug": "bni-mobile-banking",
+      "svg": 1019,
+      "png": 7,
+      "esm": 3,
+      "total": 1029,
+      "name": "BNI Mobile Banking",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-jasa-jakarta",
+      "svg": 961,
+      "png": 67,
+      "esm": 0,
+      "total": 1028,
+      "name": "Bank Jasa Jakarta",
+      "inCatalog": true
+    },
+    {
+      "slug": "panin-dubai-syariah",
+      "svg": 960,
+      "png": 67,
+      "esm": 0,
+      "total": 1027,
+      "name": "Panin Dubai Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-mas",
+      "svg": 954,
+      "png": 61,
+      "esm": 0,
+      "total": 1015,
+      "name": "Bank Mas",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-of-america",
+      "svg": 995,
+      "png": 19,
+      "esm": 0,
+      "total": 1014,
+      "name": "Bank of America",
+      "inCatalog": true
+    },
+    {
+      "slug": "ok-bank",
+      "svg": 947,
+      "png": 64,
+      "esm": 0,
+      "total": 1011,
+      "name": "OK Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "uangku",
+      "svg": 990,
+      "png": 18,
+      "esm": 3,
+      "total": 1011,
+      "name": "Uangku",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-resona-perdania",
+      "svg": 939,
+      "png": 70,
+      "esm": 0,
+      "total": 1009,
+      "name": "Bank Resona Perdania",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn-syariah",
+      "svg": 983,
+      "png": 25,
+      "esm": 0,
+      "total": 1008,
+      "name": "BTN Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "icbc",
+      "svg": 966,
+      "png": 41,
+      "esm": 0,
+      "total": 1007,
+      "name": "ICBC",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-kalbar-alt",
+      "svg": 993,
+      "png": 10,
+      "esm": 0,
+      "total": 1003,
+      "name": "Bank BPD Kalbar (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-dki-old",
+      "svg": 980,
+      "png": 13,
+      "esm": 0,
+      "total": 993,
+      "name": "Bank DKI (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-victoria-syariah",
+      "svg": 927,
+      "png": 66,
+      "esm": 0,
+      "total": 993,
+      "name": "Bank Victoria Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "btpn",
+      "svg": 920,
+      "png": 70,
+      "esm": 0,
+      "total": 990,
+      "name": "BTPN",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-taspen",
+      "svg": 965,
+      "png": 22,
+      "esm": 3,
+      "total": 990,
+      "name": "Mandiri Taspen",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sumsel-babel-alt-2",
+      "svg": 968,
+      "png": 19,
+      "esm": 0,
+      "total": 987,
+      "name": "Bank BPD Sumsel Babel (Alt-2)",
+      "inCatalog": true
+    },
+    {
+      "slug": "nanobank-syariah",
+      "svg": 970,
+      "png": 17,
+      "esm": 0,
+      "total": 987,
+      "name": "Nanobank Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-ntb-syariah-alt",
+      "svg": 976,
+      "png": 10,
+      "esm": 0,
+      "total": 986,
+      "name": "Bank BPD NTB Syariah (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "danamon-syariah",
+      "svg": 962,
+      "png": 23,
+      "esm": 0,
+      "total": 985,
+      "name": "Danamon Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "mega-syariah",
+      "svg": 903,
+      "png": 82,
+      "esm": 0,
+      "total": 985,
+      "name": "Mega Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-digital",
+      "svg": 957,
+      "png": 26,
+      "esm": 0,
+      "total": 983,
+      "name": "BCA Digital",
+      "inCatalog": true
+    },
+    {
+      "slug": "byond-bsi",
+      "svg": 973,
+      "png": 6,
+      "esm": 3,
+      "total": 982,
+      "name": "BYOND by BSI",
+      "inCatalog": true
+    },
+    {
+      "slug": "ccb-indonesia",
+      "svg": 913,
+      "png": 62,
+      "esm": 5,
+      "total": 980,
+      "name": "CCB Indonesia",
+      "inCatalog": true
+    },
+    {
+      "slug": "j-trust-bank",
+      "svg": 958,
+      "png": 22,
+      "esm": 0,
+      "total": 980,
+      "name": "J Trust Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bpd-sumsel-babel-alt",
+      "svg": 962,
+      "png": 13,
+      "esm": 0,
+      "total": 975,
+      "name": "Bank BPD Sumsel Babel (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "wondr-by-bni",
+      "svg": 968,
+      "png": 5,
+      "esm": 0,
+      "total": 973,
+      "name": "Wondr by BNI",
+      "inCatalog": true
+    },
+    {
+      "slug": "mizuho-bank",
+      "svg": 937,
+      "png": 30,
+      "esm": 0,
+      "total": 967,
+      "name": "Mizuho Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "pospay",
+      "svg": 865,
+      "png": 100,
+      "esm": 0,
+      "total": 965,
+      "name": "Pospay",
+      "inCatalog": true
+    },
+    {
+      "slug": "neobank",
+      "svg": 946,
+      "png": 18,
+      "esm": 0,
+      "total": 964,
+      "name": "Neobank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-capital-alt",
+      "svg": 952,
+      "png": 10,
+      "esm": 0,
+      "total": 962,
+      "name": "Bank Capital (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "kb-bukopin-syariah",
+      "svg": 892,
+      "png": 68,
+      "esm": 0,
+      "total": 960,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bri-old",
+      "svg": 947,
+      "png": 10,
+      "esm": 0,
+      "total": 957,
+      "name": "BRI (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "ibk-bank",
+      "svg": 890,
+      "png": 66,
+      "esm": 0,
+      "total": 956,
+      "name": "IBK Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "shinhan-bank",
+      "svg": 886,
+      "png": 67,
+      "esm": 0,
+      "total": 953,
+      "name": "Shinhan Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "prima-bank",
+      "svg": 917,
+      "png": 29,
+      "esm": 6,
+      "total": 952,
+      "name": "PRIMA Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-index-selindo-alt",
+      "svg": 941,
+      "png": 10,
+      "esm": 0,
+      "total": 951,
+      "name": "Bank Index Selindo (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "brimo",
+      "svg": 942,
+      "png": 8,
+      "esm": 0,
+      "total": 950,
+      "name": "BRImo",
+      "inCatalog": true
+    },
+    {
+      "slug": "sbi-indonesia",
+      "svg": 871,
+      "png": 60,
+      "esm": 2,
+      "total": 933,
+      "name": "SBI Indonesia",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-maspion-alt",
+      "svg": 920,
+      "png": 10,
+      "esm": 0,
+      "total": 930,
+      "name": "Bank Maspion (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-mayapada-alt",
+      "svg": 916,
+      "png": 10,
+      "esm": 0,
+      "total": 926,
+      "name": "Bank Mayapada (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-saqu-alt",
+      "svg": 913,
+      "png": 10,
+      "esm": 0,
+      "total": 923,
+      "name": "Bank Saqu (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-resona-perdania-alt",
+      "svg": 907,
+      "png": 10,
+      "esm": 0,
+      "total": 917,
+      "name": "Bank Resona Perdania (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-livin-old",
+      "svg": 907,
+      "png": 2,
+      "esm": 0,
+      "total": 909,
+      "name": "Livin' by Mandiri (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "netzme",
+      "svg": 887,
+      "png": 20,
+      "esm": 0,
+      "total": 907,
+      "name": "Netzme",
+      "inCatalog": true
+    },
+    {
+      "slug": "speedcash",
+      "svg": 880,
+      "png": 21,
+      "esm": 6,
+      "total": 907,
+      "name": "SpeedCash",
+      "inCatalog": true
+    },
+    {
+      "slug": "byond-bsi-alt",
+      "svg": 906,
+      "png": 0,
+      "esm": 0,
+      "total": 906,
+      "name": "BYOND by BSI (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "cimb-niaga-syariah",
+      "svg": 881,
+      "png": 23,
+      "esm": 0,
+      "total": 904,
+      "name": "CIMB Niaga Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "bsn",
+      "svg": 887,
+      "png": 16,
+      "esm": 0,
+      "total": 903,
+      "name": "BSN",
+      "inCatalog": true
+    },
+    {
+      "slug": "dipay",
+      "svg": 878,
+      "png": 18,
+      "esm": 0,
+      "total": 896,
+      "name": "Dipay",
+      "inCatalog": true
+    },
+    {
+      "slug": "dutamoney",
+      "svg": 875,
+      "png": 18,
+      "esm": 3,
+      "total": 896,
+      "name": "Dutamoney",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-vertical",
+      "svg": 885,
+      "png": 10,
+      "esm": 0,
+      "total": 895,
+      "name": "BRI (Vertical)",
+      "inCatalog": true
+    },
+    {
+      "slug": "danamon-mufg",
+      "svg": 879,
+      "png": 16,
+      "esm": 0,
+      "total": 895,
+      "name": "Danamon (MUFG)",
+      "inCatalog": true
+    },
+    {
+      "slug": "jp-morgan-chase",
+      "svg": 869,
+      "png": 22,
+      "esm": 3,
+      "total": 894,
+      "name": "JP Morgan Chase",
+      "inCatalog": true
+    },
+    {
+      "slug": "keb-hana-bank",
+      "svg": 868,
+      "png": 22,
+      "esm": 0,
+      "total": 890,
+      "name": "KEB Hana Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "otto-pay",
+      "svg": 870,
+      "png": 18,
+      "esm": 0,
+      "total": 888,
+      "name": "OTTO Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "sinarmas-syariah",
+      "svg": 864,
+      "png": 18,
+      "esm": 6,
+      "total": 888,
+      "name": "Sinarmas Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "mnc",
+      "svg": 863,
+      "png": 20,
+      "esm": 0,
+      "total": 883,
+      "name": "MNC",
+      "inCatalog": true
+    },
+    {
+      "slug": "deutsche-bank",
+      "svg": 869,
+      "png": 13,
+      "esm": 0,
+      "total": 882,
+      "name": "Deutsche Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "mufg",
+      "svg": 863,
+      "png": 16,
+      "esm": 0,
+      "total": 879,
+      "name": "MUFG",
+      "inCatalog": true
+    },
+    {
+      "slug": "ovo-old",
+      "svg": 871,
+      "png": 8,
+      "esm": 0,
+      "total": 879,
+      "name": "OVO (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "yukk",
+      "svg": 861,
+      "png": 18,
+      "esm": 0,
+      "total": 879,
+      "name": "Yukk",
+      "inCatalog": true
+    },
+    {
+      "slug": "citibank-alt",
+      "svg": 855,
+      "png": 16,
+      "esm": 6,
+      "total": 877,
+      "name": "Citibank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "credit-suisse",
+      "svg": 864,
+      "png": 13,
+      "esm": 0,
+      "total": 877,
+      "name": "Credit Suisse",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn-alt",
+      "svg": 866,
+      "png": 10,
+      "esm": 0,
+      "total": 876,
+      "name": "BTN (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "seabank-alt",
+      "svg": 863,
+      "png": 10,
+      "esm": 3,
+      "total": 876,
+      "name": "SeaBank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "shinhan-bank-alt",
+      "svg": 855,
+      "png": 10,
+      "esm": 8,
+      "total": 873,
+      "name": "Shinhan Bank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn-old",
+      "svg": 860,
+      "png": 10,
+      "esm": 0,
+      "total": 870,
+      "name": "BTN (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "motion-banking",
+      "svg": 844,
+      "png": 26,
+      "esm": 0,
+      "total": 870,
+      "name": "Motion Banking",
+      "inCatalog": true
+    },
+    {
+      "slug": "paytren",
+      "svg": 852,
+      "png": 18,
+      "esm": 0,
+      "total": 870,
+      "name": "Paytren",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn-syariah-old",
+      "svg": 859,
+      "png": 10,
+      "esm": 0,
+      "total": 869,
+      "name": "BTN Syariah (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "ovo-old-alt",
+      "svg": 861,
+      "png": 8,
+      "esm": 0,
+      "total": 869,
+      "name": "OVO (Old Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "uob-tmrw",
+      "svg": 860,
+      "png": 3,
+      "esm": 6,
+      "total": 869,
+      "name": "UOB TMRW",
+      "inCatalog": true
+    },
+    {
+      "slug": "mufg-alt",
+      "svg": 844,
+      "png": 16,
+      "esm": 6,
+      "total": 866,
+      "name": "MUFG (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bsn-alt",
+      "svg": 855,
+      "png": 10,
+      "esm": 0,
+      "total": 865,
+      "name": "BSN (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "line-bank-alt",
+      "svg": 853,
+      "png": 10,
+      "esm": 0,
+      "total": 863,
+      "name": "LINE Bank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "nanobank-syariah-alt",
+      "svg": 853,
+      "png": 10,
+      "esm": 0,
+      "total": 863,
+      "name": "Nanobank Syariah (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "permata-alt",
+      "svg": 853,
+      "png": 10,
+      "esm": 0,
+      "total": 863,
+      "name": "Permata Bank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "kb-bukopin-alt",
+      "svg": 852,
+      "png": 10,
+      "esm": 0,
+      "total": 862,
+      "name": "KB Bukopin (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "ccb-indonesia-alt",
+      "svg": 851,
+      "png": 10,
+      "esm": 0,
+      "total": 861,
+      "name": "CCB Indonesia (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "icbc-alt",
+      "svg": 842,
+      "png": 16,
+      "esm": 3,
+      "total": 861,
+      "name": "ICBC (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "motion-banking-alt",
+      "svg": 848,
+      "png": 10,
+      "esm": 3,
+      "total": 861,
+      "name": "Motion Banking (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "permata-old",
+      "svg": 850,
+      "png": 10,
+      "esm": 0,
+      "total": 860,
+      "name": "Permata Bank (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "superbank-alt",
+      "svg": 847,
+      "png": 12,
+      "esm": 0,
+      "total": 859,
+      "name": "Superbank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "welab-bank",
+      "svg": 846,
+      "png": 13,
+      "esm": 0,
+      "total": 859,
+      "name": "Welab Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "jakone-mobile",
+      "svg": 852,
+      "png": 3,
+      "esm": 3,
+      "total": 858,
+      "name": "JakOne Mobile",
+      "inCatalog": true
+    },
+    {
+      "slug": "octo-clicks",
+      "svg": 852,
+      "png": 6,
+      "esm": 0,
+      "total": 858,
+      "name": "OCTO Clicks",
+      "inCatalog": true
+    },
+    {
+      "slug": "keb-hana-bank-alt",
+      "svg": 847,
+      "png": 10,
+      "esm": 0,
+      "total": 857,
+      "name": "KEB Hana Bank (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa",
+      "svg": 381,
+      "png": 90,
+      "esm": 0,
+      "total": 471,
+      "name": "VISA",
+      "inCatalog": true
+    },
+    {
+      "slug": "jne",
+      "svg": 457,
+      "png": 0,
+      "esm": 0,
+      "total": 457,
+      "name": "JNE",
+      "inCatalog": true
+    },
+    {
+      "slug": "anteraja",
+      "svg": 433,
+      "png": 4,
+      "esm": 3,
+      "total": 440,
+      "name": "AnterAja",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard",
+      "svg": 351,
+      "png": 89,
+      "esm": 0,
+      "total": 440,
+      "name": "Mastercard",
+      "inCatalog": true
+    },
+    {
+      "slug": "j-and-t-express",
+      "svg": 423,
+      "png": 0,
+      "esm": 0,
+      "total": 423,
+      "name": "J&T Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "sicepat-ekspres",
+      "svg": 410,
+      "png": 6,
+      "esm": 3,
+      "total": 419,
+      "name": "SiCepat Ekspres",
+      "inCatalog": true
+    },
+    {
+      "slug": "telkomsel",
+      "svg": 386,
+      "png": 28,
+      "esm": 2,
+      "total": 416,
+      "name": "Telkomsel",
+      "inCatalog": true
+    },
+    {
+      "slug": "lion-parcel",
+      "svg": 411,
+      "png": 0,
+      "esm": 3,
+      "total": 414,
+      "name": "Lion Parcel",
+      "inCatalog": true
+    },
+    {
+      "slug": "ninja-xpress",
+      "svg": 408,
+      "png": 0,
+      "esm": 3,
+      "total": 411,
+      "name": "Ninja Xpress",
+      "inCatalog": true
+    },
+    {
+      "slug": "spx-express",
+      "svg": 407,
+      "png": 0,
+      "esm": 0,
+      "total": 407,
+      "name": "SPX Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "tiki",
+      "svg": 407,
+      "png": 0,
+      "esm": 0,
+      "total": 407,
+      "name": "TIKI",
+      "inCatalog": true
+    },
+    {
+      "slug": "shopeepay",
+      "svg": 393,
+      "png": 0,
+      "esm": 0,
+      "total": 393,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "xl",
+      "svg": 382,
+      "png": 6,
+      "esm": 0,
+      "total": 388,
+      "name": "XL",
+      "inCatalog": true
+    },
+    {
+      "slug": "indodana",
+      "svg": 348,
+      "png": 2,
+      "esm": 3,
+      "total": 353,
+      "name": "Indodana",
+      "inCatalog": true
+    },
+    {
+      "slug": "union-pay",
+      "svg": 285,
+      "png": 3,
+      "esm": 0,
+      "total": 288,
+      "name": "UnionPay",
+      "inCatalog": true
+    },
+    {
+      "slug": "wechat-pay",
+      "svg": 284,
+      "png": 0,
+      "esm": 0,
+      "total": 284,
+      "name": "WeChat Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "alipay",
+      "svg": 282,
+      "png": 0,
+      "esm": 0,
+      "total": 282,
+      "name": "Alipay",
+      "inCatalog": true
+    },
+    {
+      "slug": "tri",
+      "svg": 248,
+      "png": 11,
+      "esm": 0,
+      "total": 259,
+      "name": "Tri",
+      "inCatalog": true
+    },
+    {
+      "slug": "smartfren",
+      "svg": 243,
+      "png": 14,
+      "esm": 0,
+      "total": 257,
+      "name": "Smartfren",
+      "inCatalog": true
+    },
+    {
+      "slug": "im3",
+      "svg": 250,
+      "png": 5,
+      "esm": 0,
+      "total": 255,
+      "name": "IM3",
+      "inCatalog": true
+    },
+    {
+      "slug": "isaku",
+      "svg": 249,
+      "png": 0,
+      "esm": 0,
+      "total": 249,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "astrapay",
+      "svg": 211,
+      "png": 0,
+      "esm": 0,
+      "total": 211,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "flip",
+      "svg": 179,
+      "png": 13,
+      "esm": 0,
+      "total": 192,
+      "name": "Flip",
+      "inCatalog": true
+    },
+    {
+      "slug": "pos-indonesia",
+      "svg": 182,
+      "png": 0,
+      "esm": 0,
+      "total": 182,
+      "name": "Pos Indonesia",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-e-money",
+      "svg": 163,
+      "png": 8,
+      "esm": 6,
+      "total": 177,
+      "name": "Mandiri e-money",
+      "inCatalog": true
+    },
+    {
+      "slug": "jenius-pay",
+      "svg": 174,
+      "png": 0,
+      "esm": 0,
+      "total": 174,
+      "name": "Jenius Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-mega",
+      "svg": 173,
+      "png": 0,
+      "esm": 0,
+      "total": 173,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "permata-bank-new",
+      "svg": 171,
+      "png": 0,
+      "esm": 0,
+      "total": 171,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-dki",
+      "svg": 170,
+      "png": 0,
+      "esm": 0,
+      "total": 170,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "blibli",
+      "svg": 165,
+      "png": 3,
+      "esm": 0,
+      "total": 168,
+      "name": "Blibli",
+      "inCatalog": true
+    },
+    {
+      "slug": "wahana-express",
+      "svg": 155,
+      "png": 2,
+      "esm": 0,
+      "total": 157,
+      "name": "Wahana Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "jakcard",
+      "svg": 148,
+      "png": 2,
+      "esm": 3,
+      "total": 153,
+      "name": "Jakcard",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-aladin-syariah",
+      "svg": 151,
+      "png": 0,
+      "esm": 0,
+      "total": 151,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-maybank",
+      "svg": 151,
+      "png": 0,
+      "esm": 0,
+      "total": 151,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "brizzi",
+      "svg": 151,
+      "png": 0,
+      "esm": 0,
+      "total": 151,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "flazz",
+      "svg": 151,
+      "png": 0,
+      "esm": 0,
+      "total": 151,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "gopay-later",
+      "svg": 148,
+      "png": 0,
+      "esm": 3,
+      "total": 151,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "tapcash",
+      "svg": 147,
+      "png": 0,
+      "esm": 3,
+      "total": 150,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "disney-plus",
+      "svg": 147,
+      "png": 2,
+      "esm": 0,
+      "total": 149,
+      "name": "Disney+",
+      "inCatalog": true
+    },
+    {
+      "slug": "dompet-dhuafa",
+      "svg": 146,
+      "png": 0,
+      "esm": 0,
+      "total": 146,
+      "name": "Dompet Dhuafa",
+      "inCatalog": true
+    },
+    {
+      "slug": "id-express",
+      "svg": 146,
+      "png": 0,
+      "esm": 0,
+      "total": 146,
+      "name": "ID Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bumi-arta",
+      "svg": 145,
+      "png": 0,
+      "esm": 0,
+      "total": 145,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-jtrust",
+      "svg": 145,
+      "png": 0,
+      "esm": 0,
+      "total": 145,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "uob-indonesia",
+      "svg": 145,
+      "png": 0,
+      "esm": 0,
+      "total": 145,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-ina-perdana",
+      "svg": 144,
+      "png": 0,
+      "esm": 0,
+      "total": 144,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-qnb",
+      "svg": 144,
+      "png": 0,
+      "esm": 0,
+      "total": 144,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-shinhan",
+      "svg": 144,
+      "png": 0,
+      "esm": 0,
+      "total": 144,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "netflix",
+      "svg": 144,
+      "png": 0,
+      "esm": 0,
+      "total": 144,
+      "name": "Netflix",
+      "inCatalog": true
+    },
+    {
+      "slug": "ottopay",
+      "svg": 144,
+      "png": 0,
+      "esm": 0,
+      "total": 144,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "viu",
+      "svg": 144,
+      "png": 0,
+      "esm": 0,
+      "total": 144,
+      "name": "VIU",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-index",
+      "svg": 143,
+      "png": 0,
+      "esm": 0,
+      "total": 143,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "e-toll",
+      "svg": 143,
+      "png": 0,
+      "esm": 0,
+      "total": 143,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "vidio",
+      "svg": 141,
+      "png": 0,
+      "esm": 2,
+      "total": 143,
+      "name": "Vidio",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-amar",
+      "svg": 142,
+      "png": 0,
+      "esm": 0,
+      "total": 142,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "by-u",
+      "svg": 136,
+      "png": 3,
+      "esm": 0,
+      "total": 139,
+      "name": "by.U",
+      "inCatalog": true
+    },
+    {
+      "slug": "spotify",
+      "svg": 139,
+      "png": 0,
+      "esm": 0,
+      "total": 139,
+      "name": "Spotify",
+      "inCatalog": true
+    },
+    {
+      "slug": "sap-express",
+      "svg": 135,
+      "png": 0,
+      "esm": 0,
+      "total": 135,
+      "name": "SAP Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "jcb",
+      "svg": 52,
+      "png": 77,
+      "esm": 0,
+      "total": 129,
+      "name": "JCB",
+      "inCatalog": true
+    },
+    {
+      "slug": "axis",
+      "svg": 119,
+      "png": 2,
+      "esm": 0,
+      "total": 121,
+      "name": "AXIS",
+      "inCatalog": true
+    },
+    {
+      "slug": "steam",
+      "svg": 108,
+      "png": 2,
+      "esm": 0,
+      "total": 110,
+      "name": "Steam",
+      "inCatalog": true
+    },
+    {
+      "slug": "bea-cukai",
+      "svg": 100,
+      "png": 0,
+      "esm": 0,
+      "total": 100,
+      "name": "Bea Cukai",
+      "inCatalog": true
+    },
+    {
+      "slug": "midtrans",
+      "svg": 70,
+      "png": 30,
+      "esm": 0,
+      "total": 100,
+      "name": "Midtrans",
+      "inCatalog": true
+    },
+    {
+      "slug": "american-express",
+      "svg": 16,
+      "png": 82,
+      "esm": 0,
+      "total": 98,
+      "name": "American Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "kredivo",
+      "svg": 79,
+      "png": 12,
+      "esm": 3,
+      "total": 94,
+      "name": "Kredivo",
+      "inCatalog": true
+    },
+    {
+      "slug": "ovo-new",
+      "svg": 86,
+      "png": 0,
+      "esm": 0,
+      "total": 86,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "akulaku",
+      "svg": 60,
+      "png": 6,
+      "esm": 3,
+      "total": 69,
+      "name": "Akulaku",
+      "inCatalog": true
+    },
+    {
+      "slug": "shopee",
+      "svg": 60,
+      "png": 3,
+      "esm": 0,
+      "total": 63,
+      "name": "Shopee",
+      "inCatalog": true
+    },
+    {
+      "slug": "pln",
+      "svg": 55,
+      "png": 2,
+      "esm": 0,
+      "total": 57,
+      "name": "PLN",
+      "inCatalog": true
+    },
+    {
+      "slug": "gpn",
+      "svg": 50,
+      "png": 3,
+      "esm": 0,
+      "total": 53,
+      "name": "GPN",
+      "inCatalog": true
+    },
+    {
+      "slug": "tokopedia",
+      "svg": 41,
+      "png": 3,
+      "esm": 5,
+      "total": 49,
+      "name": "Tokopedia",
+      "inCatalog": true
+    },
+    {
+      "slug": "pegadaian",
+      "svg": 42,
+      "png": 2,
+      "esm": 0,
+      "total": 44,
+      "name": "Pegadaian",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-neo-commerce",
+      "svg": 35,
+      "png": 0,
+      "esm": 0,
+      "total": 35,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "gopaylater",
+      "svg": 26,
+      "png": 5,
+      "esm": 3,
+      "total": 34,
+      "name": "GoPay Later",
+      "inCatalog": true
+    },
+    {
+      "slug": "atm-bersama",
+      "svg": 33,
+      "png": 0,
+      "esm": 0,
+      "total": 33,
+      "name": "ATM Bersama",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-jago",
+      "svg": 33,
+      "png": 0,
+      "esm": 0,
+      "total": 33,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "xendit",
+      "svg": 33,
+      "png": 0,
+      "esm": 0,
+      "total": 33,
+      "name": "Xendit",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-flazz",
+      "svg": 28,
+      "png": 4,
+      "esm": 0,
+      "total": 32,
+      "name": "BCA Flazz",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-mandiri",
+      "svg": 31,
+      "png": 0,
+      "esm": 0,
+      "total": 31,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "home-credit",
+      "svg": 30,
+      "png": 0,
+      "esm": 0,
+      "total": 30,
+      "name": "Home Credit",
+      "inCatalog": true
+    },
+    {
+      "slug": "ojk",
+      "svg": 29,
+      "png": 0,
+      "esm": 0,
+      "total": 29,
+      "name": "OJK",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-new",
+      "svg": 25,
+      "png": 0,
+      "esm": 3,
+      "total": 28,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "adira-finance",
+      "svg": 26,
+      "png": 0,
+      "esm": 0,
+      "total": 26,
+      "name": "Adira Finance",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-cimb-niaga",
+      "svg": 26,
+      "png": 0,
+      "esm": 0,
+      "total": 26,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bca-finance",
+      "svg": 18,
+      "png": 5,
+      "esm": 3,
+      "total": 26,
+      "name": "BCA Finance",
+      "inCatalog": true
+    },
+    {
+      "slug": "bni-tapcash",
+      "svg": 24,
+      "png": 2,
+      "esm": 0,
+      "total": 26,
+      "name": "BNI TapCash",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-brizzi",
+      "svg": 24,
+      "png": 2,
+      "esm": 0,
+      "total": 26,
+      "name": "BRI BRIZZI",
+      "inCatalog": true
+    },
+    {
+      "slug": "panin-bank",
+      "svg": 26,
+      "png": 0,
+      "esm": 0,
+      "total": 26,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-jatim",
+      "svg": 25,
+      "png": 0,
+      "esm": 0,
+      "total": 25,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "alto",
+      "svg": 17,
+      "png": 7,
+      "esm": 0,
+      "total": 24,
+      "name": "ALTO",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-jateng",
+      "svg": 24,
+      "png": 0,
+      "esm": 0,
+      "total": 24,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-sinarmas",
+      "svg": 24,
+      "png": 0,
+      "esm": 0,
+      "total": 24,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-permata",
+      "svg": 23,
+      "png": 0,
+      "esm": 0,
+      "total": 23,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bi-fast",
+      "svg": 23,
+      "png": 0,
+      "esm": 0,
+      "total": 23,
+      "name": "BI-FAST",
+      "inCatalog": true
+    },
+    {
+      "slug": "moneygram",
+      "svg": 8,
+      "png": 9,
+      "esm": 6,
+      "total": 23,
+      "name": "MoneyGram",
+      "inCatalog": true
+    },
+    {
+      "slug": "myrepublic",
+      "svg": 17,
+      "png": 3,
+      "esm": 3,
+      "total": 23,
+      "name": "MyRepublic",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-danamon",
+      "svg": 20,
+      "png": 0,
+      "esm": 0,
+      "total": 20,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-muamalat",
+      "svg": 20,
+      "png": 0,
+      "esm": 0,
+      "total": 20,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bukalapak",
+      "svg": 11,
+      "png": 3,
+      "esm": 6,
+      "total": 20,
+      "name": "Bukalapak",
+      "inCatalog": true
+    },
+    {
+      "slug": "duitnow-qr",
+      "svg": 8,
+      "png": 9,
+      "esm": 3,
+      "total": 20,
+      "name": "DuitNow QR",
+      "inCatalog": true
+    },
+    {
+      "slug": "iconnet",
+      "svg": 17,
+      "png": 3,
+      "esm": 0,
+      "total": 20,
+      "name": "Iconnet",
+      "inCatalog": true
+    },
+    {
+      "slug": "kemenkeu",
+      "svg": 2,
+      "png": 12,
+      "esm": 6,
+      "total": 20,
+      "name": "Kemenkeu",
+      "inCatalog": true
+    },
+    {
+      "slug": "lazada",
+      "svg": 17,
+      "png": 3,
+      "esm": 0,
+      "total": 20,
+      "name": "Lazada",
+      "inCatalog": true
+    },
+    {
+      "slug": "shopee-alt",
+      "svg": 16,
+      "png": 0,
+      "esm": 3,
+      "total": 19,
+      "name": "Shopee (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "western-union",
+      "svg": 7,
+      "png": 6,
+      "esm": 6,
+      "total": 19,
+      "name": "Western Union",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-digital-bca",
+      "svg": 12,
+      "png": 0,
+      "esm": 6,
+      "total": 18,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "tiktok-shop",
+      "svg": 18,
+      "png": 0,
+      "esm": 0,
+      "total": 18,
+      "name": "TikTok Shop",
+      "inCatalog": true
+    },
+    {
+      "slug": "verified-by-visa",
+      "svg": 9,
+      "png": 3,
+      "esm": 6,
+      "total": 18,
+      "name": "Verified by VISA",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-indonesia",
+      "svg": 14,
+      "png": 3,
+      "esm": 0,
+      "total": 17,
+      "name": "Bank Indonesia",
+      "inCatalog": true
+    },
+    {
+      "slug": "ovo-new-alt",
+      "svg": 17,
+      "png": 0,
+      "esm": 0,
+      "total": 17,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "akulaku-paylater",
+      "svg": 13,
+      "png": 0,
+      "esm": 3,
+      "total": 16,
+      "name": "Akulaku Paylater",
+      "inCatalog": true
+    },
+    {
+      "slug": "biznet",
+      "svg": 10,
+      "png": 3,
+      "esm": 3,
+      "total": 16,
+      "name": "Biznet",
+      "inCatalog": true
+    },
+    {
+      "slug": "bpjs",
+      "svg": 16,
+      "png": 0,
+      "esm": 0,
+      "total": 16,
+      "name": "BPJS",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-brizzi-alt",
+      "svg": 7,
+      "png": 6,
+      "esm": 3,
+      "total": 16,
+      "name": "BRI BRIZZI (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-finance",
+      "svg": 16,
+      "png": 0,
+      "esm": 0,
+      "total": 16,
+      "name": "BRI Finance",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-life",
+      "svg": 7,
+      "png": 3,
+      "esm": 6,
+      "total": 16,
+      "name": "BRI Life",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn-new",
+      "svg": 16,
+      "png": 0,
+      "esm": 0,
+      "total": 16,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "telkomsel-alt",
+      "svg": 7,
+      "png": 6,
+      "esm": 3,
+      "total": 16,
+      "name": "Telkomsel (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "verified-by-visa-old",
+      "svg": 10,
+      "png": 3,
+      "esm": 3,
+      "total": 16,
+      "name": "Verified by VISA (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "vietqr",
+      "svg": 5,
+      "png": 9,
+      "esm": 2,
+      "total": 16,
+      "name": "VietQR",
+      "inCatalog": true
+    },
+    {
+      "slug": "alfamidi",
+      "svg": 15,
+      "png": 0,
+      "esm": 0,
+      "total": 15,
+      "name": "Alfamidi",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-bni",
+      "svg": 15,
+      "png": 0,
+      "esm": 0,
+      "total": 15,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-cimb",
+      "svg": 15,
+      "png": 0,
+      "esm": 0,
+      "total": 15,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "dompet-dhuafa-alt",
+      "svg": 0,
+      "png": 9,
+      "esm": 6,
+      "total": 15,
+      "name": "Dompet Dhuafa (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "fif-astra",
+      "svg": 15,
+      "png": 0,
+      "esm": 0,
+      "total": 15,
+      "name": "FIF Astra",
+      "inCatalog": true
+    },
+    {
+      "slug": "google-play",
+      "svg": 13,
+      "png": 2,
+      "esm": 0,
+      "total": 15,
+      "name": "Google Play",
+      "inCatalog": true
+    },
+    {
+      "slug": "kredit-pintar",
+      "svg": 15,
+      "png": 0,
+      "esm": 0,
+      "total": 15,
+      "name": "Kredit Pintar",
+      "inCatalog": true
+    },
+    {
+      "slug": "pgn",
+      "svg": 15,
+      "png": 0,
+      "esm": 0,
+      "total": 15,
+      "name": "PGN",
+      "inCatalog": true
+    },
+    {
+      "slug": "adakami",
+      "svg": 14,
+      "png": 0,
+      "esm": 0,
+      "total": 14,
+      "name": "AdaKami",
+      "inCatalog": true
+    },
+    {
+      "slug": "alfamidi-super",
+      "svg": 2,
+      "png": 6,
+      "esm": 6,
+      "total": 14,
+      "name": "Alfamidi Super",
+      "inCatalog": true
+    },
+    {
+      "slug": "allianz",
+      "svg": 4,
+      "png": 0,
+      "esm": 10,
+      "total": 14,
+      "name": "Allianz",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-flazz-new",
+      "svg": 11,
+      "png": 0,
+      "esm": 3,
+      "total": 14,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpjs-ketenagakerjaan",
+      "svg": 14,
+      "png": 0,
+      "esm": 0,
+      "total": 14,
+      "name": "BPJS Ketenagakerjaan",
+      "inCatalog": true
+    },
+    {
+      "slug": "indihome-old",
+      "svg": 5,
+      "png": 6,
+      "esm": 3,
+      "total": 14,
+      "name": "IndiHome (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "krom-bank-indonesia",
+      "svg": 14,
+      "png": 0,
+      "esm": 0,
+      "total": 14,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lao-qr",
+      "svg": 5,
+      "png": 9,
+      "esm": 0,
+      "total": 14,
+      "name": "LAO QR",
+      "inCatalog": true
+    },
+    {
+      "slug": "lawson",
+      "svg": 11,
+      "png": 0,
+      "esm": 3,
+      "total": 14,
+      "name": "Lawson",
+      "inCatalog": true
+    },
+    {
+      "slug": "livin-by-mandiri",
+      "svg": 14,
+      "png": 0,
+      "esm": 0,
+      "total": 14,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "sgqr",
+      "svg": 8,
+      "png": 3,
+      "esm": 3,
+      "total": 14,
+      "name": "SGQR",
+      "inCatalog": true
+    },
+    {
+      "slug": "xbox-game-pass",
+      "svg": 2,
+      "png": 6,
+      "esm": 6,
+      "total": 14,
+      "name": "XBOX Game Pass",
+      "inCatalog": true
+    },
+    {
+      "slug": "bfi-finance",
+      "svg": 10,
+      "png": 3,
+      "esm": 0,
+      "total": 13,
+      "name": "BFI Finance",
+      "inCatalog": true
+    },
+    {
+      "slug": "cbn",
+      "svg": 10,
+      "png": 3,
+      "esm": 0,
+      "total": 13,
+      "name": "CBN",
+      "inCatalog": true
+    },
+    {
+      "slug": "disney-plus-hotstar",
+      "svg": 4,
+      "png": 3,
+      "esm": 6,
+      "total": 13,
+      "name": "Disney+ Hotstar",
+      "inCatalog": true
+    },
+    {
+      "slug": "hbo-go",
+      "svg": 4,
+      "png": 3,
+      "esm": 6,
+      "total": 13,
+      "name": "HBO GO",
+      "inCatalog": true
+    },
+    {
+      "slug": "langitmusik",
+      "svg": 4,
+      "png": 3,
+      "esm": 6,
+      "total": 13,
+      "name": "Langitmusik",
+      "inCatalog": true
+    },
+    {
+      "slug": "lotte-mart",
+      "svg": 4,
+      "png": 6,
+      "esm": 3,
+      "total": 13,
+      "name": "Lotte Mart",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-e-cash",
+      "svg": 10,
+      "png": 0,
+      "esm": 3,
+      "total": 13,
+      "name": "Mandiri E-Cash",
+      "inCatalog": true
+    },
+    {
+      "slug": "swift",
+      "svg": 13,
+      "png": 0,
+      "esm": 0,
+      "total": 13,
+      "name": "SWIFT",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-atm",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": "BCA ATM",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-debit",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": "BCA Debit",
+      "inCatalog": true
+    },
+    {
+      "slug": "bca-klikpay",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": "BCA KlikPay",
+      "inCatalog": true
+    },
+    {
+      "slug": "indihome",
+      "svg": 9,
+      "png": 3,
+      "esm": 0,
+      "total": 12,
+      "name": "IndiHome",
+      "inCatalog": true
+    },
+    {
+      "slug": "indihome-new",
+      "svg": 10,
+      "png": 0,
+      "esm": 2,
+      "total": 12,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kitabisa-alt",
+      "svg": 3,
+      "png": 3,
+      "esm": 6,
+      "total": 12,
+      "name": "Kitabisa (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "line-pay-alt",
+      "svg": 3,
+      "png": 3,
+      "esm": 6,
+      "total": 12,
+      "name": "LINE Pay (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-livin-new",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "mastercard-debit",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": "Mastercard Debit",
+      "inCatalog": true
+    },
+    {
+      "slug": "pdam",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": "PDAM",
+      "inCatalog": true
+    },
+    {
+      "slug": "super-bank-indonesia",
+      "svg": 12,
+      "png": 0,
+      "esm": 0,
+      "total": 12,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "telkomsel-prabayar",
+      "svg": 7,
+      "png": 5,
+      "esm": 0,
+      "total": 12,
+      "name": "Telkomsel Prabayar",
+      "inCatalog": true
+    },
+    {
+      "slug": "aeon",
+      "svg": 11,
+      "png": 0,
+      "esm": 0,
+      "total": 11,
+      "name": "AEON",
+      "inCatalog": true
+    },
+    {
+      "slug": "alipay-old",
+      "svg": 2,
+      "png": 3,
+      "esm": 6,
+      "total": 11,
+      "name": "Alipay (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-seabank-indonesia",
+      "svg": 11,
+      "png": 0,
+      "esm": 0,
+      "total": 11,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bca-life",
+      "svg": 9,
+      "png": 2,
+      "esm": 0,
+      "total": 11,
+      "name": "BCA Life",
+      "inCatalog": true
+    },
+    {
+      "slug": "biznet-home",
+      "svg": 8,
+      "png": 3,
+      "esm": 0,
+      "total": 11,
+      "name": "Biznet Home",
+      "inCatalog": true
+    },
+    {
+      "slug": "commonwealth-life",
+      "svg": 5,
+      "png": 3,
+      "esm": 3,
+      "total": 11,
+      "name": "Commonwealth Life",
+      "inCatalog": true
+    },
+    {
+      "slug": "dakota-cargo",
+      "svg": 2,
+      "png": 3,
+      "esm": 6,
+      "total": 11,
+      "name": "Dakota Cargo",
+      "inCatalog": true
+    },
+    {
+      "slug": "fedex-express",
+      "svg": 8,
+      "png": 0,
+      "esm": 3,
+      "total": 11,
+      "name": "FedEx Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "kai-logistik",
+      "svg": 2,
+      "png": 3,
+      "esm": 6,
+      "total": 11,
+      "name": "KAI Logistik",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard-debit-alt",
+      "svg": 5,
+      "png": 0,
+      "esm": 6,
+      "total": 11,
+      "name": "Mastercard Debit (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "pandu-logistics",
+      "svg": 2,
+      "png": 3,
+      "esm": 6,
+      "total": 11,
+      "name": "Pandu Logistics",
+      "inCatalog": true
+    },
+    {
+      "slug": "qoala",
+      "svg": 8,
+      "png": 0,
+      "esm": 3,
+      "total": 11,
+      "name": "Qoala",
+      "inCatalog": true
+    },
+    {
+      "slug": "qr-ph",
+      "svg": 5,
+      "png": 3,
+      "esm": 3,
+      "total": 11,
+      "name": "QR Ph",
+      "inCatalog": true
+    },
+    {
+      "slug": "ria-money",
+      "svg": 8,
+      "png": 3,
+      "esm": 0,
+      "total": 11,
+      "name": "Ria Money",
+      "inCatalog": true
+    },
+    {
+      "slug": "telkomsel-orbit",
+      "svg": 5,
+      "png": 3,
+      "esm": 3,
+      "total": 11,
+      "name": "Telkomsel Orbit",
+      "inCatalog": true
+    },
+    {
+      "slug": "union-pay-contactless",
+      "svg": 2,
+      "png": 6,
+      "esm": 3,
+      "total": 11,
+      "name": "UnionPay Contactless",
+      "inCatalog": true
+    },
+    {
+      "slug": "union-pay-en",
+      "svg": 2,
+      "png": 3,
+      "esm": 6,
+      "total": 11,
+      "name": "UnionPay (EN)",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa-debit",
+      "svg": 11,
+      "png": 0,
+      "esm": 0,
+      "total": 11,
+      "name": "VISA Debit",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-syariah-indonesia",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bright",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": "Bright",
+      "inCatalog": true
+    },
+    {
+      "slug": "brins",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": "BRINS",
+      "inCatalog": true
+    },
+    {
+      "slug": "duitnow",
+      "svg": 7,
+      "png": 3,
+      "esm": 0,
+      "total": 10,
+      "name": "DuitNow",
+      "inCatalog": true
+    },
+    {
+      "slug": "first-media",
+      "svg": 7,
+      "png": 3,
+      "esm": 0,
+      "total": 10,
+      "name": "First Media",
+      "inCatalog": true
+    },
+    {
+      "slug": "indosat-m2",
+      "svg": 2,
+      "png": 5,
+      "esm": 3,
+      "total": 10,
+      "name": "Indosat M2",
+      "inCatalog": true
+    },
+    {
+      "slug": "kartu-as",
+      "svg": 2,
+      "png": 3,
+      "esm": 5,
+      "total": 10,
+      "name": "Kartu As",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-emoney",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "mandiri-inhealth",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "mastercard-securecode",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": "Mastercard SecureCode",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard-securecode-old",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": "Mastercard SecureCode (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "netflix-alt",
+      "svg": 0,
+      "png": 6,
+      "esm": 4,
+      "total": 10,
+      "name": "Netflix (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "paypal",
+      "svg": 7,
+      "png": 3,
+      "esm": 0,
+      "total": 10,
+      "name": "PayPal",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa-pay",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": "VISA Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa-paywave",
+      "svg": 7,
+      "png": 0,
+      "esm": 3,
+      "total": 10,
+      "name": "VISA PayWave",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa-secure-3ds",
+      "svg": 10,
+      "png": 0,
+      "esm": 0,
+      "total": 10,
+      "name": "VISA Secure (3DS)",
+      "inCatalog": true
+    },
+    {
+      "slug": "xl-smart",
+      "svg": 7,
+      "png": 0,
+      "esm": 3,
+      "total": 10,
+      "name": "XL Smart",
+      "inCatalog": true
+    },
+    {
+      "slug": "acc",
+      "svg": 6,
+      "png": 0,
+      "esm": 3,
+      "total": 9,
+      "name": "ACC",
+      "inCatalog": true
+    },
+    {
+      "slug": "adakami-alt",
+      "svg": 0,
+      "png": 3,
+      "esm": 6,
+      "total": 9,
+      "name": "AdaKami (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "afpi",
+      "svg": 9,
+      "png": 0,
+      "esm": 0,
+      "total": 9,
+      "name": "AFPI",
+      "inCatalog": true
+    },
+    {
+      "slug": "bni-mobile",
+      "svg": 6,
+      "png": 0,
+      "esm": 3,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpjs-kesehatan",
+      "svg": 6,
+      "png": 0,
+      "esm": 3,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bri-direct-debit",
+      "svg": 9,
+      "png": 0,
+      "esm": 0,
+      "total": 9,
+      "name": "BRI Direct Debit",
+      "inCatalog": true
+    },
+    {
+      "slug": "bri-insurance",
+      "svg": 7,
+      "png": 0,
+      "esm": 2,
+      "total": 9,
+      "name": "BRI Insurance",
+      "inCatalog": true
+    },
+    {
+      "slug": "grab-pay",
+      "svg": 9,
+      "png": 0,
+      "esm": 0,
+      "total": 9,
+      "name": "Grab Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "jnt-express",
+      "svg": 9,
+      "png": 0,
+      "esm": 0,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kb-indonesia",
+      "svg": 4,
+      "png": 0,
+      "esm": 5,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lps",
+      "svg": 9,
+      "png": 0,
+      "esm": 0,
+      "total": 9,
+      "name": "LPS",
+      "inCatalog": true
+    },
+    {
+      "slug": "m-bca",
+      "svg": 9,
+      "png": 0,
+      "esm": 0,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "manulife-alt",
+      "svg": 0,
+      "png": 6,
+      "esm": 3,
+      "total": 9,
+      "name": "Manulife (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard-black",
+      "svg": 7,
+      "png": 0,
+      "esm": 2,
+      "total": 9,
+      "name": "Mastercard Black",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard-contactless",
+      "svg": 6,
+      "png": 0,
+      "esm": 3,
+      "total": 9,
+      "name": "Mastercard Contactless",
+      "inCatalog": true
+    },
+    {
+      "slug": "super-bank",
+      "svg": 6,
+      "png": 0,
+      "esm": 3,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "topremit-alt",
+      "svg": 3,
+      "png": 3,
+      "esm": 3,
+      "total": 9,
+      "name": "Topremit (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "xl-satu",
+      "svg": 6,
+      "png": 3,
+      "esm": 0,
+      "total": 9,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "zalora",
+      "svg": 6,
+      "png": 0,
+      "esm": 3,
+      "total": 9,
+      "name": "Zalora",
+      "inCatalog": true
+    },
+    {
+      "slug": "2c2p",
+      "svg": 2,
+      "png": 6,
+      "esm": 0,
+      "total": 8,
+      "name": "2c2p",
+      "inCatalog": true
+    },
+    {
+      "slug": "alipay-plus-old",
+      "svg": 2,
+      "png": 0,
+      "esm": 6,
+      "total": 8,
+      "name": "Alipay+ (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "american-express-alt",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "American Express (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "amex",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "apple-pay",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "Apple Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "btn-syariah-new",
+      "svg": 5,
+      "png": 0,
+      "esm": 3,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "dhl-express",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": "DHL Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "finpay",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": "Finpay",
+      "inCatalog": true
+    },
+    {
+      "slug": "google-pay",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "Google Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "indogrosir",
+      "svg": 2,
+      "png": 0,
+      "esm": 6,
+      "total": 8,
+      "name": "Indogrosir",
+      "inCatalog": true
+    },
+    {
+      "slug": "khqr",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "KHQR",
+      "inCatalog": true
+    },
+    {
+      "slug": "klikpay",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "link-new",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lrt-jakarta",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "LRT Jakarta",
+      "inCatalog": true
+    },
+    {
+      "slug": "mrt-jakarta",
+      "svg": 5,
+      "png": 0,
+      "esm": 3,
+      "total": 8,
+      "name": "MRT Jakarta",
+      "inCatalog": true
+    },
+    {
+      "slug": "mualamat",
+      "svg": 5,
+      "png": 0,
+      "esm": 3,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "prime-video",
+      "svg": 6,
+      "png": 0,
+      "esm": 2,
+      "total": 8,
+      "name": "Prime Video",
+      "inCatalog": true
+    },
+    {
+      "slug": "samsung-pay",
+      "svg": 5,
+      "png": 0,
+      "esm": 3,
+      "total": 8,
+      "name": "Samsung Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "sgqr-plus",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "SGQR+",
+      "inCatalog": true
+    },
+    {
+      "slug": "simpati-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 6,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "skrill",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": "Skrill",
+      "inCatalog": true
+    },
+    {
+      "slug": "thai-qr-payment",
+      "svg": 5,
+      "png": 3,
+      "esm": 0,
+      "total": 8,
+      "name": "Thai QR Payment",
+      "inCatalog": true
+    },
+    {
+      "slug": "topremit-1",
+      "svg": 2,
+      "png": 0,
+      "esm": 6,
+      "total": 8,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "transfez",
+      "svg": 8,
+      "png": 0,
+      "esm": 0,
+      "total": 8,
+      "name": "Transfez",
+      "inCatalog": true
+    },
+    {
+      "slug": "aetra-tangerang",
+      "svg": 4,
+      "png": 3,
+      "esm": 0,
+      "total": 7,
+      "name": "Aetra Tangerang",
+      "inCatalog": true
+    },
+    {
+      "slug": "apple-arcade",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Apple Arcade",
+      "inCatalog": true
+    },
+    {
+      "slug": "apple-music",
+      "svg": 4,
+      "png": 3,
+      "esm": 0,
+      "total": 7,
+      "name": "Apple Music",
+      "inCatalog": true
+    },
+    {
+      "slug": "aspi",
+      "svg": 5,
+      "png": 0,
+      "esm": 2,
+      "total": 7,
+      "name": "ASPI",
+      "inCatalog": true
+    },
+    {
+      "slug": "axa",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "AXA",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-sumut",
+      "svg": 4,
+      "png": 0,
+      "esm": 3,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bca-flazz-alt",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "BCA Flazz (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bhinneka",
+      "svg": 4,
+      "png": 0,
+      "esm": 3,
+      "total": 7,
+      "name": "Bhinneka",
+      "inCatalog": true
+    },
+    {
+      "slug": "bpd-bali",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "cgv",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "CGV",
+      "inCatalog": true
+    },
+    {
+      "slug": "chubb",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "CHUBB",
+      "inCatalog": true
+    },
+    {
+      "slug": "dbs-paylah",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "DBS Paylah",
+      "inCatalog": true
+    },
+    {
+      "slug": "djp-online",
+      "svg": 4,
+      "png": 3,
+      "esm": 0,
+      "total": 7,
+      "name": "DJP Online",
+      "inCatalog": true
+    },
+    {
+      "slug": "ea-play",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "EA Play",
+      "inCatalog": true
+    },
+    {
+      "slug": "epic-games",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Epic Games",
+      "inCatalog": true
+    },
+    {
+      "slug": "fwd",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "FWD",
+      "inCatalog": true
+    },
+    {
+      "slug": "giant",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Giant",
+      "inCatalog": true
+    },
+    {
+      "slug": "hero",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Hero",
+      "inCatalog": true
+    },
+    {
+      "slug": "idexpress",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "jalin",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Jalin",
+      "inCatalog": true
+    },
+    {
+      "slug": "kai-commuter-old",
+      "svg": 2,
+      "png": 3,
+      "esm": 2,
+      "total": 7,
+      "name": "KAI Commuter (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "livin",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lotte-grosir",
+      "svg": 2,
+      "png": 5,
+      "esm": 0,
+      "total": 7,
+      "name": "Lotte Grosir",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard-contactless-alt",
+      "svg": 4,
+      "png": 3,
+      "esm": 0,
+      "total": 7,
+      "name": "Mastercard Contactless (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "mnc-vision",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "MNC Vision",
+      "inCatalog": true
+    },
+    {
+      "slug": "motionpay",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "nintendo-online",
+      "svg": 4,
+      "png": 3,
+      "esm": 0,
+      "total": 7,
+      "name": "Nintendo Online",
+      "inCatalog": true
+    },
+    {
+      "slug": "octo",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "oneklik",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "OneKlik",
+      "inCatalog": true
+    },
+    {
+      "slug": "oxygen-id",
+      "svg": 4,
+      "png": 3,
+      "esm": 0,
+      "total": 7,
+      "name": "Oxygen.id",
+      "inCatalog": true
+    },
+    {
+      "slug": "prima",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "PRIMA",
+      "inCatalog": true
+    },
+    {
+      "slug": "rex",
+      "svg": 2,
+      "png": 0,
+      "esm": 5,
+      "total": 7,
+      "name": "REX",
+      "inCatalog": true
+    },
+    {
+      "slug": "shopee-express",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "taspen",
+      "svg": 4,
+      "png": 0,
+      "esm": 3,
+      "total": 7,
+      "name": "Taspen",
+      "inCatalog": true
+    },
+    {
+      "slug": "telkomsel-halo",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Telkomsel Halo",
+      "inCatalog": true
+    },
+    {
+      "slug": "transmart",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Transmart",
+      "inCatalog": true
+    },
+    {
+      "slug": "verified-by-visa-new",
+      "svg": 5,
+      "png": 0,
+      "esm": 2,
+      "total": 7,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "visa-checkout",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "VISA Checkout",
+      "inCatalog": true
+    },
+    {
+      "slug": "vision-plus",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "Vision+",
+      "inCatalog": true
+    },
+    {
+      "slug": "wahana-express-alt",
+      "svg": 5,
+      "png": 2,
+      "esm": 0,
+      "total": 7,
+      "name": "Wahana Express (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "xl-prioritas",
+      "svg": 7,
+      "png": 0,
+      "esm": 0,
+      "total": 7,
+      "name": "XL Prioritas",
+      "inCatalog": true
+    },
+    {
+      "slug": "2c2p-new-alt",
+      "svg": 0,
+      "png": 0,
+      "esm": 6,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "allianz-alt",
+      "svg": 0,
+      "png": 3,
+      "esm": 3,
+      "total": 6,
+      "name": "Allianz (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-aceh",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-bca-syariah",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-kb-indonesia",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bukalapak-old",
+      "svg": 3,
+      "png": 3,
+      "esm": 0,
+      "total": 6,
+      "name": "Bukalapak (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "discover-alt",
+      "svg": 0,
+      "png": 3,
+      "esm": 3,
+      "total": 6,
+      "name": "Discover (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "emoney",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "family-mart",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": "Family Mart",
+      "inCatalog": true
+    },
+    {
+      "slug": "jne-alt",
+      "svg": 0,
+      "png": 3,
+      "esm": 3,
+      "total": 6,
+      "name": "JNE (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "kai-commuter",
+      "svg": 0,
+      "png": 3,
+      "esm": 3,
+      "total": 6,
+      "name": "KAI Commuter",
+      "inCatalog": true
+    },
+    {
+      "slug": "link-new-alt",
+      "svg": 0,
+      "png": 0,
+      "esm": 6,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "manulife",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": "Manulife",
+      "inCatalog": true
+    },
+    {
+      "slug": "meekidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 6,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "ninja-express",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "pam-jaya-old",
+      "svg": 4,
+      "png": 0,
+      "esm": 2,
+      "total": 6,
+      "name": "PAM Jaya (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "sicepat",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "swift-alt",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": "SWIFT (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa-plus",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": "VISA Plus",
+      "inCatalog": true
+    },
+    {
+      "slug": "visa-signature",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": "VISA Signature",
+      "inCatalog": true
+    },
+    {
+      "slug": "wom-finance",
+      "svg": 6,
+      "png": 0,
+      "esm": 0,
+      "total": 6,
+      "name": "WOM Finance",
+      "inCatalog": true
+    },
+    {
+      "slug": "zurich-alt",
+      "svg": 0,
+      "png": 3,
+      "esm": 3,
+      "total": 6,
+      "name": "Zurich (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "002",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "alfa-express",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Alfa Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "allo-bank-indonesia",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "apple-app-store",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "asosiasi-fintech-pendanaan-bersama-indonesia",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "assa",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "ASSA",
+      "inCatalog": true
+    },
+    {
+      "slug": "asuransi-sinarmas-insurtech",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Asuransi Sinarmas Insurtech",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-dki-1",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-kalteng",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-sampoerna",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-sumsel-babel",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bappebti",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "BAPPEBTI",
+      "inCatalog": true
+    },
+    {
+      "slug": "baznas",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "BAZNAS",
+      "inCatalog": true
+    },
+    {
+      "slug": "bifast",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bniaidja",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpjamsostek",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bumiputera",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": "Bumiputera",
+      "inCatalog": true
+    },
+    {
+      "slug": "circle-k",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Circle K",
+      "inCatalog": true
+    },
+    {
+      "slug": "cirrus",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Cirrus",
+      "inCatalog": true
+    },
+    {
+      "slug": "cititrans",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Cititrans",
+      "inCatalog": true
+    },
+    {
+      "slug": "dan-plus-dan",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Dan+Dan",
+      "inCatalog": true
+    },
+    {
+      "slug": "daytrans",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "DayTrans",
+      "inCatalog": true
+    },
+    {
+      "slug": "dbs-digibank",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "dbsbidja",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "discover",
+      "svg": 2,
+      "png": 3,
+      "esm": 0,
+      "total": 5,
+      "name": "Discover",
+      "inCatalog": true
+    },
+    {
+      "slug": "djp",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "esl-express",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "ESL Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "hbniidja",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "hoox",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "HOOX",
+      "inCatalog": true
+    },
+    {
+      "slug": "jaklingko",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": "JakLingko",
+      "inCatalog": true
+    },
+    {
+      "slug": "jnt",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "jnt-cargo",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kominfo",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lalamove",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Lalamove",
+      "inCatalog": true
+    },
+    {
+      "slug": "lazada-express",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Lazada Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "line-pay",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "LINE Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "link",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": "Link",
+      "inCatalog": true
+    },
+    {
+      "slug": "link-old",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Link (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "maestro",
+      "svg": 2,
+      "png": 3,
+      "esm": 0,
+      "total": 5,
+      "name": "Maestro",
+      "inCatalog": true
+    },
+    {
+      "slug": "mastercard-securecode-new",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "melsa",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Melsa",
+      "inCatalog": true
+    },
+    {
+      "slug": "nets",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "NETS",
+      "inCatalog": true
+    },
+    {
+      "slug": "nickelodeon",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Nickelodeon",
+      "inCatalog": true
+    },
+    {
+      "slug": "ocbc-pay-anyone",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "OCBC Pay Anyone",
+      "inCatalog": true
+    },
+    {
+      "slug": "one-klik",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "payoneer",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Payoneer",
+      "inCatalog": true
+    },
+    {
+      "slug": "paypal-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "pcp-express",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "PCP Express",
+      "inCatalog": true
+    },
+    {
+      "slug": "permata-bank-alt",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "playstation-plus",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "PlayStation Plus",
+      "inCatalog": true
+    },
+    {
+      "slug": "samsung-card",
+      "svg": 2,
+      "png": 3,
+      "esm": 0,
+      "total": 5,
+      "name": "Samsung Card",
+      "inCatalog": true
+    },
+    {
+      "slug": "smartfren-old",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Smartfren (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "taf-toyota-astra-financial",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "TAF - Toyota Astra Financial",
+      "inCatalog": true
+    },
+    {
+      "slug": "tiktokshop",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "tokopedia-alt",
+      "svg": 2,
+      "png": 3,
+      "esm": 0,
+      "total": 5,
+      "name": "Tokopedia (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "topremit",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Topremit",
+      "inCatalog": true
+    },
+    {
+      "slug": "transjakarta",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": "TransJakarta",
+      "inCatalog": true
+    },
+    {
+      "slug": "uob-ez-pay",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "UOB EZ Pay",
+      "inCatalog": true
+    },
+    {
+      "slug": "verifone",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": "Verifone",
+      "inCatalog": true
+    },
+    {
+      "slug": "verifone-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 3,
+      "total": 5,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "wirecard",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Wirecard",
+      "inCatalog": true
+    },
+    {
+      "slug": "wise",
+      "svg": 5,
+      "png": 0,
+      "esm": 0,
+      "total": 5,
+      "name": "Wise",
+      "inCatalog": true
+    },
+    {
+      "slug": "world-bank",
+      "svg": 2,
+      "png": 3,
+      "esm": 0,
+      "total": 5,
+      "name": "World Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "014",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "aia",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "AIA",
+      "inCatalog": true
+    },
+    {
+      "slug": "astra-life",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Astra Life",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-dbs-indonesia",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-mandiri-taspen",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-ocbc-nisp",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bca-flazz-old",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "BCA Flazz (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bpd",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "BPD",
+      "inCatalog": true
+    },
+    {
+      "slug": "bpjs-alt",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "BPJS (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "bpjs-tk",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bussan-auto-finance",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Bussan Auto Finance",
+      "inCatalog": true
+    },
+    {
+      "slug": "catchplay",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Catchplay",
+      "inCatalog": true
+    },
+    {
+      "slug": "cinepolis",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Cinepolis",
+      "inCatalog": true
+    },
+    {
+      "slug": "daihatsu-financial-service",
+      "svg": 2,
+      "png": 0,
+      "esm": 2,
+      "total": 4,
+      "name": "Daihatsu Financial Service",
+      "inCatalog": true
+    },
+    {
+      "slug": "e-toll-card",
+      "svg": 2,
+      "png": 2,
+      "esm": 0,
+      "total": 4,
+      "name": "e-Toll Card",
+      "inCatalog": true
+    },
+    {
+      "slug": "espay",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Espay",
+      "inCatalog": true
+    },
+    {
+      "slug": "familymart",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "finmas",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Finmas",
+      "inCatalog": true
+    },
+    {
+      "slug": "hypermart",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Hypermart",
+      "inCatalog": true
+    },
+    {
+      "slug": "joox",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "JOOX",
+      "inCatalog": true
+    },
+    {
+      "slug": "kitabisa",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Kitabisa",
+      "inCatalog": true
+    },
+    {
+      "slug": "kreditplus",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "KreditPlus",
+      "inCatalog": true
+    },
+    {
+      "slug": "live-on",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Live.On",
+      "inCatalog": true
+    },
+    {
+      "slug": "mandiri-ecash",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "maxstream",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Maxstream",
+      "inCatalog": true
+    },
+    {
+      "slug": "nex-parabola",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Nex Parabola",
+      "inCatalog": true
+    },
+    {
+      "slug": "pdam-kota-surabaya",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "PDAM Kota Surabaya",
+      "inCatalog": true
+    },
+    {
+      "slug": "pos-indonesia-new",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "prismalink",
+      "svg": 2,
+      "png": 0,
+      "esm": 2,
+      "total": 4,
+      "name": "PrismaLink",
+      "inCatalog": true
+    },
+    {
+      "slug": "prudential",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Prudential",
+      "inCatalog": true
+    },
+    {
+      "slug": "rumah-zakat",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Rumah Zakat",
+      "inCatalog": true
+    },
+    {
+      "slug": "simpati",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "simPATI",
+      "inCatalog": true
+    },
+    {
+      "slug": "super-indo",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Super Indo",
+      "inCatalog": true
+    },
+    {
+      "slug": "syacidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 4,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "ubisoft-plus",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "UBISOFT+",
+      "inCatalog": true
+    },
+    {
+      "slug": "unionpay",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "xxi-21",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "XXI (21)",
+      "inCatalog": true
+    },
+    {
+      "slug": "yomart",
+      "svg": 4,
+      "png": 0,
+      "esm": 0,
+      "total": 4,
+      "name": "Yomart",
+      "inCatalog": true
+    },
+    {
+      "slug": "118",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "120",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "125",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "132",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "517",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "521",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "542",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "553",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "947",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "ali-pay",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "amercian-express-alt",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "american-express-alt-2",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": "American Express (Alt-2)",
+      "inCatalog": true
+    },
+    {
+      "slug": "anter-aja",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "anz-indonesia",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "anzbidjx",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "arfaidj1",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "artgidja",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "awanidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-aceh-syariah",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-anz-indonesia",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-muamalat-indonesia",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-ntb",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bofaid2x",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-jambi",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-kalbar",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-kalteng",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-sultra",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-sulut",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bri-mobile",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bsspidsp",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "contactless-alt",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": "Contactless (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "deutidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "game-pass",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "google-play-store",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "hsbcidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "ibbkidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "icbkidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "jak-card",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kartuas",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kbbs",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kcic",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kereta-api-indonesia",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "komdigi",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": "Komdigi",
+      "inCatalog": true
+    },
+    {
+      "slug": "korlantas",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lembaga-penjamin-simpanan",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "link-aja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lomaidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "masterpass-alt",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": "Masterpass (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "mcoridja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "mentari",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "netbidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "pay-anyone",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "paypal-old",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": "PayPal (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "pdkgidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "pdwgidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "pdwsidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "pdykidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "sbjkidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "sihbidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "smart-fren",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "spotify-alt",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": "Spotify (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "spx",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "standchard",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "suniidja",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "superindo",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "swagidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "syjbidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "trans-jakarta",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "true-money",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "tsel",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "uob-ezpay",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "wondr",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "xl-smart-alt",
+      "svg": 3,
+      "png": 0,
+      "esm": 0,
+      "total": 3,
+      "name": "XL SMART (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "yudbidj1",
+      "svg": 0,
+      "png": 0,
+      "esm": 3,
+      "total": 3,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "008",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "009",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "011",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "013",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "022",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "2c2p-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "2c2p-old",
+      "svg": 0,
+      "png": 2,
+      "esm": 0,
+      "total": 2,
+      "name": "2c2p (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "451",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "abalidbs",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "aeon-credit",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "aeon-credit-service",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "AEON Credit Service",
+      "inCatalog": true
+    },
+    {
+      "slug": "alipay-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "alipay-plus",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Alipay+",
+      "inCatalog": true
+    },
+    {
+      "slug": "amazon-prime-video",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "app-store",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "App Store",
+      "inCatalog": true
+    },
+    {
+      "slug": "apple-card",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Apple Card",
+      "inCatalog": true
+    },
+    {
+      "slug": "ayo-ke-bank",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "AYO ke Bank",
+      "inCatalog": true
+    },
+    {
+      "slug": "bank-cimb-niaga-unit-usaha-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-cimb-niaga-uus",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-danamon-indonesia",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-danamon-indonesia-unit-usaha-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-danamon-uus",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-kalbar",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-kaltim",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-kb-bukopin-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-keb-hana",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-mega-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-mestika",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-nano-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-panin-dubai-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-raya-indonesia",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-saqu-indonesia",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-smbc",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-sulselbar",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-syariah-nasional",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bank-uob-indonesia",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bninidja",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-diy",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bpd-kaltimtara",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "brinidja",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "bukalapak-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "contactless",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Contactless",
+      "inCatalog": true
+    },
+    {
+      "slug": "dakota-logistik",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Dakota Logistik",
+      "inCatalog": true
+    },
+    {
+      "slug": "damri",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "DAMRI",
+      "inCatalog": true
+    },
+    {
+      "slug": "ekonomi-syariah",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Ekonomi Syariah",
+      "inCatalog": true
+    },
+    {
+      "slug": "ems",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "EMS",
+      "inCatalog": true
+    },
+    {
+      "slug": "epic-games-store",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Epic Games Store",
+      "inCatalog": true
+    },
+    {
+      "slug": "first-logistic",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "First Logistic",
+      "inCatalog": true
+    },
+    {
+      "slug": "generali",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Generali",
+      "inCatalog": true
+    },
+    {
+      "slug": "go-pay",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "hnbnidja",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "indah-cargo",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Indah Cargo",
+      "inCatalog": true
+    },
+    {
+      "slug": "indosat-hifi",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Indosat Hifi",
+      "inCatalog": true
+    },
+    {
+      "slug": "inklusi-keuangan",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Inklusi Keuangan",
+      "inCatalog": true
+    },
+    {
+      "slug": "interlink",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Interlink",
+      "inCatalog": true
+    },
+    {
+      "slug": "ipay88",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "ipay88",
+      "inCatalog": true
+    },
+    {
+      "slug": "j-and-t-cargo",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "J&T Cargo",
+      "inCatalog": true
+    },
+    {
+      "slug": "kai",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "KAI",
+      "inCatalog": true
+    },
+    {
+      "slug": "kai-bandara",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "KAI Bandara",
+      "inCatalog": true
+    },
+    {
+      "slug": "kai-commuter-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "kartu-halo",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Kartu Halo",
+      "inCatalog": true
+    },
+    {
+      "slug": "korlantas-polri",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Korlantas Polri",
+      "inCatalog": true
+    },
+    {
+      "slug": "lexus-financial-service",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Lexus Financial Service",
+      "inCatalog": true
+    },
+    {
+      "slug": "lexus-financial-service-1",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "lotte",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Lotte",
+      "inCatalog": true
+    },
+    {
+      "slug": "masterpass",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Masterpass",
+      "inCatalog": true
+    },
+    {
+      "slug": "mentari-ooredoo",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Mentari Ooredoo",
+      "inCatalog": true
+    },
+    {
+      "slug": "meps",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "MEPS",
+      "inCatalog": true
+    },
+    {
+      "slug": "mtix",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "m.tix",
+      "inCatalog": true
+    },
+    {
+      "slug": "my-nintendo",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "My Nintendo",
+      "inCatalog": true
+    },
+    {
+      "slug": "ncs",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "NCS",
+      "inCatalog": true
+    },
+    {
+      "slug": "oxygen-id-home",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Oxygen.id Home",
+      "inCatalog": true
+    },
+    {
+      "slug": "pam-jaya-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "perbankan-syariah-ib",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Perbankan Syariah (IB)",
+      "inCatalog": true
+    },
+    {
+      "slug": "play-store",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "playstation-store",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "PlayStation Store",
+      "inCatalog": true
+    },
+    {
+      "slug": "pos-indonesia-old",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Pos Indonesia (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "prima-debit",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "PRIMA Debit",
+      "inCatalog": true
+    },
+    {
+      "slug": "rpx",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "RPX",
+      "inCatalog": true
+    },
+    {
+      "slug": "sequis",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Sequis",
+      "inCatalog": true
+    },
+    {
+      "slug": "stripe",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Stripe",
+      "inCatalog": true
+    },
+    {
+      "slug": "sun-life",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Sun Life",
+      "inCatalog": true
+    },
+    {
+      "slug": "the-foodhall",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "The Foodhall",
+      "inCatalog": true
+    },
+    {
+      "slug": "toserba-yogya",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Toserba Yogya",
+      "inCatalog": true
+    },
+    {
+      "slug": "toyota-financial-service",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Toyota Financial Service",
+      "inCatalog": true
+    },
+    {
+      "slug": "transvision",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "TransVision",
+      "inCatalog": true
+    },
+    {
+      "slug": "transvision-new",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": null,
+      "inCatalog": false
+    },
+    {
+      "slug": "transvision-old",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "TransVision (Old)",
+      "inCatalog": true
+    },
+    {
+      "slug": "union-pay-contactless-en",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "UnionPay Contactless (EN)",
+      "inCatalog": true
+    },
+    {
+      "slug": "wechat-pay-alt",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "WeChat Pay (Alt)",
+      "inCatalog": true
+    },
+    {
+      "slug": "whoosh",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Whoosh",
+      "inCatalog": true
+    },
+    {
+      "slug": "zurich",
+      "svg": 2,
+      "png": 0,
+      "esm": 0,
+      "total": 2,
+      "name": "Zurich",
+      "inCatalog": true
+    }
+  ],
+  "cold": [
+    "2c2p-alt",
+    "acc-alt",
+    "afpi-old",
+    "alipay-plus-old-alt",
+    "allofresh",
+    "amartha",
+    "astra-life-alt",
+    "astro",
+    "asuransi-sinarmas",
+    "atm-link",
+    "atome",
+    "atome-alt",
+    "avrist",
+    "ayolinx",
+    "bank-bpd-banten-old",
+    "bank-bpd-sulutgo-old",
+    "bukalapak-alt",
+    "cashup",
+    "circle-k-alt",
+    "djp-online-alt",
+    "doku-alt",
+    "doku-old",
+    "doku-wallet",
+    "duitku",
+    "durianpay",
+    "ea-play-alt",
+    "ekonomi-syariah-alt",
+    "faspay",
+    "faspay-alt",
+    "fuse",
+    "futuready",
+    "generali-alt",
+    "google-play-alt",
+    "great-eastern",
+    "inhealth",
+    "inhealth-old",
+    "ipaymu",
+    "jagadiri",
+    "jago-app-old",
+    "jago-old",
+    "jasindo",
+    "jpqr",
+    "jpqr-global",
+    "kb-bank",
+    "kb-bank-old",
+    "kb-bank-syariah",
+    "kb-bank-syariah-old",
+    "kbank-indonesia",
+    "kbank-indonesia-old",
+    "komdigi-old",
+    "lexus-financial-service-alt",
+    "lifepal",
+    "link-alt",
+    "mayar",
+    "mega-life-insurance",
+    "moneeinsure",
+    "moneeinsure-alt",
+    "msig",
+    "nicepay",
+    "nobu-old",
+    "pam-jaya",
+    "pasarpolis",
+    "paylabs",
+    "prudential-syariah",
+    "qris-tap",
+    "rumah-zakat-alt",
+    "salingjaga",
+    "samsung-pay-alt",
+    "simpati-old",
+    "sun-life-old",
+    "sunday-insurance",
+    "takaful-keluarga",
+    "thai-qr-payment-alt",
+    "tugu-insurance",
+    "verifone-old",
+    "weplus",
+    "winpay",
+    "world-bank-alt",
+    "xl-home",
+    "xl-home-old",
+    "zeropay",
+    "zurich-syariah"
+  ],
+  "retiredWithTraffic": [
+    "kb-bukopin",
+    "bank-maspion",
+    "kb-bukopin-syariah",
+    "shopeepay",
+    "isaku",
+    "astrapay",
+    "bank-mega",
+    "permata-bank-new",
+    "bank-dki",
+    "bank-aladin-syariah",
+    "bank-maybank",
+    "brizzi",
+    "flazz",
+    "gopay-later",
+    "tapcash",
+    "bank-bumi-arta",
+    "bank-jtrust",
+    "uob-indonesia",
+    "bank-ina-perdana",
+    "bank-qnb",
+    "bank-shinhan",
+    "ottopay",
+    "bank-index",
+    "e-toll",
+    "bank-amar",
+    "ovo-new",
+    "bank-neo-commerce",
+    "bank-jago",
+    "bank-mandiri",
+    "bri-new",
+    "bank-cimb-niaga",
+    "panin-bank",
+    "bank-jatim",
+    "bank-jateng",
+    "bank-sinarmas",
+    "bank-permata",
+    "bank-danamon",
+    "bank-muamalat",
+    "bank-digital-bca",
+    "ovo-new-alt",
+    "btn-new",
+    "bank-bni",
+    "bank-cimb",
+    "bca-flazz-new",
+    "krom-bank-indonesia",
+    "livin-by-mandiri",
+    "indihome-new",
+    "mandiri-livin-new",
+    "super-bank-indonesia",
+    "bank-seabank-indonesia",
+    "bank-syariah-indonesia",
+    "mandiri-emoney",
+    "mandiri-inhealth",
+    "bni-mobile",
+    "bpjs-kesehatan",
+    "jnt-express",
+    "kb-indonesia",
+    "m-bca",
+    "super-bank",
+    "xl-satu",
+    "amex",
+    "btn-syariah-new",
+    "klikpay",
+    "link-new",
+    "mualamat",
+    "simpati-new",
+    "topremit-1",
+    "bank-sumut",
+    "bpd-bali",
+    "idexpress",
+    "livin",
+    "motionpay",
+    "octo",
+    "shopee-express",
+    "verified-by-visa-new",
+    "2c2p-new-alt",
+    "bank-aceh",
+    "bank-bca-syariah",
+    "bank-kb-indonesia",
+    "emoney",
+    "link-new-alt",
+    "meekidj1",
+    "ninja-express",
+    "sicepat",
+    "002",
+    "allo-bank-indonesia",
+    "apple-app-store",
+    "asosiasi-fintech-pendanaan-bersama-indonesia",
+    "bank-dki-1",
+    "bank-kalteng",
+    "bank-sampoerna",
+    "bank-sumsel-babel",
+    "bifast",
+    "bniaidja",
+    "bpjamsostek",
+    "dbs-digibank",
+    "dbsbidja",
+    "djp",
+    "hbniidja",
+    "jnt",
+    "jnt-cargo",
+    "kominfo",
+    "mastercard-securecode-new",
+    "one-klik",
+    "paypal-new",
+    "permata-bank-alt",
+    "tiktokshop",
+    "verifone-new",
+    "014",
+    "bank-dbs-indonesia",
+    "bank-mandiri-taspen",
+    "bank-ocbc-nisp",
+    "bpjs-tk",
+    "familymart",
+    "mandiri-ecash",
+    "pos-indonesia-new",
+    "syacidj1",
+    "unionpay",
+    "118",
+    "120",
+    "125",
+    "132",
+    "517",
+    "521",
+    "542",
+    "553",
+    "947",
+    "ali-pay",
+    "amercian-express-alt",
+    "anter-aja",
+    "anz-indonesia",
+    "anzbidjx",
+    "arfaidj1",
+    "artgidja",
+    "awanidja",
+    "bank-aceh-syariah",
+    "bank-anz-indonesia",
+    "bank-muamalat-indonesia",
+    "bank-ntb",
+    "bofaid2x",
+    "bpd-jambi",
+    "bpd-kalbar",
+    "bpd-kalteng",
+    "bpd-sultra",
+    "bpd-sulut",
+    "bri-mobile",
+    "bsspidsp",
+    "deutidja",
+    "game-pass",
+    "google-play-store",
+    "hsbcidja",
+    "ibbkidja",
+    "icbkidja",
+    "jak-card",
+    "kartuas",
+    "kbbs",
+    "kcic",
+    "kereta-api-indonesia",
+    "korlantas",
+    "lembaga-penjamin-simpanan",
+    "link-aja",
+    "lomaidj1",
+    "mcoridja",
+    "mentari",
+    "netbidja",
+    "pay-anyone",
+    "pdkgidj1",
+    "pdwgidj1",
+    "pdwsidja",
+    "pdykidj1",
+    "sbjkidja",
+    "sihbidj1",
+    "smart-fren",
+    "spx",
+    "standchard",
+    "suniidja",
+    "superindo",
+    "swagidj1",
+    "syjbidj1",
+    "trans-jakarta",
+    "true-money",
+    "tsel",
+    "uob-ezpay",
+    "wondr",
+    "yudbidj1",
+    "008",
+    "009",
+    "011",
+    "013",
+    "022",
+    "2c2p-new",
+    "451",
+    "abalidbs",
+    "aeon-credit",
+    "alipay-new",
+    "amazon-prime-video",
+    "bank-cimb-niaga-unit-usaha-syariah",
+    "bank-cimb-niaga-uus",
+    "bank-danamon-indonesia",
+    "bank-danamon-indonesia-unit-usaha-syariah",
+    "bank-danamon-uus",
+    "bank-kalbar",
+    "bank-kaltim",
+    "bank-kb-bukopin-syariah",
+    "bank-keb-hana",
+    "bank-mega-syariah",
+    "bank-mestika",
+    "bank-nano-syariah",
+    "bank-panin-dubai-syariah",
+    "bank-raya-indonesia",
+    "bank-saqu-indonesia",
+    "bank-smbc",
+    "bank-sulselbar",
+    "bank-syariah-nasional",
+    "bank-uob-indonesia",
+    "bninidja",
+    "bpd-diy",
+    "bpd-kaltimtara",
+    "brinidja",
+    "bukalapak-new",
+    "go-pay",
+    "hnbnidja",
+    "kai-commuter-new",
+    "lexus-financial-service-1",
+    "pam-jaya-new",
+    "play-store",
+    "transvision-new"
+  ],
+  "monthly": {
+    "cdn": {
+      "hits": 602193,
+      "start": "2026-11-28",
+      "end": "2026-12-27"
+    },
+    "npm": {
+      "downloads": 8127,
+      "start": "2026-11-29",
+      "end": "2026-12-28"
+    }
+  }
+}
