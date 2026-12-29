@@ -327,7 +327,7 @@ internal enum Catalog {
         LogoMeta(slug: "j-trust-bank", name: "J Trust Bank", category: "bank-logo", aliases: ["095", "cictidja", "bank-jtrust", "bank-jtrust-indonesia"], tags: []),
         LogoMeta(slug: "jagadiri", name: "JAGADIRI", category: "insurance", aliases: [], tags: []),
         LogoMeta(slug: "jago", name: "Bank Jago", category: "bank-logo", aliases: ["jagbidja", "542", "bank-jago"], tags: []),
-        LogoMeta(slug: "jago-app", name: "Jago", category: "bank-app", aliases: [], tags: []),
+        LogoMeta(slug: "jago-app", name: "Jago App", category: "bank-app", aliases: [], tags: []),
         LogoMeta(slug: "jago-app-old", name: "Jago App (Old)", category: "bank-app", aliases: [], tags: []),
         LogoMeta(slug: "jago-old", name: "Jago (Old)", category: "bank-logo", aliases: [], tags: []),
         LogoMeta(slug: "jakcard", name: "Jakcard", category: "prepaid-card", aliases: ["jak-card"], tags: []),

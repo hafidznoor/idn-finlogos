@@ -9,6 +9,18 @@ import { getLogo, getLogoUrl, listLogos } from 'idn-finlogos';
 import { getLogoSvg } from 'idn-finlogos/vanilla';
 
 const require = createRequire(import.meta.url);
+// Brand name lookup must not switch to the app icon when capitalization changes.
+for (const [input, expected] of [
+  ['jago', 'jago'],
+  ['Jago', 'jago'],
+  ['JAGO', 'jago'],
+  ['Jago App', 'jago-app'],
+  ['jago-app', 'jago-app']
+]) {
+  assert.equal((await getLogo(input))?.slug, expected, `Unexpected logo for "${input}"`);
+  assert.equal(require('idn-finlogos').getLogo(input)?.slug, expected, `Unexpected CommonJS logo for "${input}"`);
+}
+
 const base = process.argv[2];
 const read = file => fs.readFileSync(file);
 const manifest = JSON.parse(read('dist/manifest.json'));

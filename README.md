@@ -643,7 +643,7 @@ All 629 logos, grouped by category and sorted by name. Click a section to expand
 <details>
 <summary><b>Bank App</b> · 18 logos · <code>bank-app</code></summary>
 
-`bca-mobile` BCA Mobile · `bni-mobile-banking` BNI Mobile Banking · `brimo` BRImo · `bsi-mobile` BSI Mobile · `byond-bsi` BYOND by BSI · `byond-bsi-alt` BYOND by BSI (Alt) · `digibank` Digibank · `digibank-alt` Digibank (Alt) · `jago-app` Jago · `jago-app-old` Jago App (Old) · `jakone-mobile` JakOne Mobile · `jenius-app` Jenius · `mandiri-livin` Livin' by Mandiri · `mandiri-livin-old` Livin' by Mandiri (Old) · `neobank` Neobank · `octo-clicks` OCTO Clicks · `uob-tmrw` UOB TMRW · `wondr-by-bni` Wondr by BNI
+`bca-mobile` BCA Mobile · `bni-mobile-banking` BNI Mobile Banking · `brimo` BRImo · `bsi-mobile` BSI Mobile · `byond-bsi` BYOND by BSI · `byond-bsi-alt` BYOND by BSI (Alt) · `digibank` Digibank · `digibank-alt` Digibank (Alt) · `jago-app` Jago App · `jago-app-old` Jago App (Old) · `jakone-mobile` JakOne Mobile · `jenius-app` Jenius · `mandiri-livin` Livin' by Mandiri · `mandiri-livin-old` Livin' by Mandiri (Old) · `neobank` Neobank · `octo-clicks` OCTO Clicks · `uob-tmrw` UOB TMRW · `wondr-by-bni` Wondr by BNI
 
 </details>
 

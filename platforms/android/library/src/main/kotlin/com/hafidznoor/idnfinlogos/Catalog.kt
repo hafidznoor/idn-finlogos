@@ -327,7 +327,7 @@ internal object Catalog {
         LogoMeta(slug="j-trust-bank", name="J Trust Bank", category="bank-logo", aliases=listOf("095", "cictidja", "bank-jtrust", "bank-jtrust-indonesia"), tags=emptyList(), assetPath="idn-finlogos/j-trust-bank.svg"),
         LogoMeta(slug="jagadiri", name="JAGADIRI", category="insurance", aliases=emptyList(), tags=emptyList(), assetPath="idn-finlogos/jagadiri.svg"),
         LogoMeta(slug="jago", name="Bank Jago", category="bank-logo", aliases=listOf("jagbidja", "542", "bank-jago"), tags=emptyList(), assetPath="idn-finlogos/jago.svg"),
-        LogoMeta(slug="jago-app", name="Jago", category="bank-app", aliases=emptyList(), tags=emptyList(), assetPath="idn-finlogos/jago-app.svg"),
+        LogoMeta(slug="jago-app", name="Jago App", category="bank-app", aliases=emptyList(), tags=emptyList(), assetPath="idn-finlogos/jago-app.svg"),
         LogoMeta(slug="jago-app-old", name="Jago App (Old)", category="bank-app", aliases=emptyList(), tags=emptyList(), assetPath="idn-finlogos/jago-app-old.svg"),
         LogoMeta(slug="jago-old", name="Jago (Old)", category="bank-logo", aliases=emptyList(), tags=emptyList(), assetPath="idn-finlogos/jago-old.svg"),
         LogoMeta(slug="jakcard", name="Jakcard", category="prepaid-card", aliases=listOf("jak-card"), tags=emptyList(), assetPath="idn-finlogos/jakcard.svg"),
