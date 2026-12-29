@@ -14,6 +14,8 @@
 
 [![Support on Lemon Squeezy](https://img.shields.io/badge/Support-Lemon%20Squeezy-FFC233?logo=lemonsqueezy&logoColor=white)](https://hafidznoor.lemonsqueezy.com/checkout/buy/f2b81ada-e8a9-4e29-b35c-7b7249b78404)
 
+**[Browse the live logo showcase](https://hafidznoor.com/idn-finlogos)** · Search by name, slug, or alias, filter by category, and download SVG or PNG files.
+
 > **629 logos · 25 categories · SVG only · zero runtime dependencies · published to 4 registries · first-party React, React Native, Vue & Svelte components**
 
 The single source of truth for Indonesian fintech and financial brand marks across **BCA, Mandiri, BRI, BNI, BSI, DANA, GoPay, OVO, ShopeePay, LinkAja, BI-FAST, QRIS, OJK, Bank Indonesia, LPS** and 555+ more — all hand-curated, SVGO-optimized, and shipped as native packages on **npm, Maven Central, Swift Package Manager, and pub.dev**.
@@ -561,6 +563,8 @@ A [weekly workflow](.github/workflows/stats.yml) snapshots the result to [`data/
 ---
 
 ## Complete logo catalog
+
+[Preview logos in the showcase](https://hafidznoor.com/idn-finlogos) to compare variants before choosing a slug.
 
 All 629 logos, grouped by category and sorted by name. Click a section to expand. The `code` is the slug you pass to `getLogo()`, `IdnFinLogos.get(...)`, or use as a file name (`icons/<slug>.svg`). Both lookup functions also accept the brand name in any casing (`getLogo('Bank Rakyat Indonesia')` ≡ `getLogo('bri')`), and banks additionally resolve by their SWIFT/BIC code and 3-digit kode bank (`getLogo('CENAIDJA')` ≡ `getLogo('014')` ≡ `getLogo('bca')`).
 
