@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import { copyPlatformAssets } from './platform-assets.mjs';
+import { loadCatalog } from './load-catalog.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
@@ -35,12 +36,27 @@ function dtList(items) {
   return 'const <String>[' + items.map(dt).join(', ') + ']';
 }
 
+function dtBrandInfo(info) {
+  if (!info) return '';
+  const fields = [
+    'brandId', 'status', 'event', 'changedOn', 'predecessor', 'successor',
+    'source', 'verifiedOn', 'firstRelease', 'previousName', 'previousSlug'
+  ];
+  const args = fields.filter(field => info[field] != null)
+    .map(field => `${field}: ${dt(info[field])}`);
+  return `, brandInfo: BrandInfo(${args.join(', ')})`;
+}
+
 function main() {
   if (!fs.existsSync(MANIFEST_PATH)) {
     console.error(`Missing ${MANIFEST_PATH}. Run \`npm run build\` first.`);
     process.exit(1);
   }
   const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
+  // Older web builds omit brandInfo. Use the source catalogue for those builds.
+  const fallback = manifest.logos.some(logo => logo.brandInfo)
+    ? null
+    : new Map(loadCatalog(REPO).logos.map(logo => [logo.slug, logo.brandInfo]));
 
   fs.mkdirSync(LIB_SRC, { recursive: true });
 
@@ -67,9 +83,10 @@ function main() {
   for (const logo of manifest.logos) {
     const aliases = dtList(logo.aliases ?? []);
     const tags = dtList(logo.tags ?? []);
+    const brandInfo = dtBrandInfo(logo.brandInfo ?? fallback?.get(logo.slug));
     lines.push(
       `  LogoMeta(slug: ${dt(logo.slug)}, name: ${dt(logo.name)}, ` +
-      `category: ${dt(logo.category)}, aliases: ${aliases}, tags: ${tags}),`
+      `category: ${dt(logo.category)}, aliases: ${aliases}, tags: ${tags}${brandInfo}),`
     );
   }
   lines.push('];');

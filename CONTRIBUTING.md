@@ -48,12 +48,15 @@ catalog to carry.
    - slug: new-bank
      name: New Bank
      category: bank-logo
-     aliases: ['Bank Baru']   # optional
+     aliases: [bank-baru]     # optional
      tags: ['digital-bank']    # optional
+     brandInfo:
+       status: current
+       source: https://new-bank.example/brand
    ```
 3. Run validation:
    ```bash
-   npm run validate
+   npm run validate -- HEAD
    ```
 4. **Regenerate every platform's output** — this is required for SPM and JitPack consumers, which clone the tagged commit directly and have no regeneration step of their own:
    ```bash
@@ -66,6 +69,21 @@ catalog to carry.
    ```
 
 CI (`ci.yml`) runs `npm run build:all` on every PR and fails if the committed `platforms/` or `Sources/IdnFinLogos/` files don't match what the generators would emit — so the regeneration is enforced, not optional.
+
+## Brand information
+
+For each new or changed entry, including an SVG-only change, add `brandInfo.status` and `brandInfo.source`. Replace the example URL with an official HTTPS source for the artwork and any change. Untouched legacy entries may omit `brandInfo`. Use `npm run validate -- HEAD` before committing, or pass the PR base commit after committing. CI compares against the base revision. Without a revision, validation checks the current catalogue and supplied metadata.
+
+| Status | Optional event | Required lookup behavior |
+| --- | --- | --- |
+| `current` | `name_change` | Keep the old slug as an alias of the latest logo. Record `previousName` and `previousSlug` when known. |
+| `replaced` | `logo_refresh` | Archive the previous artwork under its own slug and set `successor` to the next logo. |
+| `merged` | `merger` | Keep the original artwork and set `successor` to the absorbing brand's logo. |
+| `discontinued` | `closure` | Keep the original artwork and omit `successor`. |
+
+Use canonical slugs for `successor` and optional `predecessor`. Do not create replacement cycles. Use a single predecessor only when there is one incoming link. Keep the same opaque `brandId` across refreshes, renames and alternate designs. A merger connects different brand IDs.
+
+Quote `changedOn` (effective date) and `verifiedOn` (last evidence check) as `"YYYY-MM-DD"`. Use a quoted `firstRelease` for the first package version containing the artwork. Omit unknown values.
 
 ## SVG hygiene
 
