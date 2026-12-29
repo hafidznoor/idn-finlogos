@@ -23,8 +23,21 @@ jobs:
 
       - run: npm ci
 
+      - name: Test brand information validation
+        run: node --test tests/brand-info.test.mjs
+
       - name: Validate catalog
-        run: npm run validate
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ -z "$BASE_SHA" || "$BASE_SHA" == 0000000000000000000000000000000000000000 ]]; then
+            npm run validate
+          else
+            if ! git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
+              git fetch --no-tags --depth=1 origin "$BASE_SHA"
+            fi
+            npm run validate -- "$BASE_SHA"
+          fi
 
       - name: Build (all platforms)
         run: npm run build:all
@@ -36,9 +49,6 @@ jobs:
           if [[ -z "$BASE_SHA" || "$BASE_SHA" == 0000000000000000000000000000000000000000 ]]; then
             npm run check:compatibility
           else
-            if ! git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
-              git fetch --no-tags --depth=1 origin "$BASE_SHA"
-            fi
             npm run check:compatibility -- "$BASE_SHA"
           fi
 
