@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { copyPlatformAssets } from './platform-assets.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
@@ -17,10 +18,6 @@ const ASSETS_DIR = path.join(PKG_ROOT, 'assets', 'idn-finlogos');
 const LIB_SRC = path.join(PKG_ROOT, 'lib', 'src');
 const CATALOG_FILE = path.join(LIB_SRC, 'catalog.g.dart');
 const PUBSPEC = path.join(PKG_ROOT, 'pubspec.yaml');
-
-function rimrafSync(target) {
-  if (fs.existsSync(target)) fs.rmSync(target, { recursive: true, force: true });
-}
 
 // Dart string literal — single-quoted, escape backslash, single-quote, dollar (interpolation).
 function dt(s) {
@@ -45,16 +42,9 @@ function main() {
   }
   const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
 
-  rimrafSync(ASSETS_DIR);
-  fs.mkdirSync(ASSETS_DIR, { recursive: true });
   fs.mkdirSync(LIB_SRC, { recursive: true });
 
-  for (const logo of manifest.logos) {
-    fs.copyFileSync(
-      path.join(DIST, 'icons', `${logo.slug}.svg`),
-      path.join(ASSETS_DIR, `${logo.slug}.svg`)
-    );
-  }
+  const assetSlugs = copyPlatformAssets(manifest, DIST, ASSETS_DIR);
 
   const categoriesSorted = Object.entries(manifest.categories)
     .map(([slug, meta]) => ({ slug, displayName: meta.displayName, count: meta.count }))
@@ -105,8 +95,8 @@ function main() {
   pubspec = pubspec.replace(/^version:\s.*$/m, `version: ${manifest.version}`);
 
   // Replace assets between sentinel comments.
-  const assetEntries = manifest.logos
-    .map((l) => `    - assets/idn-finlogos/${l.slug}.svg`)
+  const assetEntries = assetSlugs
+    .map((slug) => `    - assets/idn-finlogos/${slug}.svg`)
     .join('\n');
 
   const startMarker = '# >>> generated:assets';

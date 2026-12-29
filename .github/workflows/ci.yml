@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
 
       - uses: actions/setup-node@v6
         with:
@@ -27,8 +29,18 @@ jobs:
       - name: Build (all platforms)
         run: npm run build:all
 
-      - name: Inspect publishable tarball
-        run: npm pack --dry-run
+      - name: Verify public logo paths and aliases
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ -z "$BASE_SHA" || "$BASE_SHA" == 0000000000000000000000000000000000000000 ]]; then
+            npm run check:compatibility
+          else
+            if ! git cat-file -e "$BASE_SHA^{commit}" 2>/dev/null; then
+              git fetch --no-tags --depth=1 origin "$BASE_SHA"
+            fi
+            npm run check:compatibility -- "$BASE_SHA"
+          fi
 
       - name: Verify generated files are in sync with sources
         run: |

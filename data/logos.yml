@@ -43,6 +43,9 @@
   name: AFPI
   category: regulatory
   aliases: [asosiasi-fintech-pendanaan-bersama-indonesia]
+- slug: afpi-old
+  name: AFPI (Old)
+  category: regulatory
 - slug: aia
   name: AIA
   category: insurance
@@ -96,6 +99,10 @@
   name: Allo
   category: bank-logo
   aliases: ['567', alobidja, allo-bank-indonesia]
+- slug: allofresh
+  name: AlloFresh
+  category: supermarket
+  aliases: [allo-fresh]
 - slug: alto
   name: ALTO
   category: switching
@@ -103,6 +110,9 @@
   name: Amar Bank
   category: bank-logo
   aliases: ['531', lomaidj1, bank-amar, bank-amar-indonesia]
+- slug: amartha
+  name: Amartha
+  category: financing
 - slug: american-express
   name: American Express
   category: card-payment
@@ -156,6 +166,12 @@
   name: Astra Pay
   category: e-wallet
   aliases: [astrapay]
+- slug: astro
+  name: Astro
+  category: supermarket
+- slug: asuransi-sinarmas
+  name: Asuransi Sinar Mas
+  category: insurance
 - slug: asuransi-sinarmas-insurtech
   name: Asuransi Sinarmas Insurtech
   category: insurance
@@ -165,6 +181,15 @@
 - slug: atm-link
   name: ATM Link
   category: switching
+- slug: atome
+  name: Atome
+  category: financing
+- slug: atome-alt
+  name: Atome (Alt)
+  category: financing
+- slug: avrist
+  name: Avrist
+  category: insurance
 - slug: axa
   name: AXA
   category: insurance
@@ -174,6 +199,9 @@
 - slug: ayo-ke-bank
   name: AYO ke Bank
   category: regulatory
+- slug: ayolinx
+  name: Ayolinx
+  category: payment-gateway
 - slug: bangkok-bank
   name: Bangkok Bank
   category: bank-logo
@@ -202,9 +230,12 @@
   category: bank-logo
   aliases: ['129', bank-bali, abalidbs, bpd-bali, bank-pembangunan-daerah-bali]
 - slug: bank-bpd-banten
-  name: Bank BPD Banten
+  name: Bank Banten
   category: bank-logo
   aliases: ['137', bank-banten, pdbbidj1, bpd-banten, bank-pembangunan-daerah-banten]
+- slug: bank-bpd-banten-old
+  name: Bank BPD Banten (Old)
+  category: bank-logo
 - slug: bank-bpd-diy
   name: Bank BPD DIY
   category: bank-logo
@@ -283,9 +314,12 @@
   category: bank-logo
   aliases: ['135', bank-sultra, pdwridj1, bpd-sultra, bpd-sulawesi-tenggara]
 - slug: bank-bpd-sulutgo
-  name: Bank BPD Sulutgo
+  name: Bank SulutGo (BSG)
   category: bank-logo
-  aliases: ['127', bank-sulutgo, pdwuidj1, bpd-sulut, bpd-sulut-gorontalo]
+  aliases: [bsg, '127', bank-sulutgo, pdwuidj1, bpd-sulut, bpd-sulut-gorontalo]
+- slug: bank-bpd-sulutgo-old
+  name: Bank BPD Sulutgo (Old)
+  category: bank-logo
 - slug: bank-bpd-sumsel-babel
   name: Bank BPD Sumsel Babel
   category: bank-logo
@@ -348,10 +382,6 @@
   name: Bank Mas
   category: bank-logo
   aliases: [bmseidja, '548', bank-multiarta-sentosa]
-- slug: bank-maspion
-  name: Bank Maspion
-  category: bank-logo
-  aliases: ['157', masdidj1]
 - slug: bank-maspion-alt
   name: Bank Maspion (Alt)
   category: bank-logo
@@ -647,6 +677,9 @@
 - slug: byond-bsi-alt
   name: BYOND by BSI (Alt)
   category: bank-app
+- slug: cashup
+  name: cashUP
+  category: payment-gateway
 - slug: catchplay
   name: Catchplay
   category: entertainment
@@ -796,7 +829,17 @@
   name: DJP Online (Alt)
   category: government
 - slug: doku
-  name: DOKU
+  name: DOKU by Antom
+  category: e-wallet
+  aliases: [doku-by-antom]
+- slug: doku-alt
+  name: DOKU by Antom (Alt)
+  category: e-wallet
+- slug: doku-old
+  name: DOKU (Old)
+  category: e-wallet
+- slug: doku-wallet
+  name: DOKU e-Wallet
   category: e-wallet
 - slug: dompet-dhuafa
   name: Dompet Dhuafa
@@ -804,12 +847,18 @@
 - slug: dompet-dhuafa-alt
   name: Dompet Dhuafa (Alt)
   category: donation
+- slug: duitku
+  name: Duitku
+  category: payment-gateway
 - slug: duitnow
   name: DuitNow
   category: qr-payment
 - slug: duitnow-qr
   name: DuitNow QR
   category: qr-payment
+- slug: durianpay
+  name: Durianpay
+  category: payment-gateway
 - slug: dutamoney
   name: Dutamoney
   category: e-wallet
@@ -849,6 +898,12 @@
   name: Family Mart
   category: supermarket
   aliases: [familymart]
+- slug: faspay
+  name: Faspay
+  category: payment-gateway
+- slug: faspay-alt
+  name: Faspay (Alt)
+  category: payment-gateway
 - slug: fedex-express
   name: FedEx Express
   category: logistic
@@ -872,11 +927,22 @@
 - slug: flip
   name: Flip
   category: remittance
+- slug: fuse
+  name: FUSE
+  category: insurance
+- slug: futuready
+  name: Futuready (Old)
+  category: insurance
+  aliases: [futuready-insurance-broker]
+  tags: [archival, discontinued]
 - slug: fwd
   name: FWD
   category: insurance
 - slug: generali
   name: Generali
+  category: insurance
+- slug: generali-alt
+  name: Generali (Alt)
   category: insurance
 - slug: giant
   name: Giant
@@ -911,6 +977,9 @@
   name: Grab Pay
   category: miscellaneous
   aliases: [grabpay]
+- slug: great-eastern
+  name: Great Eastern
+  category: insurance
 - slug: hbo-go
   name: HBO GO
   category: entertainment
@@ -988,6 +1057,13 @@
 - slug: ing-bank
   name: ING Bank
   category: bank-logo
+- slug: inhealth
+  name: Inhealth
+  category: insurance
+  aliases: [mandiri-inhealth]
+- slug: inhealth-old
+  name: Mandiri Inhealth (Old)
+  category: insurance
 - slug: inklusi-keuangan
   name: Inklusi Keuangan
   category: regulatory
@@ -998,6 +1074,9 @@
   name: ipay88
   category: payment-gateway
   aliases: [i-pay88]
+- slug: ipaymu
+  name: iPaymu
+  category: payment-gateway
 - slug: j-and-t-cargo
   name: J&T Cargo
   category: logistic
@@ -1010,13 +1089,22 @@
   name: J Trust Bank
   category: bank-logo
   aliases: ['095', cictidja, bank-jtrust, bank-jtrust-indonesia]
+- slug: jagadiri
+  name: JAGADIRI
+  category: insurance
 - slug: jago
-  name: Jago
+  name: Bank Jago
   category: bank-logo
   aliases: [jagbidja, '542', bank-jago]
 - slug: jago-app
   name: Jago
   category: bank-app
+- slug: jago-app-old
+  name: Jago App (Old)
+  category: bank-app
+- slug: jago-old
+  name: Jago (Old)
+  category: bank-logo
 - slug: jakcard
   name: Jakcard
   category: prepaid-card
@@ -1036,6 +1124,10 @@
 - slug: jalin
   name: Jalin
   category: switching
+- slug: jasindo
+  name: Asuransi Jasindo
+  category: insurance
+  aliases: [asuransi-jasindo, asuransi-jasa-indonesia]
 - slug: jcb
   name: JCB
   category: card-payment
@@ -1062,6 +1154,12 @@
   name: JP Morgan Chase
   category: bank-logo
   aliases: ['032', chasidjx, jpmorgan-bank, jpmorgan-chase-bank-na]
+- slug: jpqr
+  name: JPQR
+  category: qr-payment
+- slug: jpqr-global
+  name: JPQR Global
+  category: qr-payment
 - slug: kai
   name: KAI
   category: transportation
@@ -1091,17 +1189,30 @@
 - slug: kaspro
   name: Kaspro
   category: e-wallet
-- slug: kb-bukopin
-  name: KB Bukopin
+- slug: kb-bank
+  name: KB Bank
   category: bank-logo
-  aliases: [bbukidja, '441', kb-indonesia, bank-kb-indonesia]
+  aliases: [bbukidja, '441', kb-indonesia, bank-kb-indonesia, kb-bukopin]
+- slug: kb-bank-old
+  name: KB Bukopin (Old)
+  category: bank-logo
+- slug: kb-bank-syariah
+  name: KB Bank Syariah
+  category: bank-logo
+  aliases: ['521', sdobidj1, kbbs, bank-kb-bukopin-syariah, kb-bukopin-syariah]
+- slug: kb-bank-syariah-old
+  name: KB Bukopin Syariah (Old)
+  category: bank-logo
 - slug: kb-bukopin-alt
   name: KB Bukopin (Alt)
   category: bank-logo
-- slug: kb-bukopin-syariah
-  name: KB Bukopin Syariah
+- slug: kbank-indonesia
+  name: KBank Indonesia
   category: bank-logo
-  aliases: ['521', sdobidj1, kbbs, bank-kb-bukopin-syariah]
+  aliases: [bank-kasikorn-indonesia, '157', masdidj1, bank-maspion]
+- slug: kbank-indonesia-old
+  name: Bank Maspion (Old)
+  category: bank-logo
 - slug: keb-hana-bank
   name: KEB Hana Bank
   category: bank-logo
@@ -1122,10 +1233,13 @@
 - slug: kitabisa-alt
   name: Kitabisa (Alt)
   category: donation
-- slug: kominfo
-  name: KOMINFO
+- slug: komdigi
+  name: Komdigi
   category: regulatory
-  aliases: [komdigi, kementerian-komunikasi-dan-informatika]
+  aliases: [kementerian-komunikasi-dan-informatika, kominfo]
+- slug: komdigi-old
+  name: KOMINFO (Old)
+  category: regulatory
 - slug: korlantas-polri
   name: Korlantas Polri
   category: government
@@ -1168,6 +1282,9 @@
   name: Lexus Financial Service (Alt)
   category: financing
   aliases: [lexus-financial-service-1]
+- slug: lifepal
+  name: Lifepal
+  category: insurance
 - slug: line-bank
   name: LINE Bank
   category: bank-logo
@@ -1236,9 +1353,6 @@
   name: Mandiri e-money
   category: prepaid-card
   aliases: [mandiri-emoney, emoney]
-- slug: mandiri-inhealth
-  name: Mandiri Inhealth
-  category: insurance
 - slug: mandiri-livin
   name: Livin' by Mandiri
   category: bank-app
@@ -1290,6 +1404,9 @@
 - slug: maxstream
   name: Maxstream
   category: entertainment
+- slug: mayar
+  name: Mayar
+  category: payment-gateway
 - slug: maybank
   name: Maybank
   category: bank-logo
@@ -1298,6 +1415,10 @@
   name: Mega
   category: bank-logo
   aliases: [bank-mega, megaidja, '426']
+- slug: mega-life-insurance
+  name: Mega Life Insurance
+  category: insurance
+  aliases: [pfi-mega-life, pfi-mega-life-insurance, mega-life]
 - slug: mega-syariah
   name: Mega Syariah
   category: bank-logo
@@ -1329,6 +1450,12 @@
 - slug: mnc-vision
   name: MNC Vision
   category: entertainment
+- slug: moneeinsure
+  name: MoneeInsure
+  category: insurance
+- slug: moneeinsure-alt
+  name: MoneeInsure (Alt)
+  category: insurance
 - slug: moneygram
   name: MoneyGram
   category: remittance
@@ -1346,6 +1473,9 @@
   name: MRT Jakarta
   category: transportation
   aliases: [mrt]
+- slug: msig
+  name: MSIG
+  category: insurance
 - slug: mtix
   name: m.tix
   category: entertainment
@@ -1395,6 +1525,9 @@
 - slug: nex-parabola
   name: Nex Parabola
   category: entertainment
+- slug: nicepay
+  name: NICEPAY
+  category: payment-gateway
 - slug: nickelodeon
   name: Nickelodeon
   category: entertainment
@@ -1406,9 +1539,12 @@
   name: Nintendo Online
   category: game
 - slug: nobu
-  name: NOBU
+  name: Nobu Bank
   category: bank-logo
   aliases: ['503', lfibidj1, bank-nationalnobu]
+- slug: nobu-old
+  name: NOBU (Old)
+  category: bank-logo
 - slug: ocbc-nisp
   name: OCBC NISP
   category: bank-logo
@@ -1475,9 +1611,15 @@
   name: PaninBank
   category: bank-logo
   aliases: [pinbidja, '019', panin-bank]
+- slug: pasarpolis
+  name: PasarPolis
+  category: insurance
 - slug: paydia
   name: Paydia
   category: e-wallet
+- slug: paylabs
+  name: Paylabs
+  category: payment-gateway
 - slug: payoneer
   name: Payoneer
   category: remittance
@@ -1565,6 +1707,9 @@
 - slug: prudential
   name: Prudential
   category: insurance
+- slug: prudential-syariah
+  name: Prudential Syariah
+  category: insurance
 - slug: qnb
   name: QNB
   category: bank-logo
@@ -1579,6 +1724,9 @@
   name: QRIS
   category: qr-payment
   aliases: [quick-response-code-indonesian-standard]
+- slug: qris-tap
+  name: QRIS TAP
+  category: qr-payment
 - slug: rex
   name: REX
   category: logistic
@@ -1594,6 +1742,9 @@
 - slug: rumah-zakat-alt
   name: Rumah Zakat (Alt)
   category: donation
+- slug: salingjaga
+  name: SalingJaga
+  category: insurance
 - slug: samsung-card
   name: Samsung Card
   category: card-payment
@@ -1698,6 +1849,12 @@
 - slug: sun-life
   name: Sun Life
   category: insurance
+- slug: sun-life-old
+  name: Sun Life (Old)
+  category: insurance
+- slug: sunday-insurance
+  name: Sunday Insurance
+  category: insurance
 - slug: super-indo
   name: Super Indo
   category: supermarket
@@ -1719,6 +1876,9 @@
   name: TAF - Toyota Astra Financial
   category: financing
   aliases: [taf, toyota-astra-financial]
+- slug: takaful-keluarga
+  name: Takaful Keluarga
+  category: insurance
 - slug: taspen
   name: Taspen
   category: insurance
@@ -1802,6 +1962,9 @@
   name: TrueMoney
   category: e-wallet
   aliases: [true-money]
+- slug: tugu-insurance
+  name: Tugu Insurance
+  category: insurance
 - slug: uangku
   name: Uangku
   category: e-wallet
@@ -1903,6 +2066,10 @@
 - slug: welab-bank
   name: Welab Bank
   category: bank-logo
+- slug: weplus
+  name: WE+
+  category: insurance
+  aliases: [we-plus]
 - slug: western-union
   name: Western Union
   category: remittance
@@ -1911,6 +2078,9 @@
   name: Whoosh
   category: transportation
   aliases: [kcic]
+- slug: winpay
+  name: Winpay
+  category: payment-gateway
 - slug: wirecard
   name: Wirecard
   category: miscellaneous
@@ -1941,12 +2111,16 @@
 - slug: xl
   name: XL
   category: mobile-telco
+- slug: xl-home
+  name: XL HOME
+  category: isp
+  aliases: [xl-satu]
+- slug: xl-home-old
+  name: XL Satu (Old)
+  category: isp
 - slug: xl-prioritas
   name: XL Prioritas
   category: mobile-telco
-- slug: xl-satu
-  name: XL Satu
-  category: isp
 - slug: xl-smart
   name: XL Smart
   category: mobile-telco
@@ -1965,9 +2139,15 @@
 - slug: zalora
   name: Zalora
   category: e-commerce
+- slug: zeropay
+  name: ZeroPay
+  category: qr-payment
 - slug: zurich
   name: Zurich
   category: insurance
 - slug: zurich-alt
   name: Zurich (Alt)
+  category: insurance
+- slug: zurich-syariah
+  name: Zurich Syariah
   category: insurance

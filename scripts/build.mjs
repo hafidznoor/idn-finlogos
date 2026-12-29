@@ -98,8 +98,7 @@ async function main() {
       `declare const svg: string;\nexport default svg;\n`
     );
 
-    // Deprecated alias shims: retired slugs (e.g. "bri-new" after that art
-    // became canonical "bri") keep resolving for per-icon imports + CDN URLs.
+    // Keep existing per-icon imports and CDN URLs working after a rename.
     for (const alias of logo.aliases ?? []) {
       fs.writeFileSync(path.join(DIST, 'icons', `${alias}.svg`), optimized);
       fs.writeFileSync(
@@ -145,6 +144,7 @@ async function main() {
     count: manifestLogos.length,
     generatedAt: new Date().toISOString(),
     categories: categoriesOut,
+    retiredSlugs: catalog.retiredSlugs,
     logos: manifestLogos
   };
 

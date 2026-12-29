@@ -13,6 +13,7 @@ export function loadCatalog(repoRoot) {
 
   const logos = yaml.load(fs.readFileSync(logosPath, 'utf8'));
   const categories = yaml.load(fs.readFileSync(categoriesPath, 'utf8'));
+  const retiredSlugs = yaml.load(fs.readFileSync(path.join(repoRoot, 'data', 'retired-slugs.yml'), 'utf8'));
 
   if (!Array.isArray(logos)) {
     throw new Error(`data/logos.yml must be a YAML list, got ${typeof logos}`);
@@ -21,7 +22,10 @@ export function loadCatalog(repoRoot) {
     throw new Error(`data/categories.yml must be a YAML map`);
   }
 
-  return { logos, categories, iconsDir, logosPath, categoriesPath };
+  if (!Array.isArray(retiredSlugs)) {
+    throw new Error('data/retired-slugs.yml must be a YAML list');
+  }
+  return { logos, categories, iconsDir, logosPath, categoriesPath, retiredSlugs };
 }
 
 export function hasSvgNamespace(svg) {
@@ -29,7 +33,7 @@ export function hasSvgNamespace(svg) {
   return Boolean(root && /\sxmlns\s*=\s*(["'])http:\/\/www\.w3\.org\/2000\/svg\1/.test(root[0]));
 }
 
-export function validateCatalog({ logos, categories, iconsDir }) {
+export function validateCatalog({ logos, categories, iconsDir, retiredSlugs }) {
   const errors = [];
 
   const slugRe = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -100,6 +104,17 @@ export function validateCatalog({ logos, categories, iconsDir }) {
       }
       seenAliases.set(alias, logo.slug);
     }
+  }
+
+  const seenRetired = new Set();
+  for (const slug of retiredSlugs) {
+    if (!seenAliases.has(slug)) {
+      errors.push(`data/retired-slugs.yml: "${slug}" must be an alias of a current logo`);
+    }
+    if (seenRetired.has(slug)) {
+      errors.push(`data/retired-slugs.yml: duplicate slug "${slug}"`);
+    }
+    seenRetired.add(slug);
   }
 
   // Orphan check: every icons/*.svg must have a matching data/logos.yml entry.
