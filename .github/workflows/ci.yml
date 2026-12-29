@@ -9,6 +9,23 @@ permissions:
   contents: read
 
 jobs:
+  jitpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Verify unsigned JitPack publication
+        working-directory: platforms/android
+        run: |
+          version=$(sed -n 's/^VERSION_NAME=//p' gradle.properties)
+          ./gradlew :library:publishToMavenLocal -PjitpackBuild -PVERSION_NAME="$version"
+          artifact="$HOME/.m2/repository/io/github/hafidznoor/idn-finlogos/$version/idn-finlogos-$version"
+          test -s "$artifact.pom"
+          unzip -p "$artifact.aar" assets/idn-finlogos/bca.svg > /dev/null
+
   build:
     runs-on: ubuntu-latest
     steps:
