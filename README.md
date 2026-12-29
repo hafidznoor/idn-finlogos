@@ -14,7 +14,7 @@
 
 [![Support on Lemon Squeezy](https://img.shields.io/badge/Support-Lemon%20Squeezy-FFC233?logo=lemonsqueezy&logoColor=white)](https://hafidznoor.lemonsqueezy.com/checkout/buy/f2b81ada-e8a9-4e29-b35c-7b7249b78404)
 
-> **572 logos · 25 categories · SVG only · zero runtime dependencies · published to 4 registries · first-party React, React Native, Vue & Svelte components**
+> **629 logos · 25 categories · SVG only · zero runtime dependencies · published to 4 registries · first-party React, React Native, Vue & Svelte components**
 
 The single source of truth for Indonesian fintech and financial brand marks across **BCA, Mandiri, BRI, BNI, BSI, DANA, GoPay, OVO, ShopeePay, LinkAja, BI-FAST, QRIS, OJK, Bank Indonesia, LPS** and 555+ more — all hand-curated, SVGO-optimized, and shipped as native packages on **npm, Maven Central, Swift Package Manager, and pub.dev**.
 
@@ -59,7 +59,7 @@ The single source of truth for Indonesian fintech and financial brand marks acro
 | **Web (CDN, zero install)** | `<img src="https://cdn.jsdelivr.net/npm/idn-finlogos@2/dist/icons/bca.svg" />` | jsDelivr / unpkg |
 | **CLI (zero install)** | `npx idn-finlogos download bca` | `idn-finlogos` |
 
-All packages ship the same 572 SVGs from a single source of truth (`data/logos.yml` + `icons/`). Mobile packages bundle SVGs as platform-native resources; web packages ship them as both ESM modules and raw files.
+All packages ship the same 629 SVGs from a single source of truth (`data/logos.yml` + `icons/`). Mobile packages bundle SVGs as platform-native resources; web packages ship them as both ESM modules and raw files.
 
 ---
 
@@ -196,7 +196,7 @@ import bcaUrl from 'idn-finlogos/icons/bca.svg';
 ```js
 import { listLogos, getLogo, getLogoUrl, getCategories } from 'idn-finlogos';
 
-listLogos();                                // → all 572
+listLogos();                                // → all 629
 listLogos({ category: 'bank-logo' });       // → 160 banks
 listLogos({ search: 'syariah' });           // → fuzzy match by name/slug/alias
 
@@ -250,7 +250,7 @@ import bcaPng from 'idn-finlogos/png/bca@2x.png';
 />
 ```
 
-PNGs are available for canonical slugs only (not retired aliases) — prefer the SVGs everywhere SVG works; they're sharper and usually smaller.
+PNGs are available for canonical slugs and [former canonical slugs](./data/retired-slugs.yml) retained after a rename. For other aliases, use the canonical slug returned by `getLogo()`. See the [migration guide](./MIGRATION.md#from-v25-brand-renames-and-permanent-aliases).
 
 ---
 
@@ -526,30 +526,30 @@ A [weekly workflow](.github/workflows/stats.yml) snapshots the result to [`data/
 
 ## Coverage
 
-**572 logos across 25 categories**, browseable via `getCategories()` or [`data/categories.yml`](./data/categories.yml).
+**629 logos across 25 categories**, browseable via `getCategories()` or [`data/categories.yml`](./data/categories.yml).
 
 | # | Category | Slug | Logos |
 |---:|---|---|---:|
-| 1 | Bank Logo | `bank-logo` | 160 |
+| 1 | Bank Logo | `bank-logo` | 167 |
 | 2 | Card Payment | `card-payment` | 37 |
 | 3 | Logistic | `logistic` | 33 |
-| 4 | Insurance | `insurance` | 29 |
-| 5 | E-Wallet | `e-wallet` | 27 |
-| 6 | Financing | `financing` | 27 |
+| 4 | Insurance | `insurance` | 52 |
+| 5 | E-Wallet | `e-wallet` | 30 |
+| 6 | Financing | `financing` | 30 |
 | 7 | Entertainment | `entertainment` | 26 |
-| 8 | Supermarket | `supermarket` | 24 |
+| 8 | Supermarket | `supermarket` | 26 |
 | 9 | Miscellaneous | `miscellaneous` | 21 |
 | 10 | Mobile Telco | `mobile-telco` | 20 |
-| 11 | Bank App | `bank-app` | 17 |
+| 11 | Bank App | `bank-app` | 18 |
 | 12 | Game | `game` | 15 |
-| 13 | ISP | `isp` | 15 |
-| 14 | Regulatory | `regulatory` | 15 |
+| 13 | ISP | `isp` | 16 |
+| 14 | Regulatory | `regulatory` | 17 |
 | 15 | Remittance | `remittance` | 14 |
 | 16 | Switching | `switching` | 13 |
 | 17 | E-Commerce | `e-commerce` | 12 |
 | 18 | Transportation | `transportation` | 12 |
-| 19 | QR Payment | `qr-payment` | 11 |
-| 20 | Payment Gateway | `payment-gateway` | 10 |
+| 19 | QR Payment | `qr-payment` | 15 |
+| 20 | Payment Gateway | `payment-gateway` | 21 |
 | 21 | Prepaid Card | `prepaid-card` | 9 |
 | 22 | Donation | `donation` | 7 |
 | 23 | Utilities | `utilities` | 7 |
@@ -562,14 +562,14 @@ A [weekly workflow](.github/workflows/stats.yml) snapshots the result to [`data/
 
 ## Complete logo catalog
 
-All 572 logos, grouped by category and sorted by name. Click a section to expand. The `code` is the slug you pass to `getLogo()`, `IdnFinLogos.get(...)`, or use as a file name (`icons/<slug>.svg`). Both lookup functions also accept the brand name in any casing (`getLogo('Bank Rakyat Indonesia')` ≡ `getLogo('bri')`), and banks additionally resolve by their SWIFT/BIC code and 3-digit kode bank (`getLogo('CENAIDJA')` ≡ `getLogo('014')` ≡ `getLogo('bca')`).
+All 629 logos, grouped by category and sorted by name. Click a section to expand. The `code` is the slug you pass to `getLogo()`, `IdnFinLogos.get(...)`, or use as a file name (`icons/<slug>.svg`). Both lookup functions also accept the brand name in any casing (`getLogo('Bank Rakyat Indonesia')` ≡ `getLogo('bri')`), and banks additionally resolve by their SWIFT/BIC code and 3-digit kode bank (`getLogo('CENAIDJA')` ≡ `getLogo('014')` ≡ `getLogo('bca')`).
 
 **Slug convention:** the bare brand slug always carries the **newest** official logo (`bri` = current BRI logo). Superseded art from before a rebrand lives under `-old` (`bri-old`); alternate lockups of the current logo use `-alt`. Retired slugs from past renames (e.g. `bri-new`) keep resolving via aliases.
 
 <details>
-<summary><b>Bank Logo</b> · 160 logos · <code>bank-logo</code></summary>
+<summary><b>Bank Logo</b> · 167 logos · <code>bank-logo</code></summary>
 
-`aladin` Aladin · `allo` Allo · `amar-bank` Amar Bank · `anz` ANZ · `bangkok-bank` Bangkok Bank · `bank-artha-graha-internasional` Bank Artha Graha Internasional · `bank-bengkulu` Bank Bengkulu · `bank-bjb` Bank BJB · `bank-bjb-syariah` Bank BJB Syariah · `bank-bpd-aceh` Bank BPD Aceh · `bank-bpd-bali` Bank BPD Bali · `bank-bpd-banten` Bank BPD Banten · `bank-bpd-diy` Bank BPD DIY · `bank-bpd-jambi` Bank BPD Jambi · `bank-bpd-jateng` Bank BPD Jateng · `bank-bpd-jatim` Bank BPD Jatim · `bank-bpd-kalbar` Bank BPD Kalbar · `bank-bpd-kalbar-alt` Bank BPD Kalbar (Alt) · `bank-bpd-kalimantan-timur` Bank BPD Kalimantan Timur · `bank-bpd-kalsel` Bank BPD Kalsel · `bank-bpd-kalteng` Bank BPD Kalteng · `bank-bpd-lampung` Bank BPD Lampung · `bank-bpd-maluku-malut` Bank BPD Maluku Malut · `bank-bpd-ntb-syariah` Bank BPD NTB Syariah · `bank-bpd-ntb-syariah-alt` Bank BPD NTB Syariah (Alt) · `bank-bpd-ntt` Bank BPD NTT · `bank-bpd-papua` Bank BPD Papua · `bank-bpd-riau-kepri` Bank BPD Riau Kepri · `bank-bpd-riau-kepri-syariah` Bank BPD Riau Kepri Syariah · `bank-bpd-sulselbar` Bank BPD Sulselbar · `bank-bpd-sulteng` Bank BPD Sulteng · `bank-bpd-sultra` Bank BPD Sultra · `bank-bpd-sulutgo` Bank BPD Sulutgo · `bank-bpd-sumsel-babel` Bank BPD Sumsel Babel · `bank-bpd-sumsel-babel-alt` Bank BPD Sumsel Babel (Alt) · `bank-bpd-sumsel-babel-alt-2` Bank BPD Sumsel Babel (Alt-2) · `bank-bpd-sumut` Bank BPD Sumut · `bank-bumi-artha` Bank Bumi Artha · `bank-capital` Bank Capital · `bank-capital-alt` Bank Capital (Alt) · `bank-dki-old` Bank DKI (Old) · `bank-ganesha` Bank Ganesha · `bank-ina` Bank INA · `bank-index-selindo` Bank Index Selindo · `bank-index-selindo-alt` Bank Index Selindo (Alt) · `bank-jakarta` Bank Jakarta · `bank-jasa-jakarta` Bank Jasa Jakarta · `bank-lampung` Bank Lampung · `bank-mas` Bank Mas · `bank-maspion` Bank Maspion · `bank-maspion-alt` Bank Maspion (Alt) · `bank-mayapada` Bank Mayapada · `bank-mayapada-alt` Bank Mayapada (Alt) · `bank-mayora` Bank Mayora · `bank-mestika-dharma` Bank Mestika Dharma · `bank-nagari` Bank Nagari · `bank-of-america` Bank of America · `bank-of-china` Bank of China · `bank-of-india` Bank of India · `bank-of-india-indonesia` Bank of India Indonesia · `bank-raya` Bank Raya · `bank-resona-perdania` Bank Resona Perdania · `bank-resona-perdania-alt` Bank Resona Perdania (Alt) · `bank-sahabat-sampoerna` Bank Sahabat Sampoerna · `bank-saqu` Bank Saqu · `bank-saqu-alt` Bank Saqu (Alt) · `bank-smbc-indonesia` Bank SMBC Indonesia · `bank-victoria` Bank Victoria · `bank-victoria-syariah` Bank Victoria Syariah · `bank-woori-saudara` Bank Woori Saudara · `bca` BCA · `bca-digital` BCA Digital · `bca-syariah` BCA Syariah · `blu-bca` blu by BCA Digital · `bnc` BNC · `bni` BNI · `bnp-paribas` BNP Paribas · `bri` BRI · `bri-alt` BRI (Alt) · `bri-old` BRI (Old) · `bri-vertical` BRI (Vertical) · `bsi` BSI · `bsn` BSN · `bsn-alt` BSN (Alt) · `btn` BTN · `btn-alt` BTN (Alt) · `btn-old` BTN (Old) · `btn-syariah` BTN Syariah · `btn-syariah-old` BTN Syariah (Old) · `btpn` BTPN · `btpn-syariah` BTPN Syariah · `ccb-indonesia` CCB Indonesia · `ccb-indonesia-alt` CCB Indonesia (Alt) · `cimb-niaga` CIMB Niaga · `cimb-niaga-syariah` CIMB Niaga Syariah · `citibank` Citibank · `citibank-alt` Citibank (Alt) · `commonwealth` Commonwealth · `credit-suisse` Credit Suisse · `ctbc-bank` CTBC Bank · `danamon` Danamon · `danamon-mufg` Danamon (MUFG) · `danamon-syariah` Danamon Syariah · `dbs` DBS · `deutsche-bank` Deutsche Bank · `hibank` hibank · `hsbc` HSBC · `ibk-bank` IBK Bank · `icbc` ICBC · `icbc-alt` ICBC (Alt) · `ing-bank` ING Bank · `j-trust-bank` J Trust Bank · `jago` Jago · `jenius` Jenius · `jp-morgan-chase` JP Morgan Chase · `kb-bukopin` KB Bukopin · `kb-bukopin-alt` KB Bukopin (Alt) · `kb-bukopin-syariah` KB Bukopin Syariah · `keb-hana-bank` KEB Hana Bank · `keb-hana-bank-alt` KEB Hana Bank (Alt) · `krom` Krom · `line-bank` LINE Bank · `line-bank-alt` LINE Bank (Alt) · `mandiri` Mandiri · `mandiri-taspen` Mandiri Taspen · `maybank` Maybank · `mega` Mega · `mega-syariah` Mega Syariah · `mizuho-bank` Mizuho Bank · `mnc` MNC · `mnc-bank` MNC Bank · `motion-banking` Motion Banking · `motion-banking-alt` Motion Banking (Alt) · `muamalat` Bank Muamalat · `mufg` MUFG · `mufg-alt` MUFG (Alt) · `nanobank-syariah` Nanobank Syariah · `nanobank-syariah-alt` Nanobank Syariah (Alt) · `nobu` NOBU · `ocbc-nisp` OCBC NISP · `ok-bank` OK Bank · `panin-dubai-syariah` Panin Dubai Syariah · `paninbank` PaninBank · `permata` Permata Bank · `permata-alt` Permata Bank (Alt) · `permata-old` Permata Bank (Old) · `prima-bank` PRIMA Bank · `qnb` QNB · `sbi-indonesia` SBI Indonesia · `seabank` SeaBank · `seabank-alt` SeaBank (Alt) · `shinhan-bank` Shinhan Bank · `shinhan-bank-alt` Shinhan Bank (Alt) · `sinarmas` Sinarmas · `sinarmas-syariah` Sinarmas Syariah · `standard-chartered` Standard Chartered · `superbank` Superbank · `superbank-alt` Superbank (Alt) · `uob` UOB · `welab-bank` Welab Bank
+`aladin` Aladin · `allo` Allo · `amar-bank` Amar Bank · `anz` ANZ · `bangkok-bank` Bangkok Bank · `bank-artha-graha-internasional` Bank Artha Graha Internasional · `bank-bengkulu` Bank Bengkulu · `bank-bjb` Bank BJB · `bank-bjb-syariah` Bank BJB Syariah · `bank-bpd-aceh` Bank BPD Aceh · `bank-bpd-bali` Bank BPD Bali · `bank-bpd-banten` Bank Banten · `bank-bpd-banten-old` Bank BPD Banten (Old) · `bank-bpd-diy` Bank BPD DIY · `bank-bpd-jambi` Bank BPD Jambi · `bank-bpd-jateng` Bank BPD Jateng · `bank-bpd-jatim` Bank BPD Jatim · `bank-bpd-kalbar` Bank BPD Kalbar · `bank-bpd-kalbar-alt` Bank BPD Kalbar (Alt) · `bank-bpd-kalimantan-timur` Bank BPD Kalimantan Timur · `bank-bpd-kalsel` Bank BPD Kalsel · `bank-bpd-kalteng` Bank BPD Kalteng · `bank-bpd-lampung` Bank BPD Lampung · `bank-bpd-maluku-malut` Bank BPD Maluku Malut · `bank-bpd-ntb-syariah` Bank BPD NTB Syariah · `bank-bpd-ntb-syariah-alt` Bank BPD NTB Syariah (Alt) · `bank-bpd-ntt` Bank BPD NTT · `bank-bpd-papua` Bank BPD Papua · `bank-bpd-riau-kepri` Bank BPD Riau Kepri · `bank-bpd-riau-kepri-syariah` Bank BPD Riau Kepri Syariah · `bank-bpd-sulselbar` Bank BPD Sulselbar · `bank-bpd-sulteng` Bank BPD Sulteng · `bank-bpd-sultra` Bank BPD Sultra · `bank-bpd-sulutgo` Bank SulutGo (BSG) · `bank-bpd-sulutgo-old` Bank BPD Sulutgo (Old) · `bank-bpd-sumsel-babel` Bank BPD Sumsel Babel · `bank-bpd-sumsel-babel-alt` Bank BPD Sumsel Babel (Alt) · `bank-bpd-sumsel-babel-alt-2` Bank BPD Sumsel Babel (Alt-2) · `bank-bpd-sumut` Bank BPD Sumut · `bank-bumi-artha` Bank Bumi Artha · `bank-capital` Bank Capital · `bank-capital-alt` Bank Capital (Alt) · `bank-dki-old` Bank DKI (Old) · `bank-ganesha` Bank Ganesha · `bank-ina` Bank INA · `bank-index-selindo` Bank Index Selindo · `bank-index-selindo-alt` Bank Index Selindo (Alt) · `bank-jakarta` Bank Jakarta · `bank-jasa-jakarta` Bank Jasa Jakarta · `bank-lampung` Bank Lampung · `bank-mas` Bank Mas · `bank-maspion-alt` Bank Maspion (Alt) · `bank-mayapada` Bank Mayapada · `bank-mayapada-alt` Bank Mayapada (Alt) · `bank-mayora` Bank Mayora · `bank-mestika-dharma` Bank Mestika Dharma · `bank-nagari` Bank Nagari · `bank-of-america` Bank of America · `bank-of-china` Bank of China · `bank-of-india` Bank of India · `bank-of-india-indonesia` Bank of India Indonesia · `bank-raya` Bank Raya · `bank-resona-perdania` Bank Resona Perdania · `bank-resona-perdania-alt` Bank Resona Perdania (Alt) · `bank-sahabat-sampoerna` Bank Sahabat Sampoerna · `bank-saqu` Bank Saqu · `bank-saqu-alt` Bank Saqu (Alt) · `bank-smbc-indonesia` Bank SMBC Indonesia · `bank-victoria` Bank Victoria · `bank-victoria-syariah` Bank Victoria Syariah · `bank-woori-saudara` Bank Woori Saudara · `bca` BCA · `bca-digital` BCA Digital · `bca-syariah` BCA Syariah · `blu-bca` blu by BCA Digital · `bnc` BNC · `bni` BNI · `bnp-paribas` BNP Paribas · `bri` BRI · `bri-alt` BRI (Alt) · `bri-old` BRI (Old) · `bri-vertical` BRI (Vertical) · `bsi` BSI · `bsn` BSN · `bsn-alt` BSN (Alt) · `btn` BTN · `btn-alt` BTN (Alt) · `btn-old` BTN (Old) · `btn-syariah` BTN Syariah · `btn-syariah-old` BTN Syariah (Old) · `btpn` BTPN · `btpn-syariah` BTPN Syariah · `ccb-indonesia` CCB Indonesia · `ccb-indonesia-alt` CCB Indonesia (Alt) · `cimb-niaga` CIMB Niaga · `cimb-niaga-syariah` CIMB Niaga Syariah · `citibank` Citibank · `citibank-alt` Citibank (Alt) · `commonwealth` Commonwealth · `credit-suisse` Credit Suisse · `ctbc-bank` CTBC Bank · `danamon` Danamon · `danamon-mufg` Danamon (MUFG) · `danamon-syariah` Danamon Syariah · `dbs` DBS · `deutsche-bank` Deutsche Bank · `hibank` hibank · `hsbc` HSBC · `ibk-bank` IBK Bank · `icbc` ICBC · `icbc-alt` ICBC (Alt) · `ing-bank` ING Bank · `j-trust-bank` J Trust Bank · `jago` Bank Jago · `jago-old` Jago (Old) · `jenius` Jenius · `jp-morgan-chase` JP Morgan Chase · `kb-bank` KB Bank · `kb-bank-old` KB Bukopin (Old) · `kb-bank-syariah` KB Bank Syariah · `kb-bank-syariah-old` KB Bukopin Syariah (Old) · `kb-bukopin-alt` KB Bukopin (Alt) · `kbank-indonesia` KBank Indonesia · `kbank-indonesia-old` Bank Maspion (Old) · `keb-hana-bank` KEB Hana Bank · `keb-hana-bank-alt` KEB Hana Bank (Alt) · `krom` Krom · `line-bank` LINE Bank · `line-bank-alt` LINE Bank (Alt) · `mandiri` Mandiri · `mandiri-taspen` Mandiri Taspen · `maybank` Maybank · `mega` Mega · `mega-syariah` Mega Syariah · `mizuho-bank` Mizuho Bank · `mnc` MNC · `mnc-bank` MNC Bank · `motion-banking` Motion Banking · `motion-banking-alt` Motion Banking (Alt) · `muamalat` Bank Muamalat · `mufg` MUFG · `mufg-alt` MUFG (Alt) · `nanobank-syariah` Nanobank Syariah · `nanobank-syariah-alt` Nanobank Syariah (Alt) · `nobu` Nobu Bank · `nobu-old` NOBU (Old) · `ocbc-nisp` OCBC NISP · `ok-bank` OK Bank · `panin-dubai-syariah` Panin Dubai Syariah · `paninbank` PaninBank · `permata` Permata Bank · `permata-alt` Permata Bank (Alt) · `permata-old` Permata Bank (Old) · `prima-bank` PRIMA Bank · `qnb` QNB · `sbi-indonesia` SBI Indonesia · `seabank` SeaBank · `seabank-alt` SeaBank (Alt) · `shinhan-bank` Shinhan Bank · `shinhan-bank-alt` Shinhan Bank (Alt) · `sinarmas` Sinarmas · `sinarmas-syariah` Sinarmas Syariah · `standard-chartered` Standard Chartered · `superbank` Superbank · `superbank-alt` Superbank (Alt) · `uob` UOB · `welab-bank` Welab Bank
 
 </details>
 
@@ -588,23 +588,23 @@ All 572 logos, grouped by category and sorted by name. Click a section to expand
 </details>
 
 <details>
-<summary><b>Insurance</b> · 29 logos · <code>insurance</code></summary>
+<summary><b>Insurance</b> · 52 logos · <code>insurance</code></summary>
 
-`aia` AIA · `allianz` Allianz · `allianz-alt` Allianz (Alt) · `astra-life` Astra Life · `astra-life-alt` Astra Life (Alt) · `asuransi-sinarmas-insurtech` Asuransi Sinarmas Insurtech · `axa` AXA · `bca-life` BCA Life · `bpjs` BPJS · `bpjs-alt` BPJS (Alt) · `bpjs-ketenagakerjaan` BPJS Ketenagakerjaan · `bri-insurance` BRI Insurance · `bri-life` BRI Life · `brins` BRINS · `bumiputera` Bumiputera · `chubb` CHUBB · `commonwealth-life` Commonwealth Life · `fwd` FWD · `generali` Generali · `mandiri-inhealth` Mandiri Inhealth · `manulife` Manulife · `manulife-alt` Manulife (Alt) · `prudential` Prudential · `qoala` Qoala · `sequis` Sequis · `sun-life` Sun Life · `taspen` Taspen · `zurich` Zurich · `zurich-alt` Zurich (Alt)
-
-</details>
-
-<details>
-<summary><b>Financing</b> · 27 logos · <code>financing</code></summary>
-
-`acc` ACC · `acc-alt` ACC (Alt) · `adakami` AdaKami · `adakami-alt` AdaKami (Alt) · `adira-finance` Adira Finance · `aeon-credit-service` AEON Credit Service · `akulaku` Akulaku · `akulaku-paylater` Akulaku Paylater · `bca-finance` BCA Finance · `bfi-finance` BFI Finance · `bri-finance` BRI Finance · `bussan-auto-finance` Bussan Auto Finance · `daihatsu-financial-service` Daihatsu Financial Service · `fif-astra` FIF Astra · `finmas` Finmas · `gopaylater` GoPay Later · `home-credit` Home Credit · `indodana` Indodana · `kredit-pintar` Kredit Pintar · `kreditplus` KreditPlus · `kredivo` Kredivo · `lexus-financial-service` Lexus Financial Service · `lexus-financial-service-alt` Lexus Financial Service (Alt) · `pegadaian` Pegadaian · `taf-toyota-astra-financial` TAF - Toyota Astra Financial · `toyota-financial-service` Toyota Financial Service · `wom-finance` WOM Finance
+`aia` AIA · `allianz` Allianz · `allianz-alt` Allianz (Alt) · `astra-life` Astra Life · `astra-life-alt` Astra Life (Alt) · `asuransi-sinarmas` Asuransi Sinar Mas · `asuransi-sinarmas-insurtech` Asuransi Sinarmas Insurtech · `avrist` Avrist · `axa` AXA · `bca-life` BCA Life · `bpjs` BPJS · `bpjs-alt` BPJS (Alt) · `bpjs-ketenagakerjaan` BPJS Ketenagakerjaan · `bri-insurance` BRI Insurance · `bri-life` BRI Life · `brins` BRINS · `bumiputera` Bumiputera · `chubb` CHUBB · `commonwealth-life` Commonwealth Life · `fuse` FUSE · `futuready` Futuready (Old) · `fwd` FWD · `generali` Generali · `generali-alt` Generali (Alt) · `great-eastern` Great Eastern · `inhealth` Inhealth · `inhealth-old` Mandiri Inhealth (Old) · `jagadiri` JAGADIRI · `jasindo` Asuransi Jasindo · `lifepal` Lifepal · `manulife` Manulife · `manulife-alt` Manulife (Alt) · `mega-life-insurance` Mega Life Insurance · `moneeinsure` MoneeInsure · `moneeinsure-alt` MoneeInsure (Alt) · `msig` MSIG · `pasarpolis` PasarPolis · `prudential` Prudential · `prudential-syariah` Prudential Syariah · `qoala` Qoala · `salingjaga` SalingJaga · `sequis` Sequis · `sun-life` Sun Life · `sun-life-old` Sun Life (Old) · `sunday-insurance` Sunday Insurance · `takaful-keluarga` Takaful Keluarga · `taspen` Taspen · `tugu-insurance` Tugu Insurance · `weplus` WE+ · `zurich` Zurich · `zurich-alt` Zurich (Alt) · `zurich-syariah` Zurich Syariah
 
 </details>
 
 <details>
-<summary><b>E-Wallet</b> · 27 logos · <code>e-wallet</code></summary>
+<summary><b>Financing</b> · 30 logos · <code>financing</code></summary>
 
-`astra-pay` Astra Pay · `bluepay` Bluepay · `dana` DANA · `dipay` Dipay · `doku` DOKU · `dutamoney` Dutamoney · `gopay` GoPay · `gopay-alt` GoPay (Alt) · `i-saku` i.saku · `jakone-pay` JakOne Pay · `kaspro` Kaspro · `linkaja` LinkAja · `motion-pay` Motion Pay · `netzme` Netzme · `otto-pay` OTTO Pay · `ovo` OVO · `ovo-alt` OVO (Alt) · `ovo-old` OVO (Old) · `ovo-old-alt` OVO (Old Alt) · `paydia` Paydia · `paytren` Paytren · `pospay` Pospay · `shopee-pay` Shopee Pay · `speedcash` SpeedCash · `truemoney` TrueMoney · `uangku` Uangku · `yukk` Yukk
+`acc` ACC · `acc-alt` ACC (Alt) · `adakami` AdaKami · `adakami-alt` AdaKami (Alt) · `adira-finance` Adira Finance · `aeon-credit-service` AEON Credit Service · `akulaku` Akulaku · `akulaku-paylater` Akulaku Paylater · `amartha` Amartha · `atome` Atome · `atome-alt` Atome (Alt) · `bca-finance` BCA Finance · `bfi-finance` BFI Finance · `bri-finance` BRI Finance · `bussan-auto-finance` Bussan Auto Finance · `daihatsu-financial-service` Daihatsu Financial Service · `fif-astra` FIF Astra · `finmas` Finmas · `gopaylater` GoPay Later · `home-credit` Home Credit · `indodana` Indodana · `kredit-pintar` Kredit Pintar · `kreditplus` KreditPlus · `kredivo` Kredivo · `lexus-financial-service` Lexus Financial Service · `lexus-financial-service-alt` Lexus Financial Service (Alt) · `pegadaian` Pegadaian · `taf-toyota-astra-financial` TAF - Toyota Astra Financial · `toyota-financial-service` Toyota Financial Service · `wom-finance` WOM Finance
+
+</details>
+
+<details>
+<summary><b>E-Wallet</b> · 30 logos · <code>e-wallet</code></summary>
+
+`astra-pay` Astra Pay · `bluepay` Bluepay · `dana` DANA · `dipay` Dipay · `doku` DOKU by Antom · `doku-alt` DOKU by Antom (Alt) · `doku-old` DOKU (Old) · `doku-wallet` DOKU e-Wallet · `dutamoney` Dutamoney · `gopay` GoPay · `gopay-alt` GoPay (Alt) · `i-saku` i.saku · `jakone-pay` JakOne Pay · `kaspro` Kaspro · `linkaja` LinkAja · `motion-pay` Motion Pay · `netzme` Netzme · `otto-pay` OTTO Pay · `ovo` OVO · `ovo-alt` OVO (Alt) · `ovo-old` OVO (Old) · `ovo-old-alt` OVO (Old Alt) · `paydia` Paydia · `paytren` Paytren · `pospay` Pospay · `shopee-pay` Shopee Pay · `speedcash` SpeedCash · `truemoney` TrueMoney · `uangku` Uangku · `yukk` Yukk
 
 </details>
 
@@ -616,9 +616,9 @@ All 572 logos, grouped by category and sorted by name. Click a section to expand
 </details>
 
 <details>
-<summary><b>Supermarket</b> · 24 logos · <code>supermarket</code></summary>
+<summary><b>Supermarket</b> · 26 logos · <code>supermarket</code></summary>
 
-`aeon` AEON · `alfa-express` Alfa Express · `alfamart` Alfamart · `alfamidi` Alfamidi · `alfamidi-super` Alfamidi Super · `bright` Bright · `circle-k` Circle K · `circle-k-alt` Circle K (Alt) · `dan-plus-dan` Dan+Dan · `family-mart` Family Mart · `giant` Giant · `hero` Hero · `hypermart` Hypermart · `indogrosir` Indogrosir · `indomaret` Indomaret · `lawson` Lawson · `lotte` Lotte · `lotte-grosir` Lotte Grosir · `lotte-mart` Lotte Mart · `super-indo` Super Indo · `the-foodhall` The Foodhall · `toserba-yogya` Toserba Yogya · `transmart` Transmart · `yomart` Yomart
+`aeon` AEON · `alfa-express` Alfa Express · `alfamart` Alfamart · `alfamidi` Alfamidi · `alfamidi-super` Alfamidi Super · `allofresh` AlloFresh · `astro` Astro · `bright` Bright · `circle-k` Circle K · `circle-k-alt` Circle K (Alt) · `dan-plus-dan` Dan+Dan · `family-mart` Family Mart · `giant` Giant · `hero` Hero · `hypermart` Hypermart · `indogrosir` Indogrosir · `indomaret` Indomaret · `lawson` Lawson · `lotte` Lotte · `lotte-grosir` Lotte Grosir · `lotte-mart` Lotte Mart · `super-indo` Super Indo · `the-foodhall` The Foodhall · `toserba-yogya` Toserba Yogya · `transmart` Transmart · `yomart` Yomart
 
 </details>
 
@@ -637,16 +637,16 @@ All 572 logos, grouped by category and sorted by name. Click a section to expand
 </details>
 
 <details>
-<summary><b>Bank App</b> · 17 logos · <code>bank-app</code></summary>
+<summary><b>Bank App</b> · 18 logos · <code>bank-app</code></summary>
 
-`bca-mobile` BCA Mobile · `bni-mobile-banking` BNI Mobile Banking · `brimo` BRImo · `bsi-mobile` BSI Mobile · `byond-bsi` BYOND by BSI · `byond-bsi-alt` BYOND by BSI (Alt) · `digibank` Digibank · `digibank-alt` Digibank (Alt) · `jago-app` Jago · `jakone-mobile` JakOne Mobile · `jenius-app` Jenius · `mandiri-livin` Livin' by Mandiri · `mandiri-livin-old` Livin' by Mandiri (Old) · `neobank` Neobank · `octo-clicks` OCTO Clicks · `uob-tmrw` UOB TMRW · `wondr-by-bni` Wondr by BNI
+`bca-mobile` BCA Mobile · `bni-mobile-banking` BNI Mobile Banking · `brimo` BRImo · `bsi-mobile` BSI Mobile · `byond-bsi` BYOND by BSI · `byond-bsi-alt` BYOND by BSI (Alt) · `digibank` Digibank · `digibank-alt` Digibank (Alt) · `jago-app` Jago · `jago-app-old` Jago App (Old) · `jakone-mobile` JakOne Mobile · `jenius-app` Jenius · `mandiri-livin` Livin' by Mandiri · `mandiri-livin-old` Livin' by Mandiri (Old) · `neobank` Neobank · `octo-clicks` OCTO Clicks · `uob-tmrw` UOB TMRW · `wondr-by-bni` Wondr by BNI
 
 </details>
 
 <details>
-<summary><b>Regulatory</b> · 15 logos · <code>regulatory</code></summary>
+<summary><b>Regulatory</b> · 17 logos · <code>regulatory</code></summary>
 
-`afpi` AFPI · `aspi` ASPI · `ayo-ke-bank` AYO ke Bank · `bank-indonesia` Bank Indonesia · `bappebti` BAPPEBTI · `bpd` BPD · `ekonomi-syariah` Ekonomi Syariah · `ekonomi-syariah-alt` Ekonomi Syariah (Alt) · `inklusi-keuangan` Inklusi Keuangan · `kominfo` KOMINFO · `lps` LPS · `ojk` OJK · `perbankan-syariah-ib` Perbankan Syariah (IB) · `world-bank` World Bank · `world-bank-alt` World Bank (Alt)
+`afpi` AFPI · `afpi-old` AFPI (Old) · `aspi` ASPI · `ayo-ke-bank` AYO ke Bank · `bank-indonesia` Bank Indonesia · `bappebti` BAPPEBTI · `bpd` BPD · `ekonomi-syariah` Ekonomi Syariah · `ekonomi-syariah-alt` Ekonomi Syariah (Alt) · `inklusi-keuangan` Inklusi Keuangan · `komdigi` Komdigi · `komdigi-old` KOMINFO (Old) · `lps` LPS · `ojk` OJK · `perbankan-syariah-ib` Perbankan Syariah (IB) · `world-bank` World Bank · `world-bank-alt` World Bank (Alt)
 
 </details>
 
@@ -658,9 +658,9 @@ All 572 logos, grouped by category and sorted by name. Click a section to expand
 </details>
 
 <details>
-<summary><b>ISP</b> · 15 logos · <code>isp</code></summary>
+<summary><b>ISP</b> · 16 logos · <code>isp</code></summary>
 
-`biznet` Biznet · `biznet-home` Biznet Home · `cbn` CBN · `first-media` First Media · `iconnet` Iconnet · `indihome` IndiHome · `indihome-old` IndiHome (Old) · `indosat-hifi` Indosat Hifi · `indosat-m2` Indosat M2 · `melsa` Melsa · `myrepublic` MyRepublic · `oxygen-id` Oxygen.id · `oxygen-id-home` Oxygen.id Home · `telkomsel-orbit` Telkomsel Orbit · `xl-satu` XL Satu
+`biznet` Biznet · `biznet-home` Biznet Home · `cbn` CBN · `first-media` First Media · `iconnet` Iconnet · `indihome` IndiHome · `indihome-old` IndiHome (Old) · `indosat-hifi` Indosat Hifi · `indosat-m2` Indosat M2 · `melsa` Melsa · `myrepublic` MyRepublic · `oxygen-id` Oxygen.id · `oxygen-id-home` Oxygen.id Home · `telkomsel-orbit` Telkomsel Orbit · `xl-home` XL HOME · `xl-home-old` XL Satu (Old)
 
 </details>
 
@@ -693,16 +693,16 @@ All 572 logos, grouped by category and sorted by name. Click a section to expand
 </details>
 
 <details>
-<summary><b>Payment Gateway</b> · 10 logos · <code>payment-gateway</code></summary>
+<summary><b>Payment Gateway</b> · 21 logos · <code>payment-gateway</code></summary>
 
-`2c2p` 2c2p · `2c2p-alt` 2c2p (Alt) · `2c2p-old` 2c2p (Old) · `espay` Espay · `finpay` Finpay · `ipay88` ipay88 · `midtrans` Midtrans · `prismalink` PrismaLink · `stripe` Stripe · `xendit` Xendit
+`2c2p` 2c2p · `2c2p-alt` 2c2p (Alt) · `2c2p-old` 2c2p (Old) · `ayolinx` Ayolinx · `cashup` cashUP · `duitku` Duitku · `durianpay` Durianpay · `espay` Espay · `faspay` Faspay · `faspay-alt` Faspay (Alt) · `finpay` Finpay · `ipay88` ipay88 · `ipaymu` iPaymu · `mayar` Mayar · `midtrans` Midtrans · `nicepay` NICEPAY · `paylabs` Paylabs · `prismalink` PrismaLink · `stripe` Stripe · `winpay` Winpay · `xendit` Xendit
 
 </details>
 
 <details>
-<summary><b>QR Payment</b> · 11 logos · <code>qr-payment</code></summary>
+<summary><b>QR Payment</b> · 15 logos · <code>qr-payment</code></summary>
 
-`duitnow` DuitNow · `duitnow-qr` DuitNow QR · `khqr` KHQR · `lao-qr` LAO QR · `qr-ph` QR Ph · `qris` QRIS · `sgqr` SGQR · `sgqr-plus` SGQR+ · `thai-qr-payment` Thai QR Payment · `thai-qr-payment-alt` Thai QR Payment (Alt) · `vietqr` VietQR
+`duitnow` DuitNow · `duitnow-qr` DuitNow QR · `jpqr` JPQR · `jpqr-global` JPQR Global · `khqr` KHQR · `lao-qr` LAO QR · `qr-ph` QR Ph · `qris` QRIS · `qris-tap` QRIS TAP · `sgqr` SGQR · `sgqr-plus` SGQR+ · `thai-qr-payment` Thai QR Payment · `thai-qr-payment-alt` Thai QR Payment (Alt) · `vietqr` VietQR · `zeropay` ZeroPay
 
 </details>
 
@@ -768,13 +768,13 @@ The build tooling is MIT-licensed (free for any use). The SVG artwork is CC BY-N
 They were, inherited from v1 (`indo-financial-logolibrary`). v2.4.0 fixed the spellings (`american-express-alt`, `muamalat`) and cleaned up numbered slugs (`bank-dki-1` → `bank-dki-alt`). The old slugs live on as **aliases**, so `getLogo('mualamat')` and `getLogo('bank-dki-1')` still resolve — nothing breaks. See [MIGRATION.md](./MIGRATION.md) for the full rename table.
 
 **Q: A brand rebranded — which slug gets the new logo?**
-The bare slug, always. When a brand refreshes its logo, the new art takes over the bare slug (`bri`) and the previous art moves to `<brand>-old` (`bri-old`). So pinning the bare slug in your code means you automatically get the current logo on every update. v2.4 cleaned up the legacy `-new` suffixes this way — see [MIGRATION.md](./MIGRATION.md).
+The bare slug, always. When a brand refreshes its logo, the new art takes over the bare slug (`bri`) and the previous art moves to `<brand>-old` (`bri-old`). When the brand name changes, the previous slug remains a permanent alias for the current logo. Use the [migration table](./MIGRATION.md#from-v25-brand-renames-and-permanent-aliases) to find the historical artwork. v2.4 cleaned up the legacy `-new` suffixes this way — see [MIGRATION.md](./MIGRATION.md).
 
 **Q: Can I request a missing logo?**
 Yes — open an issue at [github.com/hafidznoor/idn-finlogos/issues](https://github.com/hafidznoor/idn-finlogos/issues) with the brand name, your source for the vector, and the trademark holder. PRs against [`data/logos.yml`](./data/logos.yml) and `icons/<slug>.svg` welcome.
 
 **Q: Why are mobile packages so big?**
-Each platform bundles all 572 SVGs as native resources (~8.5 MB optimized). If you only need a few, the npm package is tree-shakeable — pick the per-logo ESM import path on the web. On mobile, the assets are stored as platform resources and lazily decoded.
+Each platform bundles all 629 SVGs as native resources (~8.9 MB optimized). If you only need a few, the npm package is tree-shakeable — pick the per-logo ESM import path on the web. On mobile, the assets are stored as platform resources and lazily decoded.
 
 **Q: Do I need a separate SVG renderer on Android, iOS, or Flutter?**
 Yes — this package ships only the SVG files plus a catalog. Pair with **Coil** + `coil-svg` on Android, **SVGKit** on iOS, **flutter_svg** on Flutter (or any equivalent).

@@ -60,14 +60,17 @@ catalog to carry.
    npm run build:all
    git add platforms Sources/IdnFinLogos dist
    ```
-5. Inspect the npm tarball:
+5. Check the npm package, mobile assets, and compatibility with the previous commit (use the PR base revision instead of `HEAD` after committing):
    ```bash
-   npm pack --dry-run
+   npm run check:compatibility -- HEAD
    ```
 
 CI (`ci.yml`) runs `npm run build:all` on every PR and fails if the committed `platforms/` or `Sources/IdnFinLogos/` files don't match what the generators would emit — so the regeneration is enforced, not optional.
 
 ## SVG hygiene
+
+- For every new or updated logo, keep `xmlns="http://www.w3.org/2000/svg"` on the root `<svg>`. Standalone SVGs need it for `<img src>` and CSS `background-image`. Omit `removeXMLNS` from the SVGO plugins because SVGO 3 ignores `active: false`.
+- Run `npm run validate` and `npm run build:all`. The checks enforce the namespace in the source and optimized SVG. Preview the changed `dist/icons/<slug>.svg` in a browser using both `<img>` and CSS `background-image`.
 
 - Keep `viewBox` on the root `<svg>`. Don't strip `width`/`height`.
 - Don't mangle clip-path IDs (SVGO is configured to leave IDs alone).
@@ -79,11 +82,11 @@ CI (`ci.yml`) runs `npm run build:all` on every PR and fails if the committed `p
 
 - **The bare brand slug always carries the newest official logo** (`bri` = current BRI logo). When a brand rebrands, the new art takes over the bare slug and the previous art moves to `<brand>-old`. Never add a `-new` suffix — "new" goes stale the moment the next rebrand lands.
 - Superseded art gets `-old` (or `-old-alt` for its alternates). Alternate lockups of the current logo use `-alt`.
-- When a slug is renamed, record the retired slug in that entry's `aliases` so `getLogo()`/`get()` lookups and search keep resolving it. An alias must never collide with a live slug (`npm run validate` enforces this).
+- When a published slug changes, keep the previous slug and all existing aliases on the new entry in `data/logos.yml`. Add the previous canonical slug to [data/retired-slugs.yml](./data/retired-slugs.yml) permanently. The build uses this list to preserve PNG and mobile SVG paths without adding duplicate catalog entries. Do not add search-only aliases such as SWIFT codes. Update the [migration table](./MIGRATION.md) with the old, current and historical slugs.
 
 ### Aliases
 
-Aliases are alternate lookup keys, kebab-case, sharing the slug namespace. Add only **genuine** keys a developer might actually type — no filler. `npm run validate` prints a coverage report (`N/471 canonical logos have ≥1 alias`) but never fails on gaps; a brand with no real alternate name (most global brands) is correctly left alias-less.
+Aliases are alternate lookup keys, kebab-case, sharing the slug namespace. Add only **genuine** keys a developer might actually type — no filler. `npm run validate` prints a coverage report (`N/total canonical logos have ≥1 alias`) but never fails on gaps; a brand with no real alternate name (most global brands) is correctly left alias-less.
 
 - **Banks** get their **SWIFT/BIC** code (lowercased, e.g. `cenaidja`) and **3-digit kode bank** (as a string with leading zeros, e.g. `'014'`). Numeric/SWIFT input resolves because `getLogo('CENAIDJA')`/`getLogo('014')` slugify to the alias. Verify both against ≥2 published sources (Bank Indonesia / SWIFT directory / reputable kode-bank lists); **skip when in doubt** rather than guess — wrong routing codes mislead. Regional banks (BPD) may also carry their common trade name (`bank-bpd-jateng` → `bank-jateng`). Attach codes only to the canonical `bank-logo` entry, not sibling app/card entries.
 - **Other logos**: spelling/spacing variants (`shopee-pay` → `shopeepay`), Indonesian official long forms (`pln` → `perusahaan-listrik-negara`, `ojk` → `otoritas-jasa-keuangan`), or well-known abbreviations (`bca-flazz` → `flazz`).

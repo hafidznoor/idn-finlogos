@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { copyPlatformAssets } from './platform-assets.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
@@ -17,10 +18,6 @@ const LIB_ROOT = path.join(ANDROID_ROOT, 'library');
 const ASSETS_DIR = path.join(LIB_ROOT, 'src', 'main', 'assets', 'idn-finlogos');
 const KOTLIN_DIR = path.join(LIB_ROOT, 'src', 'main', 'kotlin', 'com', 'hafidznoor', 'idnfinlogos');
 const GRADLE_PROPS = path.join(ANDROID_ROOT, 'gradle.properties');
-
-function rimrafSync(target) {
-  if (fs.existsSync(target)) fs.rmSync(target, { recursive: true, force: true });
-}
 
 // Kotlin/Java string escape. Strings in source: backslash, double-quote, dollar (template), control chars.
 function kt(s) {
@@ -45,18 +42,9 @@ function main() {
   }
   const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
 
-  // Reset asset directory to drop any stale files.
-  rimrafSync(ASSETS_DIR);
-  fs.mkdirSync(ASSETS_DIR, { recursive: true });
   fs.mkdirSync(KOTLIN_DIR, { recursive: true });
 
-  // Copy all SVGs from dist/icons/.
-  for (const logo of manifest.logos) {
-    fs.copyFileSync(
-      path.join(DIST, 'icons', `${logo.slug}.svg`),
-      path.join(ASSETS_DIR, `${logo.slug}.svg`)
-    );
-  }
+  copyPlatformAssets(manifest, DIST, ASSETS_DIR);
 
   // Generate Catalog.kt — the data, immutable.
   const categoriesSorted = Object.entries(manifest.categories)

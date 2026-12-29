@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
+import { copyPlatformAssets } from './platform-assets.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
@@ -14,10 +15,6 @@ const MANIFEST_PATH = path.join(DIST, 'manifest.json');
 const TARGET_DIR = path.join(REPO, 'Sources', 'IdnFinLogos');
 const ICONS_DIR = path.join(TARGET_DIR, 'Icons');
 const CATALOG_FILE = path.join(TARGET_DIR, 'Catalog.generated.swift');
-
-function rimrafSync(target) {
-  if (fs.existsSync(target)) fs.rmSync(target, { recursive: true, force: true });
-}
 
 // Swift string literal: escape backslash, double-quote, and parenthesis-following-backslash (interpolation).
 function sw(s) {
@@ -41,16 +38,9 @@ function main() {
   }
   const manifest = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
 
-  rimrafSync(ICONS_DIR);
-  fs.mkdirSync(ICONS_DIR, { recursive: true });
   fs.mkdirSync(TARGET_DIR, { recursive: true });
 
-  for (const logo of manifest.logos) {
-    fs.copyFileSync(
-      path.join(DIST, 'icons', `${logo.slug}.svg`),
-      path.join(ICONS_DIR, `${logo.slug}.svg`)
-    );
-  }
+  copyPlatformAssets(manifest, DIST, ICONS_DIR);
 
   const categoriesSorted = Object.entries(manifest.categories)
     .map(([slug, meta]) => ({ slug, displayName: meta.displayName, count: meta.count }))

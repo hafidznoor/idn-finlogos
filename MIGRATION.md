@@ -1,5 +1,25 @@
 # Migration guides
 
+## From v2.5: brand renames and permanent aliases
+
+Existing imports and asset paths keep working. The old slug now selects the current logo. Use the historical slug if you need the earlier artwork.
+
+| Previous slug (permanent alias) | Current slug | Historical artwork |
+|---|---|---|
+| `bank-maspion` | `kbank-indonesia` | `kbank-indonesia-old` |
+| `kb-bukopin` | `kb-bank` | `kb-bank-old` |
+| `kb-bukopin-syariah` | `kb-bank-syariah` | `kb-bank-syariah-old` |
+| `kominfo` | `komdigi` | `komdigi-old` |
+| `mandiri-inhealth` | `inhealth` | `inhealth-old` |
+| `xl-satu` | `xl-home` | `xl-home-old` |
+
+- **Lookups and stored slugs.** Keep passing stored values to `getLogo()` or the mobile SDK's `IdnFinLogos.get()`. For example, `(await getLogo('bank-maspion')).slug` returns `kbank-indonesia`. Catalog lists contain only canonical entries. Use the lookup API instead of comparing a stored value directly with `logo.slug`.
+- **Web and CDN.** Existing imports such as `idn-finlogos/icons/bank-maspion` and `idn-finlogos/png/bank-maspion@2x.png` still work. The corresponding `dist/icons/bank-maspion.svg` and `dist/png/bank-maspion@{1,2,3,4}x.png` paths serve the current artwork. CLI downloads use the canonical filename.
+- **Mobile.** The previous SVG filenames remain bundled under `Icons/` on iOS and `assets/idn-finlogos/` on Android and Flutter. For new integrations, use the SDK's resource URL or asset path.
+- **Historical records.** A bare slug or its alias follows the latest identity. To reproduce an exact past rendering, pin the package or CDN version, or store the original artwork. An `-old` slug identifies a previous design and may change after another rebrand.
+
+Only [former canonical slugs](./data/retired-slugs.yml) get compatibility files for PNG and mobile assets. Search keys such as SWIFT/BIC and bank codes resolve through the catalog. For PNGs, use the canonical slug returned by the lookup.
+
 ## v2.3 → v2.4: slug cleanup (bare slug = newest logo)
 
 v2.4 retires the `-new` suffix: the bare brand slug (`bri`, `paypal`, `ovo`, …) now always resolves to the newest official logo, and superseded art moved to `-old`. 39 slugs were renamed — the full old → new table is in [CHANGELOG.md under 2.4.0](./CHANGELOG.md#240).
@@ -7,10 +27,10 @@ v2.4 retires the `-new` suffix: the bare brand slug (`bri`, `paypal`, `ovo`, …
 Rules of thumb:
 
 - You used the bare slug (`bri`) and want the **current** logo → no change needed; you now get the new art automatically.
-- You used a `-new` slug (`bri-new`) → it still resolves everywhere (alias + deprecated `dist/icons/` shims), but switch to the bare slug (`bri`) before v3.
+- You used a `-new` slug (`bri-new`) → the alias and `dist/icons/` paths still work. Prefer the bare slug (`bri`) in new code.
 - You used the bare slug and deliberately wanted the **old** art → switch to `<brand>-old` (e.g. `bri-old`).
 
-v2.4 also fixed long-frozen misspellings and ad-hoc numbered slugs. Each old slug stays as an alias, so lookups keep resolving — but switch to the new slug before v3:
+v2.4 also fixed long-frozen misspellings and ad-hoc numbered slugs. Each old slug stays as an alias, so lookups keep resolving — and new code should use the canonical slug:
 
 | old slug | new slug | name |
 |---|---|---|
@@ -20,7 +40,7 @@ v2.4 also fixed long-frozen misspellings and ad-hoc numbered slugs. Each old slu
 | `lexus-financial-service-1` | `lexus-financial-service-alt` | Lexus Financial Service (Alt) |
 | `bank-bpd-sumsel-babel-alt-1` | `bank-bpd-sumsel-babel-alt` | Bank BPD Sumsel Babel (Alt) |
 
-**Bank DKI → Bank Jakarta.** Bank DKI rebranded to Bank Jakarta. The current logo is now `bank-jakarta` (with kode bank `111` and SWIFT `bdkiidj1`); the old mark is `bank-dki-old`. `bank-dki`, `bank-dki-alt`, and `bank-dki-1` all resolve to `bank-jakarta` as aliases — switch to `bank-jakarta` before v3.
+**Bank DKI → Bank Jakarta.** Bank DKI rebranded to Bank Jakarta. The current logo is now `bank-jakarta` (with kode bank `111` and SWIFT `bdkiidj1`); the old mark is `bank-dki-old`. `bank-dki`, `bank-dki-alt`, and `bank-dki-1` all resolve to `bank-jakarta` as aliases — prefer `bank-jakarta` in new code.
 
 New in v2.4: banks resolve by **SWIFT/BIC** and **3-digit kode bank** (`getLogo('CENAIDJA')` ≡ `getLogo('014')` ≡ `getLogo('bca')`). See [CHANGELOG.md under 2.4.0](./CHANGELOG.md#240).
 
@@ -38,7 +58,7 @@ Some v2 slugs in the table below have since been renamed by v2.4 — cross-check
 | Filenames | Spaces, parens (`BCA Digital.svg`) | Kebab-case slugs (`bca-digital`) |
 | Access pattern | `bankLogo.SVG['Bank Logo']['BCA']` → path | `import bca from 'idn-finlogos/icons/bca'` → SVG string |
 | Categories | Folders | Metadata (`listLogos({ category })`) |
-| PNG variants | x1, x2, x3, x4, Large baked in | Dropped — use a CDN image transform or rasterize yourself |
+| PNG variants | x1, x2, x3, x4, Large baked in | From v2.4, use `dist/png/<slug>@1x.png` through `@4x.png` |
 | License | Conflicting (MIT vs CC-BY-NC-4.0) | Dual-licensed: MIT (code) + CC-BY-NC-4.0 (assets) |
 | TypeScript | None | First-class `.d.ts` bundled |
 | CDN | None | jsDelivr + unpkg |
@@ -113,9 +133,9 @@ const { svg } = await getLogo('bca');
 
 ## PNG variants
 
-v1 shipped raster versions at x1, x2, x3, x4, and Large. v2 ships SVG only.
+v1 shipped raster versions at x1, x2, x3, x4, and Large. v2.4 added four PNG sizes under `dist/png/`. The old v1 filenames are different.
 
-If you need PNG:
+For custom PNG sizes:
 - **CDN image transform** — jsDelivr supports `?...&output=png` for many SVGs.
 - **Build-time rasterize** — pipe the SVG through [`sharp`](https://sharp.pixelplumbing.com/) in your own pipeline.
 - **Runtime rasterize** — `<canvas>` with `drawImage` on an SVG `<img>`.

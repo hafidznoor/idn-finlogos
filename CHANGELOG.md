@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. Format foll
 
 ## [Unreleased]
 
+### Changed — permanent paths for renamed brands
+
+The six [brand renames](./MIGRATION.md#from-v25-brand-renames-and-permanent-aliases) retain their previous slugs for lookups, SVG imports, CDN URLs, PNGs at all four sizes, and bundled mobile SVGs. These paths serve the current artwork. Use the historical `-old` slugs for the previous designs. This policy supersedes the planned removal of SVG aliases in v3.
+
 ## [2.5.2]
 
 ### Fixed — CLI telemetry

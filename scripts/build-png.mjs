@@ -6,8 +6,8 @@
 //   dist/png/<slug>@4x.png    320×320
 //
 // Reads the optimized SVGs from dist/icons/, so `npm run build` must run
-// first (build-all.mjs already orders them correctly). Aliases (retired
-// slugs) are skipped — PNG is a new surface with no back-compat to keep.
+// first (build-all.mjs already orders them correctly). Copy the rendered
+// bytes to former canonical paths only, skipping search-only aliases.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -33,8 +33,7 @@ function squareViewBox(svg, slug) {
   const side = Math.max(w, h);
   const vb = `${x - (side - w) / 2} ${y - (side - h) / 2} ${side} ${side}`;
   let out = svg.replace(m[0], `viewBox="${vb}"`);
-  // dist SVGs are written without xmlns (browsers inline them fine), but
-  // resvg's XML parser requires the namespace on the root element.
+  // Support older dist SVGs that lack the namespace required by resvg.
   if (!/<svg[^>]*\sxmlns=/.test(out)) {
     out = out.replace(/<svg/, '<svg xmlns="http://www.w3.org/2000/svg"');
   }
@@ -48,6 +47,7 @@ function main() {
     process.exit(1);
   }
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  const retired = new Set(manifest.retiredSlugs);
 
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(OUT, { recursive: true });
@@ -56,18 +56,23 @@ function main() {
   let totalBytes = 0;
 
   for (const logo of manifest.logos) {
+    const slugs = [logo.slug, ...logo.aliases.filter(alias => retired.has(alias))];
     const svgRaw = fs.readFileSync(path.join(DIST, 'icons', `${logo.slug}.svg`), 'utf8');
     const svg = squareViewBox(svgRaw, logo.slug);
 
     for (const scale of SCALES) {
       const png = new Resvg(svg, {
+        // Avoid scanning system fonts for each scale of a path-only logo.
+        font: { loadSystemFonts: /<(?:[\w.-]+:)?text\b/i.test(svg) },
         fitTo: { mode: 'width', value: BASE_SIZE * scale }
       })
         .render()
         .asPng();
-      fs.writeFileSync(path.join(OUT, `${logo.slug}@${scale}x.png`), png);
-      files += 1;
-      totalBytes += png.length;
+      for (const slug of slugs) {
+        fs.writeFileSync(path.join(OUT, `${slug}@${scale}x.png`), png);
+        files += 1;
+        totalBytes += png.length;
+      }
     }
   }
 

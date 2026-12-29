@@ -2,7 +2,7 @@
 
 Flutter package (`idn_finlogos`) for the [Indonesia Fintech Logos](https://github.com/hafidznoor/idn-finlogos) catalog — Indonesian fintech & financial institution logos: banks, e-wallets, payment gateways, switching networks, regulators, and more.
 
-**572 logos · 25 categories · raw SVG assets · zero runtime dependencies**
+**629 logos · 25 categories · raw SVG assets · zero runtime dependencies**
 
 [![Support on Lemon Squeezy](https://img.shields.io/badge/Support-Lemon%20Squeezy-FFC233?logo=lemonsqueezy&logoColor=white)](https://hafidznoor.lemonsqueezy.com/checkout/buy/f2b81ada-e8a9-4e29-b35c-7b7249b78404)
 
@@ -36,39 +36,39 @@ class BcaLogo extends StatelessWidget {
 ## Browse the catalog
 
 ```dart
-IdnFinLogos.all                          // all 572 logos
+IdnFinLogos.all                          // all 629 logos
 IdnFinLogos.categories                   // 25 categories
-IdnFinLogos.byCategory('bank-logo')      // 160 banks
+IdnFinLogos.byCategory('bank-logo')      // 167 banks
 IdnFinLogos.get('gopay')                 // single lookup
 IdnFinLogos.search('syariah')            // fuzzy match: name / slug / aliases
 ```
 
 ## Categories
 
-572 logos across 25 categories.
+629 logos across 25 categories.
 
 | Category slug | Display name | Count | What's in it |
 |---|---|---:|---|
-| `bank-logo` | Bank Logo | 160 | Commercial, syariah, BPD, and digital banks (BCA, Mandiri, BRI, BNI, Jago, Seabank, etc.) |
+| `bank-logo` | Bank Logo | 167 | Commercial, syariah, BPD, and digital banks (BCA, Mandiri, BRI, BNI, Jago, Seabank, etc.) |
 | `card-payment` | Card Payment | 37 | Visa, Mastercard, JCB, UnionPay, AmEx, Discover, and co-branded card schemes |
 | `logistic` | Logistic | 33 | Courier and last-mile delivery (JNE, J&T, SiCepat, Ninja Xpress, Anteraja, etc.) |
-| `insurance` | Insurance | 29 | Life, general, and social insurers (AIA, Allianz, Prudential, Manulife, BPJS, etc.) |
-| `e-wallet` | E-Wallet | 27 | GoPay, OVO, DANA, ShopeePay, LinkAja, and friends |
-| `financing` | Financing | 27 | Multifinance, paylater, and consumer credit (Adira, FIF, BFI, Akulaku, Kredivo, etc.) |
+| `insurance` | Insurance | 52 | Life, general, and social insurers (AIA, Allianz, Prudential, Manulife, BPJS, etc.) |
+| `e-wallet` | E-Wallet | 30 | GoPay, OVO, DANA, ShopeePay, LinkAja, and friends |
+| `financing` | Financing | 30 | Multifinance, paylater, and consumer credit (Adira, FIF, BFI, Akulaku, Kredivo, etc.) |
 | `entertainment` | Entertainment | 26 | Streaming and content services (Netflix, Disney+, Spotify, Vidio, etc.) |
-| `supermarket` | Supermarket | 24 | Modern retail (Indomaret, Alfamart, Hypermart, Super Indo, AEON, etc.) |
+| `supermarket` | Supermarket | 26 | Modern retail (Indomaret, Alfamart, Hypermart, Super Indo, AEON, etc.) |
 | `miscellaneous` | Miscellaneous | 21 | Cross-category brand marks that don't fit a single bucket |
 | `mobile-telco` | Mobile Telco | 20 | Telkomsel, Indosat, XL, Smartfren, by.U, and other operators |
-| `bank-app` | Bank App | 17 | Mobile banking app marks distinct from the parent bank logo (Livin', BYOND, blu, etc.) |
-| `isp` | ISP | 15 | Fixed-line broadband (IndiHome, Biznet, MyRepublic, Iconnet, etc.) |
-| `regulatory` | Regulatory | 15 | OJK, BI, LPS, and other financial regulators |
+| `bank-app` | Bank App | 18 | Mobile banking app marks distinct from the parent bank logo (Livin', BYOND, blu, etc.) |
+| `isp` | ISP | 16 | Fixed-line broadband (IndiHome, Biznet, MyRepublic, Iconnet, etc.) |
+| `regulatory` | Regulatory | 17 | OJK, BI, LPS, and other financial regulators |
 | `game` | Game | 15 | Game publishers and storefronts commonly topped up via Indonesian channels |
 | `remittance` | Remittance | 14 | Cross-border money movement (Western Union, PayPal, SWIFT, Topremit, etc.) |
 | `switching` | Switching | 13 | Domestic switching networks (PRIMA, ALTO, ATM Bersama, QRIS, etc.) |
 | `e-commerce` | E-Commerce | 12 | Tokopedia, Shopee, Bukalapak, Lazada, Blibli, TikTok Shop, etc. |
 | `transportation` | Transportation | 12 | Ride-hailing and transit ticketing (Gojek, Grab, KAI, MRT Jakarta, etc.) |
-| `payment-gateway` | Payment Gateway | 10 | DOKU, Midtrans, Xendit, iPaymu, 2C2P, etc. |
-| `qr-payment` | QR Payment | 11 | QR payment standards including Indonesia's QRIS plus regional rails (DuitNow QR, SGQR, VietQR, Thai QR, KHQR, etc.) |
+| `payment-gateway` | Payment Gateway | 21 | DOKU, Midtrans, Xendit, iPaymu, 2C2P, etc. |
+| `qr-payment` | QR Payment | 15 | QR payment standards including Indonesia's QRIS plus regional rails (DuitNow QR, SGQR, VietQR, Thai QR, KHQR, etc.) |
 | `prepaid-card` | Prepaid Card | 9 | Closed-loop transit and toll cards (Flazz, e-Money, Brizzi, TapCash, etc.) |
 | `direct-debit` | Direct Debit | 6 | Account-linked debit channels (BCA KlikPay, BCA OneKlik, BRI Direct Debit, Jenius Pay, etc.) |
 | `donation` | Donation | 7 | Zakat, infaq, and charity platforms (Dompet Dhuafa, Kitabisa, Rumah Zakat, etc.) |

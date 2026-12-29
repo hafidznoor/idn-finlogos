@@ -14,7 +14,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import { optimize } from 'svgo';
-import { loadCatalog, validateCatalog } from './load-catalog.mjs';
+import { hasSvgNamespace, loadCatalog, validateCatalog } from './load-catalog.mjs';
 
 const REPO = path.resolve(import.meta.dirname, '..');
 const DIST = path.join(REPO, 'dist');
@@ -72,6 +72,9 @@ async function main() {
       process.exit(1);
     }
     const optimized = result.data;
+    if (!hasSvgNamespace(optimized)) {
+      throw new Error(`${logo.slug}: SVGO output lost the root SVG namespace. Check .svgo.config.mjs.`);
+    }
     totalOptBytes += Buffer.byteLength(optimized, 'utf8');
 
     // dist/icons/<slug>.svg
@@ -95,8 +98,7 @@ async function main() {
       `declare const svg: string;\nexport default svg;\n`
     );
 
-    // Deprecated alias shims: retired slugs (e.g. "bri-new" after that art
-    // became canonical "bri") keep resolving for per-icon imports + CDN URLs.
+    // Keep existing per-icon imports and CDN URLs working after a rename.
     for (const alias of logo.aliases ?? []) {
       fs.writeFileSync(path.join(DIST, 'icons', `${alias}.svg`), optimized);
       fs.writeFileSync(
@@ -142,6 +144,7 @@ async function main() {
     count: manifestLogos.length,
     generatedAt: new Date().toISOString(),
     categories: categoriesOut,
+    retiredSlugs: catalog.retiredSlugs,
     logos: manifestLogos
   };
 

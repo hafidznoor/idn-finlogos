@@ -84,6 +84,7 @@
   "scripts": {
     "bootstrap": "node scripts/bootstrap.mjs",
     "validate": "node scripts/validate.mjs",
+    "check:compatibility": "node scripts/check-compatibility.mjs",
     "stats": "node scripts/stats.mjs",
     "build": "node scripts/build.mjs",
     "build:frameworks": "node scripts/build-frameworks.mjs",
