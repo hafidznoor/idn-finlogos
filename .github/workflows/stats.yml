@@ -20,7 +20,9 @@ concurrency:
 
 jobs:
   snapshot:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
 
@@ -31,17 +33,25 @@ jobs:
 
       - run: npm ci
 
-      - name: Harvest per-logo CDN stats
-        run: npm run stats -- --json --out data/stats.json
+      - name: Collect monthly CDN and npm usage
+        run: npm run stats -- --json --out "$RUNNER_TEMP/stats.json"
 
-      - name: Commit snapshot if changed
+      - name: Save snapshot on usage-stats
         run: |
-          if git diff --quiet -- data/stats.json; then
-            echo "No change in logo stats — nothing to commit."
-            exit 0
+          set -euo pipefail
+          if git ls-remote --exit-code origin refs/heads/usage-stats; then
+            git fetch --no-tags origin refs/heads/usage-stats
+            git switch --detach FETCH_HEAD
+          else
+            status=$?
+            if [[ $status != 2 ]]; then exit "$status"; fi
+            git switch --orphan usage-stats
           fi
+          mkdir -p data
+          cp "$RUNNER_TEMP/stats.json" data/stats.json
           git config user.name  'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add data/stats.json
-          git commit -m 'chore: weekly per-logo CDN stats snapshot'
-          git push
+          git add -- data/stats.json
+          git commit -m 'chore: weekly CDN and npm usage snapshot'
+          git push origin HEAD:refs/heads/usage-stats
+          echo 'Saved [weekly usage snapshot](https://github.com/${{ github.repository }}/blob/usage-stats/data/stats.json)' >> "$GITHUB_STEP_SUMMARY"

@@ -43,9 +43,34 @@ if (!PERIODS.has(values.period)) {
 }
 
 async function getJson(url) {
-  const res = await fetch(url);
+  const res = await fetch(url, { signal: AbortSignal.timeout(30000) });
   if (!res.ok) throw new Error(`HTTP ${res.status} — ${url}`);
   return res.json();
+}
+
+async function versionFiles(version) {
+  const files = new Map();
+  let total;
+  for (let page = 1; ; page++) {
+    const url = `${API}/stats/packages/npm/${PKG}@${version}/files?period=${values.period}&limit=100&page=${page}`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(30000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status} — ${url}`);
+    const count = Number(res.headers.get('x-total-count') ?? NaN);
+    const batch = await res.json();
+    total ??= count;
+    if (!Number.isSafeInteger(count) || count !== total || !Array.isArray(batch) ||
+        batch.length !== Math.min(100, total - files.size)) {
+      throw new Error(`Incomplete file listing — ${url}`);
+    }
+    for (const file of batch) {
+      if (typeof file?.name !== 'string' || files.has(file.name) ||
+          !Number.isSafeInteger(file.hits?.total) || file.hits.total < 0) {
+        throw new Error(`Invalid or duplicate file — ${url}`);
+      }
+      files.set(file.name, file);
+    }
+    if (files.size === total) return files.values();
+  }
 }
 
 // Map a CDN file path back to (slug, delivery shape). Returns null for files
@@ -63,6 +88,9 @@ function classify(name) {
 const { versions } = await getJson(`${API}/packages/npm/${PKG}`).then((p) => ({
   versions: p.versions.map((v) => v.version)
 }));
+if (!versions.length || versions.some(v => !v) || new Set(versions).size !== versions.length) {
+  throw new Error('Invalid jsDelivr version list');
+}
 
 const rows = new Map(); // slug -> { slug, svg, png, esm, total }
 const bump = (slug, kind, hits) => {
@@ -77,16 +105,16 @@ const skipped = [];
 for (const v of versions) {
   let files;
   try {
-    files = await getJson(`${API}/stats/packages/npm/${PKG}@${v}/files?period=${values.period}`);
+    files = await versionFiles(v);
   } catch (err) {
+    if (values.out || values.json) throw err;
     skipped.push(`${v} (${err.message})`);
     continue;
   }
-  if (!Array.isArray(files)) continue;
   scanned++;
   for (const f of files) {
     const hit = classify(f.name);
-    if (hit) bump(hit.slug, hit.kind, f.hits?.total ?? 0);
+    if (hit) bump(hit.slug, hit.kind, f.hits.total);
   }
 }
 
@@ -115,6 +143,21 @@ const report = {
   cold,
   retiredWithTraffic: retired
 };
+
+if (values.period === 'month' && (values.out || values.json)) {
+  const cdn = await getJson(`${API}/stats/packages/npm/${PKG}?period=month`);
+  const npm = await getJson(`https://api.npmjs.org/downloads/point/last-month/${PKG}`);
+  const dates = Object.keys(cdn.hits?.dates ?? {}).sort();
+  if (!dates.length || !Number.isSafeInteger(cdn.hits.total) || cdn.hits.total < 0 ||
+      npm.package !== PKG || !Number.isSafeInteger(npm.downloads) || npm.downloads < 0 ||
+      !npm.start || !npm.end || npm.start > npm.end) {
+    throw new Error('Invalid monthly usage totals');
+  }
+  report.monthly = {
+    cdn: { hits: cdn.hits.total, start: dates[0], end: dates.at(-1) },
+    npm: { downloads: npm.downloads, start: npm.start, end: npm.end }
+  };
+}
 
 if (values.out) {
   fs.mkdirSync(path.dirname(path.resolve(values.out)), { recursive: true });
