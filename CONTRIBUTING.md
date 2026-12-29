@@ -123,29 +123,31 @@ If two logos would slugify to the same value (e.g. one brand appearing in multip
 
 ## Release process (maintainers)
 
-One git tag fans out to **four registries**: npm, Maven Central, JitPack, and pub.dev.
+One version tag triggers the release workflow for npm, GitHub Packages, Maven Central and pub.dev. Swift Package Manager and JitPack consume the tag directly.
 
 ```bash
-# 1. Bump version everywhere (npm version writes package.json + creates a tag).
+# 1. Bump version everywhere in package.json and package-lock.json.
 npm version <major|minor|patch> --no-git-tag-version
 
 # 2. Regenerate every platform's output with the new version baked in.
 npm run build:all
 
 # 3. Commit + tag + push.
-git add package.json platforms Sources/IdnFinLogos dist
-git commit -m "release: v$(node -p 'require(\"./package.json\").version')"
-git tag "v$(node -p 'require(\"./package.json\").version')"
-git push origin main --tags
+git add package.json package-lock.json platforms Sources/IdnFinLogos README.md CHANGELOG.md PRIVACY.md CONTRIBUTING.md
+version=$(node -p 'require("./package.json").version')
+git commit -m "release: v$version"
+git tag "v$version"
+git push --atomic origin main "v$version"
 ```
 
-The `release.yml` workflow then runs four publish jobs in parallel after a shared `generate` step:
+The `release.yml` workflow waits for a reviewer in the `publish` environment before starting the publishing jobs.
 
 | Job | Registry | Required secrets |
 |---|---|---|
 | `publish-npm` | npm | `NPM_TOKEN` (granular token scoped to `idn-finlogos`) |
-| `publish-android` | Maven Central | `MAVEN_CENTRAL_USERNAME`, `MAVEN_CENTRAL_PASSWORD`, `SIGNING_KEY`, `SIGNING_PASSWORD` |
-| `publish-flutter` | pub.dev | `PUB_CREDENTIALS_JSON` |
+| `publish-npm-ghp` | GitHub Packages (npm) | `GITHUB_TOKEN` |
+| `publish-android` | Maven Central and GitHub Packages (Maven) | `GITHUB_TOKEN`, `MAVEN_CENTRAL_USERNAME`, `MAVEN_CENTRAL_PASSWORD`, `SIGNING_KEY`, `SIGNING_PASSWORD` |
+| `publish-flutter` | pub.dev | Trusted publishing via OIDC |
 | `github-release` | GitHub Releases | (uses `GITHUB_TOKEN`) |
 
 **JitPack** requires zero CI action — it lazily builds the Android AAR on first consumer request, using the [`jitpack.yml`](./jitpack.yml) at the repo root.
@@ -154,9 +156,10 @@ The `release.yml` workflow then runs four publish jobs in parallel after a share
 
 1. **Sonatype Central Portal** ([central.sonatype.com](https://central.sonatype.com)) — register, verify the `io.github.hafidznoor` namespace by adding the assigned TXT record to your domain or via the GitHub-handle proof.
 2. **GPG signing key** — generate (`gpg --gen-key`), publish to `keys.openpgp.org`, then export the private key as ASCII-armored (`gpg --armor --export-secret-keys <KEY_ID>`) and store its contents in the `SIGNING_KEY` secret. Store the key's passphrase in `SIGNING_PASSWORD`.
-3. **pub.dev credentials** — run `dart pub token add https://pub.dev`, then copy the contents of `~/.config/dart/pub-credentials.json` into the `PUB_CREDENTIALS_JSON` secret.
+3. **pub.dev** — configure trusted publishing for this repository and `release.yml`.
+4. **npm** — verify that `NPM_TOKEN` can publish `idn-finlogos` and has access to the package.
 
-Once these are in place, releases are fully automated.
+Check each publishing job after approval. The GitHub release depends on npm success and can be created even if a mobile publication failed.
 
 ## Why the platform files are committed
 

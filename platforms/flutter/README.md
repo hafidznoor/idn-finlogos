@@ -9,7 +9,7 @@ Flutter package (`idn_finlogos`) for the [Indonesia Fintech Logos](https://githu
 ## Install
 
 ```bash
-flutter pub add idn_finlogos flutter_svg
+flutter pub add idn_finlogos:^2.6.0 flutter_svg
 ```
 
 `flutter_svg` isn't a dependency of this package — pick your preferred SVG renderer.

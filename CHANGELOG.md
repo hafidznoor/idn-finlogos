@@ -2,7 +2,22 @@
 
 All notable changes to this project will be documented in this file. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.6.0]
+
+### Added
+
+- The catalog now contains 629 logos across 25 categories, up from 572. See the [historical artwork index](./docs/old-logo-history.md) for links between earlier and current designs.
+- Optional [brand history](./docs/brand-metadata.md) is available through `brandInfo` in the npm manifest, web lookups, CLI info and Android, Swift and Flutter catalogs. The 54 annotated entries include a status and source. Replacement and merger records link to a successor. Lookups still return the requested artwork.
+- Weekly usage snapshots on `usage-stats` include monthly npm downloads and CDN hits. A daily check flags snapshots older than eight days.
+
+### Fixed
+
+- Standalone SVGs retain their XML namespace for image tags and CSS backgrounds. Intrinsic dimensions use an 80 px longest side while preserving aspect ratio.
+- Name searches distinguish Jago App from the bank logo.
+
+### Changed
+
+- npm users upgrading from 2.5.0 also receive the CLI telemetry changes described below. See [PRIVACY.md](./PRIVACY.md) for controls.
 
 ### Changed — permanent paths for renamed brands
 
@@ -11,7 +26,7 @@ The six [brand renames](./MIGRATION.md#from-v25-brand-renames-and-permanent-alia
 ## [2.5.2]
 
 ### Fixed — CLI telemetry
-v2.5.1 shipped to Maven Central and pub.dev but its npm publish failed, so the CLI telemetry it describes below never reached npm users. 2.5.2 is the first npm release with it, and changes how it works:
+v2.5.1 shipped to Maven Central and pub.dev but its npm publish failed, so the CLI telemetry it describes below never reached npm users. The 2.5.2 changes first reach npm users in 2.6.0.
 
 - **Reports to Google Analytics 4** (Measurement Protocol) instead of the never-configured PostHog endpoint. One `cli_command` event per run, plus one `logo_not_found` event per unmatched search term (max five). Ad use is marked as denied on every request.
 - **No longer holds the CLI open.** A stalled or blackholed network could keep the process alive ~10 s past its work; sends are now cancelled after the 400 ms cap.
@@ -308,8 +323,8 @@ First release. Initially published as `@hafidznoor/idn-finlogos`; renamed to `id
 - `paypal` (Remittance); Misc copy dropped.
 - `western-union` (Remittance); Misc copy dropped.
 
-[Unreleased]: https://github.com/hafidznoor/idn-finlogos/compare/v2.5.2...HEAD
-[2.5.2]: https://github.com/hafidznoor/idn-finlogos/compare/v2.5.1...v2.5.2
+[2.6.0]: https://github.com/hafidznoor/idn-finlogos/compare/v2.5.1...v2.6.0
+[2.5.2]: https://github.com/hafidznoor/idn-finlogos/commit/7b7c5bc
 [2.5.1]: https://github.com/hafidznoor/idn-finlogos/compare/v2.5.0...v2.5.1
 [2.5.0]: https://github.com/hafidznoor/idn-finlogos/compare/v2.4.0...v2.5.0
 [2.4.0]: https://github.com/hafidznoor/idn-finlogos/compare/v2.3.0...v2.4.0

@@ -1,3 +1,9 @@
+## 2.6.0
+
+- Added optional `LogoMeta.brandInfo` for brand status, sources and successor links. Existing constructors and lookup behavior remain compatible.
+- Updated the catalog to 629 logos across 25 categories. Six former slugs retain their SVG paths and resolve to the current designs.
+- Fixed standalone SVG namespaces and normalized intrinsic dimensions to an 80 px longest side.
+
 ## 2.5.2
 
 No Flutter API changes — version bump to stay in lockstep with the other

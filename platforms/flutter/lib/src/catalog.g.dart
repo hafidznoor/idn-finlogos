@@ -7,7 +7,7 @@
 import 'logo_meta.dart';
 import 'category.dart';
 
-const String catalogVersion = '2.5.2';
+const String catalogVersion = '2.6.0';
 
 const List<LogoMeta> catalogLogos = <LogoMeta>[
   LogoMeta(slug: '2c2p', name: '2c2p', category: 'payment-gateway', aliases: const <String>['2c2p-new'], tags: const <String>[], brandInfo: BrandInfo(status: 'current', predecessor: '2c2p-old', source: 'https://2c2p.com/news/2c2p-unveils-new-priorities-branding/')),

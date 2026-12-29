@@ -1,6 +1,6 @@
 {
   "name": "idn-finlogos",
-  "version": "2.5.2",
+  "version": "2.6.0",
   "description": "Indonesian financial institution logos (banks, e-wallets, payment gateways, and 20+ more categories) as optimized SVGs with per-logo ESM imports.",
   "keywords": [
     "indonesia",
@@ -38,6 +38,7 @@
     "LICENSE-ASSETS",
     "NOTICE",
     "README.md",
+    "CHANGELOG.md",
     "PRIVACY.md"
   ],
   "exports": {
