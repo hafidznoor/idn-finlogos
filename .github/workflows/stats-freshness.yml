@@ -1,0 +1,29 @@
+name: Stats freshness
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  freshness:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '20'
+      - name: Check the latest saved usage snapshot
+        run: |
+          set -euo pipefail
+          if ! git fetch --depth=1 --no-tags origin refs/heads/usage-stats ||
+             ! git show FETCH_HEAD:data/stats.json > "$RUNNER_TEMP/stats.json"; then
+            echo 'Last valid snapshot: unavailable. Could not read usage-stats/data/stats.json.' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          node scripts/check-stats-freshness.mjs "$RUNNER_TEMP/stats.json"
