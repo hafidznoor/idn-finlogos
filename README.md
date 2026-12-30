@@ -14,6 +14,8 @@
 
 [![Support on Lemon Squeezy](https://img.shields.io/badge/Support-Lemon%20Squeezy-FFC233?logo=lemonsqueezy&logoColor=white)](https://hafidznoor.lemonsqueezy.com/checkout/buy/f2b81ada-e8a9-4e29-b35c-7b7249b78404)
 
+![IDN Finlogos demo showing the logo gallery, search, and usage examples across platforms](./docs/idn-finlogos-intro.gif)
+
 **[Browse the live logo showcase](https://hafidznoor.com/idn-finlogos)** · Search by name, slug, or alias, filter by category, and download SVG or PNG files.
 
 > **629 logos · 25 categories · SVG and PNG · zero runtime dependencies · published to 4 registries · first-party React, React Native, Vue & Svelte components**
