@@ -1,57 +1,41 @@
-# Indonesia Fintech Logos
+<h1 align="center">Indonesia Fintech Logos</h1>
 
-> The package **`idn-finlogos`** — **Indonesian fintech & financial institution logos**: banks, e-wallets, payment gateways, switching networks, regulators, and more, as **optimized SVGs** ready to drop into web, Android, iOS, and Flutter projects.
+<p align="center">
+  <strong>629 logos across 25 categories</strong> for web, Android, iOS, and Flutter.<br>
+  Use the same slug on every platform or download individual SVG and PNG files.
+</p>
 
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/hafidznoor/idn-finlogos/total?logo=github&label=Github%20Downloads)
-[![npm version](https://img.shields.io/npm/v/idn-finlogos?logo=npm&label=NPM)](https://www.npmjs.com/package/idn-finlogos)
-[![npm downloads](https://img.shields.io/npm/dm/idn-finlogos?logo=npm&label=NPM%20Downloads)](https://www.npmjs.com/package/idn-finlogos)
-[![jsDelivr](https://data.jsdelivr.com/v1/package/npm/idn-finlogos/badge)](https://www.jsdelivr.com/package/npm/idn-finlogos)
-[![Maven Central](https://img.shields.io/maven-central/v/io.github.hafidznoor/idn-finlogos?logo=apachemaven&label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.hafidznoor/idn-finlogos)
-[![pub.dev](https://img.shields.io/pub/v/idn_finlogos?logo=dart&label=pub.dev)](https://pub.dev/packages/idn_finlogos)
-[![pub downloads](https://img.shields.io/pub/dm/idn_finlogos?logo=dart&label=pub.dev%20downloads)](https://pub.dev/packages/idn_finlogos)
-[![CI](https://github.com/hafidznoor/idn-finlogos/actions/workflows/ci.yml/badge.svg)](https://github.com/hafidznoor/idn-finlogos/actions/workflows/ci.yml)
-[![License](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC%204.0-blue)](#license)
+<p align="center">
+  <a href="https://www.npmjs.com/package/idn-finlogos"><img src="https://img.shields.io/npm/v/idn-finlogos?logo=npm&amp;label=NPM" alt="npm version"></a>
+  <a href="https://central.sonatype.com/artifact/io.github.hafidznoor/idn-finlogos"><img src="https://img.shields.io/maven-central/v/io.github.hafidznoor/idn-finlogos?logo=apachemaven&amp;label=Maven%20Central" alt="Maven Central"></a>
+  <a href="https://pub.dev/packages/idn_finlogos"><img src="https://img.shields.io/pub/v/idn_finlogos?logo=dart&amp;label=pub.dev" alt="pub.dev"></a>
+  <a href="https://github.com/hafidznoor/idn-finlogos/actions/workflows/ci.yml"><img src="https://github.com/hafidznoor/idn-finlogos/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="#license"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY--NC%204.0-blue" alt="License"></a>
+</p>
 
-[![Support on Lemon Squeezy](https://img.shields.io/badge/Support-Lemon%20Squeezy-FFC233?logo=lemonsqueezy&logoColor=white)](https://hafidznoor.lemonsqueezy.com/checkout/buy/f2b81ada-e8a9-4e29-b35c-7b7249b78404)
+<p align="center">
+  <a href="https://hafidznoor.com/idn-finlogos">
+    <img src="./docs/idn-finlogos-intro.gif" width="800" alt="Browse Indonesian financial logos, search for BCA, and see how to use its logo across platforms">
+  </a>
+</p>
 
-![IDN Finlogos demo showing the logo gallery, search, and usage examples across platforms](./docs/idn-finlogos-intro.gif)
-
-**[Browse the live logo showcase](https://hafidznoor.com/idn-finlogos)** · Search by name, slug, or alias, filter by category, and download SVG or PNG files.
-
-> **629 logos · 25 categories · SVG and PNG · zero runtime dependencies · published to 4 registries · first-party React, React Native, Vue & Svelte components**
-
-The single source of truth for Indonesian fintech and financial brand marks across **BCA, Mandiri, BRI, BNI, BSI, DANA, GoPay, OVO, ShopeePay, LinkAja, BI-FAST, QRIS, OJK, Bank Indonesia, LPS** and 555+ more — all hand-curated, SVGO-optimized, and shipped as native packages on **npm, Maven Central, Swift Package Manager, and pub.dev**.
-
-> v2 of the original `indo-financial-logolibrary`. See [MIGRATION.md](./MIGRATION.md) if you're upgrading.
-
----
+<p align="center">
+  <strong><a href="https://hafidznoor.com/idn-finlogos">Browse and download logos</a></strong>
+  · <a href="#quick-install">Install idn-finlogos</a>
+  · <a href="#quick-start">Quick start</a>
+  · <a href="#support-this-project">Support the project</a>
+</p>
 
 ## Table of contents
 
-- [Quick install](#quick-install)
-- [Why idn-finlogos](#why-idn-finlogos)
-- [Quick start](#quick-start)
-- [Install](#install)
-- [Usage](#usage)
-  - [Web (npm)](#web-npm)
-  - [Framework components — React, React Native, Vue, Svelte, vanilla](#framework-components--react-react-native-vue-svelte-vanilla)
-  - [TypeScript](#typescript)
-  - [Android](#android)
-  - [iOS](#ios)
-  - [Flutter](#flutter)
-- [CLI](#cli)
-- [Coverage](#coverage)
-- [Complete logo catalog](#complete-logo-catalog)
-- [Design source (Figma)](#design-source-figma)
-- [FAQ](#faq)
-- [License](#license)
-- [Contributing](#contributing)
-- [Support this project](#support-this-project)
-- [Project activity](#project-activity)
-
----
+- **Get started** · [Why idn-finlogos](#why-idn-finlogos) · [Quick install](#quick-install) · [Quick start](#quick-start) · [Installation options](#install)
+- **[Usage](#usage)** · [Web](#web-npm) · [Framework components](#framework-components--react-react-native-vue-svelte-vanilla) · [TypeScript](#typescript) · [Android](#android) · [iOS](#ios) · [Flutter](#flutter) · [CLI](#cli)
+- **Explore logos** · [Coverage](#coverage) · [Complete catalog](#complete-logo-catalog) · [Figma](#design-source-figma)
+- **Project** · [FAQ](#faq) · [License](#license) · [Contributing](#contributing) · [Support](#support-this-project) · [Activity](#project-activity)
 
 ## Quick install
+
+Upgrading from `indo-financial-logolibrary`? Follow the [v2 migration guide](./MIGRATION.md).
 
 | Platform | Install | Coordinate |
 |---|---|---|
@@ -63,28 +47,17 @@ The single source of truth for Indonesian fintech and financial brand marks acro
 | **Web (CDN, zero install)** | `<img src="https://cdn.jsdelivr.net/npm/idn-finlogos@2/dist/icons/bca.svg" />` | jsDelivr / unpkg |
 | **CLI (zero install)** | `npx idn-finlogos download bca` | `idn-finlogos` |
 
-All packages ship the same 629 catalog logos and six compatibility SVGs from a single source of truth (`data/logos.yml` + `icons/`). Mobile packages bundle SVGs as platform-native resources; web packages ship them as both ESM modules and raw files.
-
----
+The web package includes raw SVGs and tree-shakeable modules with zero runtime dependencies. Mobile packages bundle the same 629 logos and six compatibility SVGs as native resources.
 
 ## Why idn-finlogos
 
-Building a fintech, payments, banking, or e-commerce product for the Indonesian market means rendering dozens of local brand marks: banks (BCA, Mandiri, BRI), e-wallets (DANA, GoPay, OVO), payment rails (BI-FAST, QRIS, PRIMA, ALTO), regulators (OJK, BI, LPS), telcos, utilities, and more. Until now you had three bad options: trace them in Figma yourself, hotlink PNGs from blogs, or maintain a private fork of someone else's incomplete set.
+Use one catalog for bank pickers, checkout screens, and transaction lists. Search by brand name or alias, then use the same slug everywhere. For example, `bca` selects the same artwork on web, Android, iOS, and Flutter.
 
-**idn-finlogos** replaces that with one curated, cross-platform asset library:
+- **Find local brands.** The [catalog](#complete-logo-catalog) covers banks such as BCA and Mandiri, wallets such as DANA and GoPay, and payment networks and standards such as BI-FAST and QRIS.
+- **Choose how to render logos.** Import an SVG, use a native mobile resource, or use the [React, React Native, Vue, and Svelte components](#framework-components--react-react-native-vue-svelte-vanilla).
+- **Keep artwork consistent.** Each build uses [the same manifest](./data/logos.yml). CI checks the SVGs against it, and SVGO optimizes the files.
 
-- **One catalog, four ecosystems.** A single YAML manifest (`data/logos.yml`) compiles to npm, Maven Central / JitPack (Android), Swift Package Manager (iOS), and pub.dev (Flutter). The same `bca` slug returns identical artwork on every platform.
-- **Production-ready SVGs.** Every file is SVGO-optimized with a shared config, validated against the manifest in CI, and shipped both as raw `.svg` files and per-logo ESM modules (tree-shakeable bundles).
-- **Catalog API on every platform.** Beyond raw files, every language target exposes the same shape: `all`, `byCategory(...)`, `get(slug)`, `search(query)` — for pickers, settings screens, and dynamic UIs without re-implementing the index.
-- **Built for breadth.** 153 banks (national, regional BPDs, syariah, foreign branches), all major e-wallets, switching networks, card schemes (Visa, Mastercard, JCB, GPN), regulators, ISPs, utilities, logistics, and entertainment subscriptions you'll see on a typical Indonesian checkout page.
-- **Honest licensing.** Build tooling is MIT; the SVG artwork is CC BY-NC 4.0; trademarks remain the property of their holders. Commercial use of any individual mark requires permission from that brand — see [License](#license).
-
-**Who it's for:**
-
-- **Fintech & banking apps** rendering account pickers, transfer destinations, transaction rows.
-- **Payment gateways & PSPs** showing every supported issuer, wallet, and switching network in checkout.
-- **Marketplaces & e-commerce** displaying accepted payment methods, logistics options, or telco top-ups.
-- **Design systems & internal tools** that need a stable, versioned catalog instead of one-off Figma exports.
+See the [license](#license) for artwork, trademark, and commercial use terms.
 
 ---
 
@@ -854,8 +827,9 @@ Every contribution directly funds new logos, faster turnaround on rebrand reques
 
 ## Project activity
 
-**npm downloads** — interactive trends on [npmcharts](https://npmcharts.com/compare/idn-finlogos?interval=30):
-
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/hafidznoor/idn-finlogos/total?logo=github&label=GitHub%20Downloads)
+[![pub downloads](https://img.shields.io/pub/dm/idn_finlogos?logo=dart&label=pub.dev%20downloads)](https://pub.dev/packages/idn_finlogos)
+[![jsDelivr](https://data.jsdelivr.com/v1/package/npm/idn-finlogos/badge)](https://www.jsdelivr.com/package/npm/idn-finlogos)
 [![npm downloads](https://img.shields.io/npm/dm/idn-finlogos?logo=npm&label=downloads%2Fmonth)](https://npmcharts.com/compare/idn-finlogos?interval=30)
 
 **GitHub stars over time** — powered by [Star History](https://www.star-history.com/#hafidznoor/idn-finlogos&Date):
